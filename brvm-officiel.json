@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-28T16:52:24.324790+00:00",
+  "checkedAt": "2026-11-29T21:45:47.937894+00:00",
   "scope": "Publications publiques BRVM ; collecte progressive avec couverture explicite. Chiffres PDF candidats non intégrés aux comptes ni au modèle sans vérification.",
   "documents": [
     {
@@ -10874,6 +10874,93 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20251212_-_avis_ndeg295_brvmdg_-_resultats_de_premiere_cotation_-_etat_du_senegal_640_2025-2028_etat_du_senegal_660_2025-2030_etat_du_senegal_675_2025-2032_et_etat_du_senegal_695_2025-2035.pdf",
+      "title": "ETAT DU SENEGAL 6,40 % 2025-2028 (EOS.O26), ETAT DU SENEGAL 6,60 % 2025-2030 (EOS.O27), ETAT DU SENEGAL 6,75 % 2025-2032 (EOS.O28) et ETAT DU SENEGAL 6,95 % 2025-2035 (EOS.O29) : Résultats de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-12-12",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "ETAT DU SENEGAL 6,40 % 2025-2028 (EOS.O26), ETAT DU SENEGAL 6,60 % 2025-2030 (EOS.O27), ETAT DU SENEGAL 6,75 % 2025-2032 (EOS.O28) et ETAT DU SENEGAL 6,95 % 2025-2035 (EOS.O29) : Résultats de première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "12/12/2025",
+          "date": "2025-12-12"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251211_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-12-11",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "11/12/2025",
+          "date": "2025-12-11"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251210_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-12-10",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "10/12/2025",
+          "date": "2025-12-10"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20251209_-_notation_financiere_-_smb_ci.pdf",
       "title": "SMB CI : Notation Financière",
       "kind": "notations",
@@ -10893,6 +10980,209 @@
           "label": "Titre de l'annonce",
           "value": "SMB CI : Notation Financière",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251209_-_avis_ndeg292_brvmdg_-_resultats_de_premiere_cotation_-_etat_du_senegal_640_2025-2028_etat_du_senegal_660_2025-2030_etat_du_senegal_675_2025-2032_et_etat_du_senegal_695_2025-2035.pdf",
+      "title": "Résultats de première cotation : ETAT DU SENEGAL 6,40 % 2025-2028 (EOS.O22), ETAT DU SENEGAL 6,60 % 2025-2030 (EOS.O23), ETAT DU SENEGAL 6,75 % 2025-2032 (EOS.O24) et ETAT DU SENEGAL 6,95 % 2025-2035 (EOS.O25)",
+      "kind": "avis",
+      "publishedAt": "2025-12-09",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "Résultats de première cotation : ETAT DU SENEGAL 6,40 % 2025-2028 (EOS.O22), ETAT DU SENEGAL 6,60 % 2025-2030 (EOS.O23), ETAT DU SENEGAL 6,75 % 2025-2032 (EOS.O24) et ETAT DU SENEGAL 6,95 % 2025-2035 (EOS.O25)",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "09/12/2025",
+          "date": "2025-12-09"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251208_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-12-08",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "08/12/2025",
+          "date": "2025-12-08"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251208_-_avis_ndeg291_brvmdg_-_respect_de_diffusion_dinformation_financiere_par_les_societes_cotees_a_la_brvm_premier_semestre_et_3eme_trimestre_2025.pdf",
+      "title": "BRVM : Respect de diffusion d'information financière par les sociétés cotées à la BRVM (Premier semestre et 3ème trimestre 2025)",
+      "kind": "avis",
+      "publishedAt": "2025-12-08",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Respect de diffusion d'information financière par les sociétés cotées à la BRVM (Premier semestre et 3ème trimestre 2025)",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "08/12/2025",
+          "date": "2025-12-08"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251208_-_avis_ndeg290_brvmdg_-_transaction_sur_dossier.pdf",
+      "title": "BRVM : Transactions Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2025-12-08",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Transactions Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "08/12/2025",
+          "date": "2025-12-08"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251204_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-12-05",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "05/12/2025",
+          "date": "2025-12-05"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20251204-_avis_ndeg289_brvmdg_-_premiere_cotation_-_emprunts_etat_du_senegal_640_2025-2028_etat_du_senegal_660_2025-2030_etat_du_senegal_675_2025-2032_et_etat_du_senegal_695_2025-2035.pdf",
+      "title": "Emprunts ETAT DU SENEGAL 6,40 % 2025-2028, ETAT DU SENEGAL 6,60 % 2025-2030, ETAT DU SENEGAL 6,75 % 2025-2032 et ETAT DU SENEGAL 6,95 % 2025-2035 : Première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-12-05",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "Emprunts ETAT DU SENEGAL 6,40 % 2025-2028, ETAT DU SENEGAL 6,60 % 2025-2030, ETAT DU SENEGAL 6,75 % 2025-2032 et ETAT DU SENEGAL 6,95 % 2025-2035 : Première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "05/12/2025",
+          "date": "2025-12-05"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250412_-_avis_ndeg288_brvmdg_-_transaction_sur_dossier.pdf",
+      "title": "BRVM : Transactions Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2025-12-05",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=20",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Transactions Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "05/12/2025",
+          "date": "2025-12-05"
         },
         {
           "label": "",
@@ -36637,6 +36927,285 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20170615-_projet_de_resolutions_-_saf_ca_ci.pdf",
+      "title": "SAFCA CI · Projet de résolutions - SAFCA CI",
+      "kind": "resolutions",
+      "publishedAt": "2017-06-15",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "SAFC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "15/06/2017",
+          "date": "2017-06-15"
+        },
+        {
+          "label": "Société",
+          "value": "SAFCA CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolutions - SAFCA CI",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170615-_projet_de_resolution_-_tractafric_motors_ci.pdf",
+      "title": "TRACTAFRIC CI · Projet de résolution - TRACTAFRIC MOTORS CI",
+      "kind": "resolutions",
+      "publishedAt": "2017-06-15",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "PRSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "15/06/2017",
+          "date": "2017-06-15"
+        },
+        {
+          "label": "Société",
+          "value": "TRACTAFRIC CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - TRACTAFRIC MOTORS CI",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170615-_projet_de_resolution_-_air_liquide_ci.pdf",
+      "title": "AIR LIQUIDE CI · Projet des résolutions - AIR LIQUIDE",
+      "kind": "resolutions",
+      "publishedAt": "2017-06-15",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "SIVC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "15/06/2017",
+          "date": "2017-06-15"
+        },
+        {
+          "label": "Société",
+          "value": "AIR LIQUIDE CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet des résolutions - AIR LIQUIDE",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/ag_170620-projet_de_texte_des_resolutions_-_sogb_ci.pdf",
+      "title": "SOGB · Projet des résolutions - SOGB CI",
+      "kind": "resolutions",
+      "publishedAt": "2017-06-14",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "SOGC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "14/06/2017",
+          "date": "2017-06-14"
+        },
+        {
+          "label": "Société",
+          "value": "SOGB",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet des résolutions - SOGB CI",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170606-_projets_de_resolutions_de_l27agm_du_16_juin_2017-_setao_ci.pdf",
+      "title": "SETAO CI · Projet des résolutions Assemblée Générale Mixte - SETAO",
+      "kind": "resolutions",
+      "publishedAt": "2017-06-06",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "STAC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "06/06/2017",
+          "date": "2017-06-06"
+        },
+        {
+          "label": "Société",
+          "value": "SETAO CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet des résolutions Assemblée Générale Mixte - SETAO",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170602-_avis_de_convocation_a_l27agm_du_08_juin_2017_et_projets_de_resolution-_total_sn_0.pdf",
+      "title": "TOTAL SENEGAL S.A. · Avis de convocation Assemblée Générale Mixte et projets de résolution - TOTAL SENEGAL",
+      "kind": "resolutions",
+      "publishedAt": "2017-06-02",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "02/06/2017",
+          "date": "2017-06-02"
+        },
+        {
+          "label": "Société",
+          "value": "TOTAL SENEGAL S.A.",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Avis de convocation Assemblée Générale Mixte et projets de résolution - TOTAL SENEGAL",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170526-projet_de_resolutions_ago_du_27_mars_2017-crrh_uemoa.pdf",
+      "title": "Projet de résolutions de l'Assemblée Générale Ordinaire - CRRH-UEMOA",
+      "kind": "resolutions",
+      "publishedAt": "2017-05-26",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "26/05/2017",
+          "date": "2017-05-26"
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolutions de l'Assemblée Générale Ordinaire - CRRH-UEMOA",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/projet_de_resolution_de_lagm_du_30_mai_2017-_cie_ci.pdf",
+      "title": "CIE CI · Projet de Résolution de l'AGM du 30 Mai 2017 - CIE CI",
+      "kind": "resolutions",
+      "publishedAt": "2017-05-16",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "CIEC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "16/05/2017",
+          "date": "2017-05-16"
+        },
+        {
+          "label": "Société",
+          "value": "CIE CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de Résolution de l'AGM du 30 Mai 2017 - CIE CI",
+          "date": "2017-05-30"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/communique_changement_direction_cbi.pdf",
       "title": "Changement Direction - CORIS BANK INTER.",
       "kind": "dirigeants",
@@ -36656,6 +37225,222 @@
           "label": "Titre de l'annonce",
           "value": "Changement Direction - CORIS BANK INTER.",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170508_-_projet_de_resolutions_de_lagm_du_31_mai_2017-_bici_ci.pdf",
+      "title": "BICI CI · Projet de Resolutions de l'Assemblée Générale Mixte - BICI CI",
+      "kind": "resolutions",
+      "publishedAt": "2017-05-08",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "BICC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "08/05/2017",
+          "date": "2017-05-08"
+        },
+        {
+          "label": "Société",
+          "value": "BICI CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de Resolutions de l'Assemblée Générale Mixte - BICI CI",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170503-_projet_de_resolutions_de_l_agm_du_16_mai_2017-_sodeci_version_modifiee.pdf",
+      "title": "SODECI · Projet de Résolutions de l'AG Mixte - SODECI (version modifiée)",
+      "kind": "resolutions",
+      "publishedAt": "2017-05-03",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "SDCC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "03/05/2017",
+          "date": "2017-05-03"
+        },
+        {
+          "label": "Société",
+          "value": "SODECI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de Résolutions de l'AG Mixte - SODECI (version modifiée)",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170502-projet_de_resolutions_de_lago_du_18_mai_2017-_sitab.pdf",
+      "title": "SITAB · Projet de Résolutions de l'Assemblée Générale Ordinaire - SITAB",
+      "kind": "resolutions",
+      "publishedAt": "2017-05-03",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "STBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "03/05/2017",
+          "date": "2017-05-03"
+        },
+        {
+          "label": "Société",
+          "value": "SITAB",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de Résolutions de l'Assemblée Générale Ordinaire - SITAB",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170502-_projet_de_resolutions_agm_du_16_mai-_sodeci.pdf",
+      "title": "SODECI · Projet de resolutionsAssemblée Générale Mixte - SODECI",
+      "kind": "resolutions",
+      "publishedAt": "2017-05-02",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "SDCC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "02/05/2017",
+          "date": "2017-05-02"
+        },
+        {
+          "label": "Société",
+          "value": "SODECI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de resolutionsAssemblée Générale Mixte - SODECI",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170428-projet_de_resolutions_sucrivoire.pdf",
+      "title": "SUCRIVOIRE · Projet de résolutions - SUCRIVOIRE",
+      "kind": "resolutions",
+      "publishedAt": "2017-04-28",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "SCRC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "28/04/2017",
+          "date": "2017-04-28"
+        },
+        {
+          "label": "Société",
+          "value": "SUCRIVOIRE",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolutions - SUCRIVOIRE",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20170404-projet_de_resolution_age_du_20_avril_2017-_boa-niger.pdf",
+      "title": "BANK OF AFRICA NG · Projet de résolution AGE du 20 avril 2017- BOA-Niger",
+      "kind": "resolutions",
+      "publishedAt": "2017-04-04",
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "BOAN"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=12",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "04/04/2017",
+          "date": "2017-04-04"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA NG",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution AGE du 20 avril 2017- BOA-Niger",
+          "date": "2017-04-20"
         },
         {
           "label": "",
@@ -43478,6 +44263,19 @@
         "UNLC"
       ],
       "listing": "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci",
+      "provider": "BRVM",
+      "type": "publication"
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261125_-_attestation_des_commissaires_aux_comptes_sur_le_rapport_dactivites_-_1er_semestre_2026_-_nestle_ci.pdf",
+      "title": "20261125 - attestation des commissaires aux comptes sur le rapport dactivites - 1er semestre 2026 - nestle ci.pdf",
+      "kind": "rapport",
+      "publishedAt": null,
+      "firstSeenAt": "2026-11-29T21:45:48.025924+00:00",
+      "symbols": [
+        "NTLC"
+      ],
+      "listing": "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci",
       "provider": "BRVM",
       "type": "publication"
     },
@@ -59176,61 +59974,61 @@
     {
       "kind": "communiques",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 26,
       "nextPage": 13,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "notations",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 31,
       "nextPage": 15,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "assemblees",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 59,
       "nextPage": 17,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "resolutions",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 18,
-      "nextPage": 12,
-      "complete": false
+      "nextPage": 13,
+      "complete": true
     },
     {
       "kind": "dirigeants",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/changements-de-dirigeants",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
-      "lastPage": 7,
-      "nextPage": 11,
-      "complete": false
+      "lastPage": 11,
+      "nextPage": 12,
+      "complete": true
     },
     {
       "kind": "seuils",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/franchissements-de-seuil",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 11,
-      "complete": false
+      "lastPage": 11,
+      "nextPage": 12,
+      "complete": true
     },
     {
       "kind": "informations",
       "url": "https://www.brvm.org/fr/informations-permanentes",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -59239,25 +60037,25 @@
     {
       "kind": "fractionnements",
       "url": "https://www.brvm.org/fr/esv/fractionnement",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
-      "lastPage": 4,
-      "nextPage": 12,
-      "complete": false
+      "lastPage": 12,
+      "nextPage": 13,
+      "complete": true
     },
     {
       "kind": "augmentations",
       "url": "https://www.brvm.org/fr/esv/augmentation-de-capital",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 11,
-      "complete": false
+      "lastPage": 11,
+      "nextPage": 12,
+      "complete": true
     },
     {
       "kind": "reductions",
       "url": "https://www.brvm.org/fr/esv/reduction-de-capital",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -59266,7 +60064,7 @@
     {
       "kind": "fusions",
       "url": "https://www.brvm.org/fr/taxonomy/term/124",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -59275,7 +60073,7 @@
     {
       "kind": "consolidations",
       "url": "https://www.brvm.org/fr/esv/consolidation",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -59284,34 +60082,34 @@
     {
       "kind": "radiations",
       "url": "https://www.brvm.org/fr/esv/radiation",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
-      "lastPage": 1,
-      "nextPage": 11,
-      "complete": false
+      "lastPage": 11,
+      "nextPage": 12,
+      "complete": true
     },
     {
       "kind": "avis",
       "url": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 192,
-      "nextPage": 20,
+      "nextPage": 21,
       "complete": false
     },
     {
       "kind": "mensuels",
       "url": "https://www.brvm.org/fr/bulletins-mensuels",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
-      "lastPage": 8,
-      "nextPage": 14,
-      "complete": false
+      "lastPage": 14,
+      "nextPage": 15,
+      "complete": true
     },
     {
       "kind": "trimestriels",
       "url": "https://www.brvm.org/fr/statistiques-trimestrielles",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -59320,7 +60118,7 @@
     {
       "kind": "annuels",
       "url": "https://www.brvm.org/fr/annees-boursieres",
-      "checkedAt": "2026-11-28T16:52:24.426585+00:00",
+      "checkedAt": "2026-11-29T21:45:48.025924+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -59328,18 +60126,18 @@
     }
   ],
   "summary": {
-    "documents": 2192,
+    "documents": 2217,
     "downloaded": 127,
     "candidateFacts": 118,
     "matchedSymbols": 48,
-    "collectionsComplete": 9,
+    "collectionsComplete": 13,
     "collectionsTotal": 17,
-    "requestsThisRun": 22
+    "requestsThisRun": 35
   },
-  "finishedAt": "2026-11-28T16:55:56.316865+00:00",
+  "finishedAt": "2026-11-29T21:51:29.713414+00:00",
   "calendar": {
     "source": "https://www.brvm.org/fr/jours-feries",
-    "observedAt": "2026-11-28T16:52:24.426585+00:00",
+    "observedAt": "2026-11-29T21:45:48.025924+00:00",
     "rows": [
       {
         "date": "2026-01-01",
@@ -59417,12 +60215,12 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/cfao-motors-ci": "2026-11-28T16:52:24.426585+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cie-ci": "2026-11-28T16:52:24.426585+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/coris-bank-international": "2026-11-28T16:52:24.426585+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/filtisac-ci": "2026-11-24T15:53:00.894089+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/filtisac-ci": "2026-11-29T21:45:48.025924+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-11-27T23:27:57.822646+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2026-11-24T15:53:00.894089+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2026-11-25T19:56:39.180866+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-11-25T19:56:39.180866+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-11-25T19:56:39.180866+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2026-11-29T21:45:48.025924+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2026-11-29T21:45:48.025924+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-11-29T21:45:48.025924+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-11-29T21:45:48.025924+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-11-25T19:56:39.180866+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/oragroup": "2026-11-25T19:56:39.180866+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2026-11-25T19:56:39.180866+00:00",
@@ -59442,7 +60240,7 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2026-11-28T16:52:24.426585+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2026-11-28T16:52:24.426585+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2026-11-28T16:52:24.426585+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/uniwax-ci": "2026-11-24T15:53:00.894089+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/vivo-energy-ci": "2026-11-24T15:53:00.894089+00:00"
+    "https://www.brvm.org/fr/rapports-societe-cotes/uniwax-ci": "2026-11-29T21:45:48.025924+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/vivo-energy-ci": "2026-11-29T21:45:48.025924+00:00"
   }
 }

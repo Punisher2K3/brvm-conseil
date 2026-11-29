@@ -1,44 +1,44 @@
 {
   "version": 1,
-  "lastAttemptAt": "2026-11-28T22:46:04.338800+00:00",
-  "finishedAt": "2026-11-28T22:47:25.542456+00:00",
+  "lastAttemptAt": "2026-11-29T03:43:20.525586+00:00",
+  "finishedAt": "2026-11-29T03:45:26.305785+00:00",
   "state": "ok",
   "session": "2026-11-27",
   "stages": [
     {
       "name": "Bulletins et comptes normalisés",
-      "startedAt": "2026-11-28T22:46:04.532553+00:00",
+      "startedAt": "2026-11-29T03:43:20.802897+00:00",
       "status": "ok",
-      "finishedAt": "2026-11-28T22:47:14.677439+00:00"
+      "finishedAt": "2026-11-29T03:44:44.799018+00:00"
     },
     {
       "name": "Cours web, capitalisations et dividendes",
-      "startedAt": "2026-11-28T22:47:14.766844+00:00",
+      "startedAt": "2026-11-29T03:44:44.924092+00:00",
       "status": "ok",
-      "finishedAt": "2026-11-28T22:47:15.883540+00:00"
+      "finishedAt": "2026-11-29T03:45:07.141158+00:00"
     },
     {
       "name": "Annonces obligataires",
-      "startedAt": "2026-11-28T22:47:15.970821+00:00",
+      "startedAt": "2026-11-29T03:45:07.262973+00:00",
       "status": "ok",
-      "finishedAt": "2026-11-28T22:47:19.794380+00:00"
+      "finishedAt": "2026-11-29T03:45:14.243766+00:00"
     },
     {
       "name": "Sources complémentaires",
-      "startedAt": "2026-11-28T22:47:19.880152+00:00",
+      "startedAt": "2026-11-29T03:45:14.362519+00:00",
       "status": "ok",
-      "finishedAt": "2026-11-28T22:47:25.108245+00:00"
+      "finishedAt": "2026-11-29T03:45:25.703016+00:00"
     },
     {
       "name": "Indices officiels",
-      "startedAt": "2026-11-28T22:47:25.193010+00:00",
+      "startedAt": "2026-11-29T03:45:25.821730+00:00",
       "status": "ok",
-      "finishedAt": "2026-11-28T22:47:25.457860+00:00"
+      "finishedAt": "2026-11-29T03:45:26.186521+00:00"
     }
   ],
   "intervalMinutes": 60,
   "archiveAfterUtcHour": 15,
-  "runUrl": "https://github.com/Punisher2K3/brvm-conseil/actions/runs/46198241480",
-  "lastSuccessfulCollection": "2026-11-28T22:47:14.677439+00:00",
+  "runUrl": "https://github.com/Punisher2K3/brvm-conseil/actions/runs/46221593451",
+  "lastSuccessfulCollection": "2026-11-29T03:44:44.799018+00:00",
   "lastArchiveDate": "2026-11-28"
 }

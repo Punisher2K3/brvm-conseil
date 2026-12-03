@@ -1,12 +1,14 @@
 {
-  "checkedAt": "2026-12-02T04:24:27.705092+00:00",
-  "lastSuccess": "2026-12-02T04:24:27.705092+00:00",
+  "checkedAt": "2026-12-03T04:56:51.532757+00:00",
+  "lastSuccess": "2026-12-03T04:56:51.532757+00:00",
   "events": [],
   "warnings": [
     "Accès UMOA-Titres : HTTPError",
     "Souscription non vérifiée : https://www.africabourse.com/opportunite/735 (ValueError)",
     "Souscription non vérifiée : https://www.africabourse.com/opportunite/736 (ValueError)",
-    "Souscription non vérifiée : https://www.africabourse.com/opportunite/738 (ValueError)"
+    "Souscription non vérifiée : https://www.africabourse.com/opportunite/738 (ValueError)",
+    "Souscription non vérifiée : https://www.africabourse.com/opportunite/739 (ValueError)",
+    "Souscription non vérifiée : https://www.africabourse.com/opportunite/740 (ValueError)"
   ],
   "scope": "Adjudications UMOA-Titres et souscriptions obligataires identifiées chez la SGI Africabourse. Couverture non exhaustive ; émissions d’entreprise actualisées automatiquement, clôture anticipée à confirmer auprès du placeur."
 }

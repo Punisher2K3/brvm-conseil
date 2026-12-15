@@ -108138,6 +108138,76 @@
           "up": 23.300970873786408
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 12050,
+        "eligible": true,
+        "reason": null,
+        "error": 45,
+        "direction": "stable",
+        "brier": 0.5157884814779903,
+        "returnPct": 0.3748438150770417,
+        "baselineError": 45,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 45
+          },
+          {
+            "name": "Médiane récente",
+            "error": 88.54620084001544
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 68.80657579146828
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 89.3569122128265
+          },
+          {
+            "name": "Retour partiel",
+            "error": 9.182613168724856
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 73.168655090205
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 26.838793000571968
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -6.541892152135915
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 45.97978478518962
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 25.27802567902836
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -41.26499704411617
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 45
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 22.529204927041064
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 51.17035104824936
+          }
+        ],
+        "signalExperimentBrier": 0.5157884814779903
       }
     },
     {
@@ -108244,6 +108314,76 @@
           "up": 32.038834951456316
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 7575,
+        "eligible": true,
+        "reason": null,
+        "error": -15,
+        "direction": "stable",
+        "brier": 0.7772645866716941,
+        "returnPct": -0.19762845849802257,
+        "baselineError": -15,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -15
+          },
+          {
+            "name": "Médiane récente",
+            "error": 5.653061224489647
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -14.03993636314226
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -35.13521990827212
+          },
+          {
+            "name": "Retour partiel",
+            "error": 57.681258549931954
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 63.12110188718998
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 57.36007915394384
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 26.10417990530459
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 20.48161768641876
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 33.36117367861061
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -31.314789552522598
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -15
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 34.38507763702182
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 8.247111198936182
+          }
+        ],
+        "signalExperimentBrier": 0.7772645866716941
       }
     },
     {
@@ -108350,6 +108490,76 @@
           "up": 38.83495145631068
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 7550,
+        "eligible": true,
+        "reason": null,
+        "error": 150,
+        "direction": "up",
+        "brier": 0.5668771797530399,
+        "returnPct": 2.0270270270270174,
+        "baselineError": 150,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 150
+          },
+          {
+            "name": "Médiane récente",
+            "error": 177.1152564956692
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 163.65190273880762
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 185.77322227136483
+          },
+          {
+            "name": "Retour partiel",
+            "error": 125.33333333333303
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 72.98126704557853
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 89.66322214771299
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 90.07567526076673
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 131.32501648696325
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 114.1389707543185
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 162.38309565502914
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 125.33333333333303
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 129.32255220973093
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 127.40533302847689
+          }
+        ],
+        "signalExperimentBrier": 0.5668771797530399
       }
     },
     {
@@ -108456,6 +108666,76 @@
           "up": 28.699300981381192
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 17650,
+        "eligible": true,
+        "reason": null,
+        "error": 100,
+        "direction": "up",
+        "brier": 0.76652618252366,
+        "returnPct": 0.5698005698005604,
+        "baselineError": 100,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 100
+          },
+          {
+            "name": "Médiane récente",
+            "error": 100
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 106.45513674393442
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 92.16860586671828
+          },
+          {
+            "name": "Retour partiel",
+            "error": 38.37780898876372
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 177.7706238886858
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 135.70969489181516
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 187.3546458952842
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 124.97178306847854
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 181.82171897923763
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 79.62426611326009
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 100
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 189.4840723878624
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 109.40228840157943
+          }
+        ],
+        "signalExperimentBrier": 0.76652618252366
       }
     },
     {
@@ -108562,6 +108842,76 @@
           "up": 33.007886404912604
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 2800,
+        "eligible": true,
+        "reason": null,
+        "error": -75,
+        "direction": "down",
+        "brier": 0.7624836518061071,
+        "returnPct": -2.608695652173909,
+        "baselineError": -75,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -75
+          },
+          {
+            "name": "Médiane récente",
+            "error": -70.20833333333303
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -70.11704021720698
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -72.65199637023579
+          },
+          {
+            "name": "Retour partiel",
+            "error": -68.69517543859638
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -81.39711114635838
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -79.60195895213246
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -73.63379687170573
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -74.26525112334184
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -76.47485293602858
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -96.72707106789903
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -68.69517543859638
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -73.88005523837683
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -74.50059888398437
+          }
+        ],
+        "signalExperimentBrier": 0.7624836518061071
       }
     },
     {
@@ -108668,6 +109018,76 @@
           "up": 22.50187839084281
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 3495,
+        "eligible": true,
+        "reason": null,
+        "error": -5,
+        "direction": "stable",
+        "brier": 0.4556213111792219,
+        "returnPct": -0.14285714285714457,
+        "baselineError": -5,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -5
+          },
+          {
+            "name": "Médiane récente",
+            "error": -5
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -0.49265298624322895
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -0.07042253521149178
+          },
+          {
+            "name": "Retour partiel",
+            "error": -5
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 3.3788483711805384
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 1.003981603822922
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 11.459464912860767
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 1.1656344160332992
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 10.50956077798719
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -12.23353263782974
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -5
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 14.868653412885578
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -2.324310667743248
+          }
+        ],
+        "signalExperimentBrier": 0.5615986426618909
       }
     },
     {
@@ -108774,6 +109194,76 @@
           "up": 27.184466019417474
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 13950,
+        "eligible": true,
+        "reason": null,
+        "error": -50,
+        "direction": "stable",
+        "brier": 0.5634838344801583,
+        "returnPct": -0.3571428571428559,
+        "baselineError": -50,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -50
+          },
+          {
+            "name": "Médiane récente",
+            "error": -50
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -14.895419641901753
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -80.49721655909525
+          },
+          {
+            "name": "Retour partiel",
+            "error": -4.41389290882762
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -50.4994301290717
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -42.50801884626708
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -30.540950687001896
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -38.87477852605116
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -28.1532773990657
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -36.69645428752847
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -50
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -32.81959189475674
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -54.76156766938766
+          }
+        ],
+        "signalExperimentBrier": 0.5634838344801583
       }
     },
     {
@@ -108880,6 +109370,76 @@
           "up": 25.24271844660194
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 37150,
+        "eligible": true,
+        "reason": null,
+        "error": -49.54760758176417,
+        "direction": "down",
+        "brier": 0.8438118578565369,
+        "returnPct": -0.5887075194005886,
+        "baselineError": -220,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -220
+          },
+          {
+            "name": "Médiane récente",
+            "error": -190.1914384472184
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -185.14287634761422
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -220.23472690492054
+          },
+          {
+            "name": "Retour partiel",
+            "error": -220
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -264.77882301520003
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -252.4593643015396
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -186.3798338669294
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -207.1794896855863
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -131.70336803384998
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -189.77799791673897
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -220
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -49.54760758176417
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -224.2970931368618
+          }
+        ],
+        "signalExperimentBrier": 0.8438118578565369
       }
     },
     {
@@ -108986,6 +109546,72 @@
           "up": 34.95145631067961
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 7580,
+        "eligible": true,
+        "reason": null,
+        "error": -15,
+        "direction": "stable",
+        "brier": 0.692996512395136,
+        "returnPct": -0.19749835418038098,
+        "baselineError": -15,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -15
+          },
+          {
+            "name": "Médiane récente",
+            "error": -8.310334703464832
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 13.610620134369128
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -19.68908010726409
+          },
+          {
+            "name": "Retour partiel",
+            "error": -15
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -57.124144789832826
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -46.171333363380654
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -49.06015162616404
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -25.54023202081953
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -29.738934516516565
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -15
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -36.463857717425526
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -24.467802942126582
+          }
+        ],
+        "signalExperimentBrier": 0.692996512395136
       }
     },
     {
@@ -109092,6 +109718,76 @@
           "up": 20.453333257650527
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 2800,
+        "eligible": true,
+        "reason": null,
+        "error": -95,
+        "direction": "down",
+        "brier": 0.9409322811509359,
+        "returnPct": -3.2815198618307395,
+        "baselineError": -95,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -95
+          },
+          {
+            "name": "Médiane récente",
+            "error": -95
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -95.08901935521362
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -96.51217994122544
+          },
+          {
+            "name": "Retour partiel",
+            "error": -89.96521739130412
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -79.62470972024676
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -82.55596691466599
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -82.68375042660591
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -89.31664880090693
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -83.27507429267143
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -97.99059590683646
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -95
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -84.0723729204642
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -91.76988981206114
+          }
+        ],
+        "signalExperimentBrier": 0.9220473183146385
       }
     },
     {
@@ -109198,6 +109894,76 @@
           "up": 39.80582524271845
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 19895,
+        "eligible": true,
+        "reason": null,
+        "error": 700,
+        "direction": "up",
+        "brier": 0.5436893203883495,
+        "returnPct": 3.6467830164105264,
+        "baselineError": 700,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 700
+          },
+          {
+            "name": "Médiane récente",
+            "error": 700
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 704.692024983673
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 714.024745862971
+          },
+          {
+            "name": "Retour partiel",
+            "error": 576.9863578680197
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 649.8134947757862
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 658.6228542166755
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 708.9414521623694
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 671.5824915721241
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 621.9803456204172
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 673.4405909194902
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 700
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 601.4326955754186
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 683.8484450690921
+          }
+        ],
+        "signalExperimentBrier": 0.7190540064129506
       }
     },
     {
@@ -109304,6 +110070,76 @@
           "up": 35.911576944853444
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 3925,
+        "eligible": true,
+        "reason": null,
+        "error": 25,
+        "direction": "up",
+        "brier": 0.6161280781370454,
+        "returnPct": 0.6410256410256387,
+        "baselineError": 25,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 25
+          },
+          {
+            "name": "Médiane récente",
+            "error": 29.75609756097583
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 29.53131951296973
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 44.29543573144974
+          },
+          {
+            "name": "Retour partiel",
+            "error": 23.75160051216335
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 15.170201604760678
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 12.325940799694763
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 6.019083285286797
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 22.018979612083513
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 11.377337059035199
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 13.76632424765603
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 25
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 0.4514916830758011
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 23.932191743460862
+          }
+        ],
+        "signalExperimentBrier": 0.6161280781370454
       }
     },
     {
@@ -109410,6 +110246,76 @@
           "up": 27.184466019417474
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1330,
+        "eligible": true,
+        "reason": null,
+        "error": -30,
+        "direction": "down",
+        "brier": 0.31614666792346124,
+        "returnPct": -2.2058823529411797,
+        "baselineError": -30,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -30
+          },
+          {
+            "name": "Médiane récente",
+            "error": -30
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -25.803955800862468
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -27.09187965740557
+          },
+          {
+            "name": "Retour partiel",
+            "error": -30
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -40.01207807595006
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -35.093935064379366
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -30.33970534690775
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -31.166739821098645
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -31.82685650721487
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -32.90843787288577
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -30
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -31.488416825975946
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -27.693389618232686
+          }
+        ],
+        "signalExperimentBrier": 0.31614666792346124
       }
     },
     {
@@ -109516,6 +110422,76 @@
           "up": 28.512967821034852
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 39445,
+        "eligible": true,
+        "reason": null,
+        "error": -555,
+        "direction": "down",
+        "brier": 0.6526546391162239,
+        "returnPct": -1.387499999999997,
+        "baselineError": -555,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -555
+          },
+          {
+            "name": "Médiane récente",
+            "error": -344.4736842105267
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -500.2459552134678
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -810.407109257234
+          },
+          {
+            "name": "Retour partiel",
+            "error": -192.30569948186167
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -724.130643254517
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -685.4492994996108
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -816.656364154529
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -605.9904344427268
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -835.5140161793242
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -856.4683930128376
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -555
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -805.0469671313549
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -548.4941426407531
+          }
+        ],
+        "signalExperimentBrier": 0.6526546391162239
       }
     },
     {
@@ -109622,6 +110598,76 @@
           "up": 36.89320388349515
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 7780,
+        "eligible": true,
+        "reason": null,
+        "error": -15,
+        "direction": "stable",
+        "brier": 0.7744367989442926,
+        "returnPct": -0.19243104554201862,
+        "baselineError": -15,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -15
+          },
+          {
+            "name": "Médiane récente",
+            "error": -15
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -14.61973875604599
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -62.19272722397545
+          },
+          {
+            "name": "Retour partiel",
+            "error": -16.249198717948275
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 4.116281131049618
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 10.926003019271775
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -24.46896319161351
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -18.304156378724656
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -35.35712988080377
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -33.26949862036781
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -15
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -13.265978471340532
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -11.498139477080258
+          }
+        ],
+        "signalExperimentBrier": 0.7744367989442926
       }
     },
     {
@@ -109728,6 +110774,76 @@
           "up": 23.300970873786408
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 20100,
+        "eligible": true,
+        "reason": null,
+        "error": -310,
+        "direction": "down",
+        "brier": 0.8536148553115279,
+        "returnPct": -1.5188633023027975,
+        "baselineError": -310,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -310
+          },
+          {
+            "name": "Médiane récente",
+            "error": -262.46506496690563
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -286.89620668286807
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -302.5102756202905
+          },
+          {
+            "name": "Retour partiel",
+            "error": -232.59326038298968
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -238.94012748304522
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -229.00352911646405
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -249.65320174917724
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -261.4877067019843
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -239.68396994956493
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -257.50025466031366
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -310
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -221.58421261892
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -292.25759073753943
+          }
+        ],
+        "signalExperimentBrier": 0.8536148553115279
       }
     },
     {
@@ -109834,6 +110950,76 @@
           "up": 25.24271844660194
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 43000,
+        "eligible": true,
+        "reason": null,
+        "error": 0,
+        "direction": "stable",
+        "brier": 0.47733056838533316,
+        "returnPct": 0,
+        "baselineError": 0,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 0
+          },
+          {
+            "name": "Médiane récente",
+            "error": 0
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 99.6927624386808
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -449.7844272844304
+          },
+          {
+            "name": "Retour partiel",
+            "error": 0
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -10.412459160914295
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -17.952383771174937
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -6.4367868966801325
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -42.511464859126136
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -36.27243130903662
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 151.5550944657225
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 0
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -23.853835221925692
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 1.2256260451104026
+          }
+        ],
+        "signalExperimentBrier": 0.47733056838533316
       }
     },
     {
@@ -109940,6 +111126,76 @@
           "up": 31.06796116504854
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 2700,
+        "eligible": true,
+        "reason": null,
+        "error": 125,
+        "direction": "up",
+        "brier": 0.7139221415779057,
+        "returnPct": 4.854368932038833,
+        "baselineError": 125,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 125
+          },
+          {
+            "name": "Médiane récente",
+            "error": 133.25320512820508
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 138.3083555864655
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 121.07470403701973
+          },
+          {
+            "name": "Retour partiel",
+            "error": 171.94010416666697
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 123.3077079518589
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 129.36845488640483
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 126.65779995950743
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 131.60958253708122
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 115.76753887896803
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 109.9308445106958
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 125
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 117.76704091289275
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 124.7163541866671
+          }
+        ],
+        "signalExperimentBrier": 0.7139221415779057
       }
     },
     {
@@ -110046,6 +111302,72 @@
           "up": 31.06796116504854
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1780,
+        "eligible": true,
+        "reason": null,
+        "error": -100,
+        "direction": "down",
+        "brier": 0.5612216042982372,
+        "returnPct": -5.319148936170215,
+        "baselineError": -100,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -100
+          },
+          {
+            "name": "Médiane récente",
+            "error": -100
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -104.44521550637728
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -100.70332355816208
+          },
+          {
+            "name": "Retour partiel",
+            "error": -94.94623655913983
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -94.61959271334104
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -103.7949086462445
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -101.15147935866344
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -109.81620439446169
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -87.03758714886158
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -100
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -107.63676731861506
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -101.61409373985589
+          }
+        ],
+        "signalExperimentBrier": 0.5612216042982372
       }
     },
     {
@@ -110152,6 +111474,76 @@
           "up": 29.126213592233007
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1245,
+        "eligible": true,
+        "reason": null,
+        "error": -5,
+        "direction": "stable",
+        "brier": 0.8059195023093599,
+        "returnPct": -0.40000000000000036,
+        "baselineError": -5,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -5
+          },
+          {
+            "name": "Médiane récente",
+            "error": 0.2521008403361975
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -5.130337256367966
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -11.251412337398051
+          },
+          {
+            "name": "Retour partiel",
+            "error": -5
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 17.03095715793779
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 12.700812930637085
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 8.525841980943596
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 2.4245083417320075
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 9.95139882893045
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -3.420648847700022
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -5
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 8.461081614688055
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 0.5167528823533303
+          }
+        ],
+        "signalExperimentBrier": 0.610849618277693
       }
     },
     {
@@ -110258,6 +111650,76 @@
           "up": 27.184466019417474
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 3700,
+        "eligible": true,
+        "reason": null,
+        "error": -15,
+        "direction": "stable",
+        "brier": 0.5272881515694222,
+        "returnPct": -0.40376850605652326,
+        "baselineError": -15,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -15
+          },
+          {
+            "name": "Médiane récente",
+            "error": -15
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -13.257333481912156
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -6.631042390920811
+          },
+          {
+            "name": "Retour partiel",
+            "error": -26.115359042552882
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -22.941528715553886
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -20.976400180305063
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -23.411945873813238
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -18.36749113503447
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -21.29570384621684
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -28.659024513430268
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -15
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -22.804634153953884
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -14.623476951704106
+          }
+        ],
+        "signalExperimentBrier": 0.5272881515694222
       }
     },
     {
@@ -110364,6 +111826,76 @@
           "up": 23.300970873786408
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1585,
+        "eligible": true,
+        "reason": null,
+        "error": 0,
+        "direction": "stable",
+        "brier": 0.49787915920444903,
+        "returnPct": 0,
+        "baselineError": 0,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 0
+          },
+          {
+            "name": "Médiane récente",
+            "error": 0
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 8.096844040500855
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 1.485937500000091
+          },
+          {
+            "name": "Retour partiel",
+            "error": 0
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -0.3788020032932309
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 0.3107871593706477
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 11.166973726198421
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 3.6691034960242632
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 12.239657029013415
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 17.729741044850016
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 0
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 10.726633394038117
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 1.7164597629046057
+          }
+        ],
+        "signalExperimentBrier": 0.49787915920444903
       }
     },
     {
@@ -110470,6 +112002,76 @@
           "up": 28.155339805825243
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 3650,
+        "eligible": true,
+        "reason": null,
+        "error": 20,
+        "direction": "up",
+        "brier": 0.7789612593081346,
+        "returnPct": 0.5509641873278293,
+        "baselineError": 20,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 20
+          },
+          {
+            "name": "Médiane récente",
+            "error": 20
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 22.788591058510974
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 35.808877998031676
+          },
+          {
+            "name": "Retour partiel",
+            "error": 15.027397260273574
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 17.288032592461605
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 8.996011681818345
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 19.351742841731266
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 19.263391750128903
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 12.952021388050525
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 21.40944600716466
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 20
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 11.163633794978978
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 19.068564608418455
+          }
+        ],
+        "signalExperimentBrier": 0.7789612593081346
       }
     },
     {
@@ -110576,6 +112178,76 @@
           "up": 19.370012535231393
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1800,
+        "eligible": true,
+        "reason": null,
+        "error": -5,
+        "direction": "stable",
+        "brier": 0.6582585236528901,
+        "returnPct": -0.27700831024930483,
+        "baselineError": -5,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -5
+          },
+          {
+            "name": "Médiane récente",
+            "error": -2.5608108108108354
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -3.177663629264771
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -1.0748928206496657
+          },
+          {
+            "name": "Retour partiel",
+            "error": -5
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 2.7760799538682477
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -3.5578846315777355
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -7.955707045064628
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -3.383586424603436
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -4.598257652509119
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 2.721636329847115
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -5
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -3.5966501389693804
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -2.5467264121284643
+          }
+        ],
+        "signalExperimentBrier": 0.6582585236528901
       }
     },
     {
@@ -110682,6 +112354,76 @@
           "up": 29.126213592233007
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1850,
+        "eligible": true,
+        "reason": null,
+        "error": -135,
+        "direction": "down",
+        "brier": 0.6175888396644358,
+        "returnPct": -6.801007556675065,
+        "baselineError": -135,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -135
+          },
+          {
+            "name": "Médiane récente",
+            "error": -130.03750000000014
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -131.1504185504259
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -133.5913764529721
+          },
+          {
+            "name": "Retour partiel",
+            "error": -136.2468592964824
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -125.07714159917373
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -128.89738667898246
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -130.97902008987558
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -131.63372921830933
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -133.42249401847198
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -134.5355560838659
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -135
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -133.8490322329326
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -132.32875284218767
+          }
+        ],
+        "signalExperimentBrier": 0.6175888396644358
       }
     },
     {
@@ -110788,6 +112530,76 @@
           "up": 33.980582524271846
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 7320,
+        "eligible": true,
+        "reason": null,
+        "error": -30,
+        "direction": "stable",
+        "brier": 0.6351211235743236,
+        "returnPct": -0.40816326530612734,
+        "baselineError": -30,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -30
+          },
+          {
+            "name": "Médiane récente",
+            "error": -32.419354838710206
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -17.13545456257725
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 2.7431670537125683
+          },
+          {
+            "name": "Retour partiel",
+            "error": 8.28124999999909
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -52.75421118511531
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -45.4532848464969
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -64.4369988269882
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -31.770653110625062
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -64.69001569984266
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -54.95831708377409
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -30
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -62.58206906514897
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -31.238363878894233
+          }
+        ],
+        "signalExperimentBrier": 0.6351211235743236
       }
     },
     {
@@ -110894,6 +112706,76 @@
           "up": 33.19252453953298
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 28150,
+        "eligible": true,
+        "reason": null,
+        "error": -1845,
+        "direction": "down",
+        "brier": 0.6860264378300702,
+        "returnPct": -6.151025170861812,
+        "baselineError": -1845,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -1845
+          },
+          {
+            "name": "Médiane récente",
+            "error": -1738.63475177305
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -1786.1464740420233
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -1763.8457355823884
+          },
+          {
+            "name": "Retour partiel",
+            "error": -1560.8778114186862
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -1768.3194164698907
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -1748.3362817661655
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -1671.1854074114744
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -1728.7122106162751
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -1687.2469368026104
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -1793.8810595307696
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -1560.8778114186862
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -1560.516563138768
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -1818.8330631367025
+          }
+        ],
+        "signalExperimentBrier": 0.6860264378300702
       }
     },
     {
@@ -111000,6 +112882,76 @@
           "up": 33.00970873786408
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 8500,
+        "eligible": true,
+        "reason": null,
+        "error": 50,
+        "direction": "up",
+        "brier": 0.6743331133942878,
+        "returnPct": 0.591715976331364,
+        "baselineError": 50,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 50
+          },
+          {
+            "name": "Médiane récente",
+            "error": 73.21428571428623
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 71.23903925752347
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 54.05913093824165
+          },
+          {
+            "name": "Retour partiel",
+            "error": 62.57440476190459
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -4.468406993550161
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 3.0877402672249445
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 20.46676111843044
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 39.17418420995455
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 27.003103015196757
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -17.35411159839532
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 50
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 21.16770396315951
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 34.73785511411552
+          }
+        ],
+        "signalExperimentBrier": 0.6743331133942878
       }
     },
     {
@@ -111106,6 +113058,76 @@
           "up": 29.126213592233007
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 7605,
+        "eligible": true,
+        "reason": null,
+        "error": -180,
+        "direction": "down",
+        "brier": 0.5798850032990857,
+        "returnPct": -2.3121387283236983,
+        "baselineError": -180,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -180
+          },
+          {
+            "name": "Médiane récente",
+            "error": -139.97429305912556
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -177.28638261994365
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -179.24823928566911
+          },
+          {
+            "name": "Retour partiel",
+            "error": -204.682942295497
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -139.94722818884657
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -145.7060665747549
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -148.8457128448781
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -164.3948930717861
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -152.2172275265957
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -186.44157970808465
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -180
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -149.58441270661206
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -167.73849428323865
+          }
+        ],
+        "signalExperimentBrier": 0.5798850032990857
       }
     },
     {
@@ -111212,6 +113234,72 @@
           "up": 30.097087378640776
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 11695,
+        "eligible": true,
+        "reason": null,
+        "error": 20,
+        "direction": "stable",
+        "brier": 0.5261570364784616,
+        "returnPct": 0.17130620985010836,
+        "baselineError": 20,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 20
+          },
+          {
+            "name": "Médiane récente",
+            "error": 25.006432246997065
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 25.78278282934116
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 18.27318774779451
+          },
+          {
+            "name": "Retour partiel",
+            "error": 41.40584555651367
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 45.50175728643262
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 40.578496370031644
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 45.25451232620435
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 34.29123367240027
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 47.337171001963725
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 20
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 55.758264079697256
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 20.736732192133786
+          }
+        ],
+        "signalExperimentBrier": 0.5261570364784616
       }
     },
     {
@@ -111318,6 +113406,76 @@
           "up": 25.467408643248458
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 5465,
+        "eligible": true,
+        "reason": null,
+        "error": -135,
+        "direction": "down",
+        "brier": 0.8400734012839374,
+        "returnPct": -2.4107142857142883,
+        "baselineError": -135,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -135
+          },
+          {
+            "name": "Médiane récente",
+            "error": -135
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -133.57611489991632
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -141.7791343536319
+          },
+          {
+            "name": "Retour partiel",
+            "error": -135
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -124.25899311307148
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -129.14613610323886
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -119.4927072819637
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -130.89809908111147
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -123.07411248734661
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -122.22169747129101
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -135
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -119.73036551235145
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -131.88273204452435
+          }
+        ],
+        "signalExperimentBrier": 0.8400734012839374
       }
     },
     {
@@ -111424,6 +113582,76 @@
           "up": 29.126213592233007
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 4495,
+        "eligible": true,
+        "reason": null,
+        "error": 15,
+        "direction": "stable",
+        "brier": 0.6975209727589781,
+        "returnPct": 0.33482142857141906,
+        "baselineError": 15,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 15
+          },
+          {
+            "name": "Médiane récente",
+            "error": 22.474972191324014
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 24.19676726131729
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 6.888554080254835
+          },
+          {
+            "name": "Retour partiel",
+            "error": 15
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 25.530468758686766
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 20.23666874241553
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 28.785868147995643
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 19.643345179337302
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 18.353962049264737
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 18.838973389086277
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 15
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 22.543608774815766
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 21.13707017304114
+          }
+        ],
+        "signalExperimentBrier": 0.7837703471291972
       }
     },
     {
@@ -111530,6 +113758,76 @@
           "up": 33.00970873786408
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 7990,
+        "eligible": true,
+        "reason": null,
+        "error": 0,
+        "direction": "stable",
+        "brier": 0.5977943255726269,
+        "returnPct": 0,
+        "baselineError": 0,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 0
+          },
+          {
+            "name": "Médiane récente",
+            "error": 0
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 7.344478013736989
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -9.206084290834951
+          },
+          {
+            "name": "Retour partiel",
+            "error": 0
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 1.716237125763655
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -7.706555816782384
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -12.472275137924044
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -3.001216203115291
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -6.864036530644626
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 1.6702422159860362
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 0
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -2.167153347835665
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -0.3969488319216907
+          }
+        ],
+        "signalExperimentBrier": 0.5977943255726269
       }
     },
     {
@@ -111636,6 +113934,76 @@
           "up": 36.89320388349515
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 29000,
+        "eligible": true,
+        "reason": null,
+        "error": 0,
+        "direction": "stable",
+        "brier": 0.6754642284852482,
+        "returnPct": 0,
+        "baselineError": 0,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 0
+          },
+          {
+            "name": "Médiane récente",
+            "error": 224.36698968427663
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 57.9184559300993
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 86.5945743592747
+          },
+          {
+            "name": "Retour partiel",
+            "error": 125.89896509384562
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -206.44018207059344
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -221.1974398125385
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -96.25610714007416
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -27.93391462048021
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -173.9682383046238
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -57.90572376494674
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 0
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -177.63020209655951
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -69.86382146925098
+          }
+        ],
+        "signalExperimentBrier": 0.4992822498208007
       }
     },
     {
@@ -111742,6 +114110,72 @@
           "up": 24.26862355747167
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 49,
+        "eligible": true,
+        "reason": null,
+        "error": -1,
+        "direction": "down",
+        "brier": 0.5198336389317963,
+        "returnPct": -2.0000000000000018,
+        "baselineError": -1,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -1
+          },
+          {
+            "name": "Médiane récente",
+            "error": -1
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -0.7984097659781497
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -1.0040016006402581
+          },
+          {
+            "name": "Retour partiel",
+            "error": -1.2450980392156836
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -0.7529599365394191
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -0.8047593619634696
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -0.7931900230558426
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -0.9212215291615777
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -0.8727987546166815
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -1
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -0.8827983942011031
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -0.9139314865142438
+          }
+        ],
+        "signalExperimentBrier": 0.5198336389317963
       }
     },
     {
@@ -111848,6 +114282,76 @@
           "up": 22.330097087378643
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 16625,
+        "eligible": true,
+        "reason": null,
+        "error": 25,
+        "direction": "stable",
+        "brier": 0.5182392308417381,
+        "returnPct": 0.1506024096385561,
+        "baselineError": 25,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 25
+          },
+          {
+            "name": "Médiane récente",
+            "error": 74.6067945894938
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 30.99934510224557
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 16.84292261567316
+          },
+          {
+            "name": "Retour partiel",
+            "error": 0.14970059880215558
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 92.10643819024335
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 67.68611348464401
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 81.07727683125268
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 51.901730273682915
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 75.85172453269479
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 47.603150095139426
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 25
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 77.57059227069476
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 37.74952313796166
+          }
+        ],
+        "signalExperimentBrier": 0.5182392308417381
       }
     },
     {
@@ -111954,6 +114458,76 @@
           "up": 33.00970873786408
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 2755,
+        "eligible": true,
+        "reason": null,
+        "error": -5,
+        "direction": "stable",
+        "brier": 0.6160806862098218,
+        "returnPct": -0.18115942028985588,
+        "baselineError": -5,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -5
+          },
+          {
+            "name": "Médiane récente",
+            "error": -5
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -9.331569371632213
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -35.51304188144968
+          },
+          {
+            "name": "Retour partiel",
+            "error": -9.964028776978466
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -24.970426222187598
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -21.69391101880001
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -4.0749535628579
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -14.74868996553323
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -18.60875333830927
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -10.011227767195578
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -5
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -21.990238633487024
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -7.996917637483875
+          }
+        ],
+        "signalExperimentBrier": 0.6342279249029317
       }
     },
     {
@@ -112060,6 +114634,76 @@
           "up": 34.95145631067961
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 3015,
+        "eligible": true,
+        "reason": null,
+        "error": -90,
+        "direction": "down",
+        "brier": 0.4011688189273259,
+        "returnPct": -2.898550724637683,
+        "baselineError": -90,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -90
+          },
+          {
+            "name": "Médiane récente",
+            "error": -68.73287671232856
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -78.91280223905596
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -49.51622553034122
+          },
+          {
+            "name": "Retour partiel",
+            "error": -113.04492187499955
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -77.98739801432748
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -84.77846836742128
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -92.0920844771722
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -82.17564856126955
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -86.35214385310383
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -82.77488942151285
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -90
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -82.804354662263
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -83.6907658389332
+          }
+        ],
+        "signalExperimentBrier": 0.4011688189273259
       }
     },
     {
@@ -112166,6 +114810,76 @@
           "up": 19.41747572815534
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 2500,
+        "eligible": true,
+        "reason": null,
+        "error": 0,
+        "direction": "stable",
+        "brier": 0.42152889056461496,
+        "returnPct": 0,
+        "baselineError": 0,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 0
+          },
+          {
+            "name": "Médiane récente",
+            "error": 5
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 8.863813755104275
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 1.5427078422126215
+          },
+          {
+            "name": "Retour partiel",
+            "error": -6.188118811881395
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 10.519527587431185
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 7.131798135039389
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 4.193721121567705
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 4.32002360853312
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 6.489877829617399
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -3.624997086989424
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 0
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 5.7968653812822595
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 3.795451359746494
+          }
+        ],
+        "signalExperimentBrier": 0.42152889056461496
       }
     },
     {
@@ -112272,6 +114986,76 @@
           "up": 29.126213592233007
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1505,
+        "eligible": true,
+        "reason": null,
+        "error": -75,
+        "direction": "down",
+        "brier": 0.6175888396644358,
+        "returnPct": -4.746835443037978,
+        "baselineError": -75,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -75
+          },
+          {
+            "name": "Médiane récente",
+            "error": -72.66961651917404
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -72.52536279989522
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -91.04401285019321
+          },
+          {
+            "name": "Retour partiel",
+            "error": -77.48427672955972
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -66.74225689586729
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -69.00297146971002
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -70.34324731738752
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -74.7403546035116
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -76.7457006071927
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -76.4677972489817
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -75
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -76.35032458158344
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -73.77110753196166
+          }
+        ],
+        "signalExperimentBrier": 0.6175888396644358
       }
     },
     {
@@ -112378,6 +115162,76 @@
           "up": 41.74757281553398
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 2400,
+        "eligible": true,
+        "reason": null,
+        "error": -25,
+        "direction": "down",
+        "brier": 0.5265340748421151,
+        "returnPct": -1.0309278350515427,
+        "baselineError": -25,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -25
+          },
+          {
+            "name": "Médiane récente",
+            "error": -20.03073770491801
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -17.602375750377178
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -23.18654776288622
+          },
+          {
+            "name": "Retour partiel",
+            "error": -26.247427983539183
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": -11.21075543818597
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -13.986266239728593
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": -11.343968841336391
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": -17.124922361754216
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -3.94027541547257
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -2.3639930295262275
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -26.247427983539183
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 5.032428814204195
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": -20.9953123242567
+          }
+        ],
+        "signalExperimentBrier": 0.3897457140403019
       }
     },
     {
@@ -112484,6 +115338,76 @@
           "up": 27.184466019417474
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 1550,
+        "eligible": true,
+        "reason": null,
+        "error": 0,
+        "direction": "stable",
+        "brier": 0.7670845508530493,
+        "returnPct": 0,
+        "baselineError": 0,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 0
+          },
+          {
+            "name": "Médiane récente",
+            "error": 2.348484848484759
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 2.9225167961531042
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -6.385096042582745
+          },
+          {
+            "name": "Retour partiel",
+            "error": 0
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 5.552516675185416
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 4.129309547881803
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 8.56687326548058
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 2.4589040514970293
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 4.957893374398054
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 14.274862880421324
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 0
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 7.566587694972441
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 3.0051300058885317
+          }
+        ],
+        "signalExperimentBrier": 0.7670845508530493
       }
     },
     {
@@ -112590,6 +115514,76 @@
           "up": 31.06796116504854
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 2180,
+        "eligible": true,
+        "reason": null,
+        "error": -10,
+        "direction": "stable",
+        "brier": 0.9412762748609671,
+        "returnPct": -0.45662100456621557,
+        "baselineError": -10,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": -10
+          },
+          {
+            "name": "Médiane récente",
+            "error": -10
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": -17.45882377008411
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": -9.097145877378352
+          },
+          {
+            "name": "Retour partiel",
+            "error": 0.18604651162786467
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 25.35834166084078
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 22.58491634001848
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 15.103028011773858
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 1.1319088417239982
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": -1.5358960489202218
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 11.561816578547678
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": -10
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -1.3166661120521894
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 3.3394077624570855
+          }
+        ],
+        "signalExperimentBrier": 0.9412762748609671
       }
     },
     {
@@ -112696,6 +115690,76 @@
           "up": 29.568654905177617
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 4500,
+        "eligible": true,
+        "reason": null,
+        "error": 0,
+        "direction": "stable",
+        "brier": 1.0231649745734026,
+        "returnPct": 0,
+        "baselineError": 0,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 0
+          },
+          {
+            "name": "Médiane récente",
+            "error": 2.445652173913004
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 12.78594956381221
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 14.374111669606464
+          },
+          {
+            "name": "Retour partiel",
+            "error": -23.25897714907478
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 18.38690271116957
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": 11.051769836944004
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 23.622572603323533
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 8.42328139946676
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 14.235919877366541
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": 28.86403307069122
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 14.374111669606464
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": 14.31897410464444
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 8.000920629589018
+          }
+        ],
+        "signalExperimentBrier": 0.9294489166761991
       }
     },
     {
@@ -112802,6 +115866,76 @@
           "up": 33.00970873786408
         },
         "support": "fragile"
+      },
+      "outcome": {
+        "date": "2026-12-14",
+        "close": 10500,
+        "eligible": true,
+        "reason": null,
+        "error": 140,
+        "direction": "up",
+        "brier": 0.6743331133942878,
+        "returnPct": 1.3513513513513598,
+        "baselineError": 140,
+        "candidateErrors": [
+          {
+            "name": "Cours inchangé",
+            "error": 140
+          },
+          {
+            "name": "Médiane récente",
+            "error": 202.28956228956304
+          },
+          {
+            "name": "Moyenne atténuée",
+            "error": 182.7616118000533
+          },
+          {
+            "name": "Tendance atténuée",
+            "error": 143.16642626491011
+          },
+          {
+            "name": "Retour partiel",
+            "error": -53.179991067439914
+          },
+          {
+            "name": "Cours et volumes (régression)",
+            "error": 9.059641157919032
+          },
+          {
+            "name": "Marché et secteur (régression)",
+            "error": -5.590079124351178
+          },
+          {
+            "name": "Cours, volumes et limites résiduelles",
+            "error": 41.070272646631565
+          },
+          {
+            "name": "Combinaison pondérée",
+            "error": 79.398650658919
+          },
+          {
+            "name": "Cours et amplitude quotidienne vérifiée",
+            "error": 46.205311620064094
+          },
+          {
+            "name": "Situations de marché similaires (candidat)",
+            "error": -4.44920854369775
+          },
+          {
+            "name": "Choix selon la situation (candidat)",
+            "error": 140
+          },
+          {
+            "name": "Prix moyen, ouverture et volumes",
+            "error": -59.11996452586027
+          },
+          {
+            "name": "Prix, marché et volumes robustes (candidat)",
+            "error": 104.4991614570281
+          }
+        ],
+        "signalExperimentBrier": 0.6743331133942878
       }
     }
   ]

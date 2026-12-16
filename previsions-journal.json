@@ -115937,6 +115937,4831 @@
         ],
         "signalExperimentBrier": 0.6743331133942878
       }
+    },
+    {
+      "id": "NTLC|2026-12-16|j1-2.3.0",
+      "symbol": "NTLC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 11500,
+      "low": 11060.631229235882,
+      "high": 11939.368770764118,
+      "originPrice": 11500,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 11500
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 11455.426356589147
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 11479.344994208292
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 11387.689545246685
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 11574.279966116052
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 11487.868217705978
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 11478.018642482448
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 11497.785438505609
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 11484.476774185743
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 11495.674296720475
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 11506.668248011447
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 11500
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 11504.597575071259
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 11481.939078426662
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 47.69274029817336,
+          "stable": 25.999629728152403,
+          "up": 26.30762997367424
+        },
+        "brier": 0.6706080355498388,
+        "incumbentBrier": 0.6692636833448389,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 36.89320388349515,
+          "stable": 40.77669902912621,
+          "up": 22.330097087378643
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "PALC|2026-12-16|j1-2.3.0",
+      "symbol": "PALC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 7580,
+      "low": 7447.55376344086,
+      "high": 7712.446236559141,
+      "originPrice": 7580,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 7580
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 7567.491749174917
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 7581.013452242215
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 7588.843779709106
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 7572.470198675497
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 7541.012059176508
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 7536.755335763399
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 7519.350287372383
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 7554.406705843359
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 7502.6905261342545
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 7565.046788875181
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 7580
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 7514.947993936864
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 7565.265030986917
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -1.431400279319739,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": false,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 38.83495145631068,
+          "stable": 30.097087378640776,
+          "up": 31.06796116504854
+        },
+        "brier": 0.6771905799356039,
+        "incumbentBrier": 0.6752086637732849,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 38.83495145631068,
+          "stable": 30.097087378640776,
+          "up": 31.06796116504854
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SPHC|2026-12-16|j1-2.3.0",
+      "symbol": "SPHC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 7690,
+      "low": 7495.186666666666,
+      "high": 7884.813333333334,
+      "originPrice": 7690,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 7690
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 7664.869281045751
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 7687.971684317224
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 7694.6446912334995
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 7641.296666666667
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 7714.950956438513
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 7701.9266287891205
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 7661.610823981951
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 7679.666514729153
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 7663.00266705934
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 7639.818417844946
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 7641.296666666667
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 7650.981607997354
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 7691.212150653173
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": false,
+      "regime": "active",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 35.92233009708738,
+          "stable": 25.24271844660194,
+          "up": 38.83495145631068
+        },
+        "brier": 0.6754717979153091,
+        "incumbentBrier": 0.6757042115328619,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 35.92233009708738,
+          "stable": 25.24271844660194,
+          "up": 38.83495145631068
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SMBC|2026-12-16|j1-2.3.0",
+      "symbol": "SMBC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 17500,
+      "low": 16838.888888888887,
+      "high": 18161.111111111113,
+      "originPrice": 17500,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 17500
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 17500
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 17509.605873067867
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 17471.484296750077
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 17621.527777777777
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 17528.353405354155
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 17522.29141463357
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 17524.168414695072
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 17523.668957900296
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 17531.94309972483
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 17600.393916027893
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 17500
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 17478.52775527
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 17506.18219774353
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "ENE",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [
+        {
+          "key": "SMBC|notation|2026-12-15",
+          "category": "notation",
+          "symbol": "SMBC",
+          "publishedDate": "2026-12-15",
+          "firstSeenAt": "2026-12-16T17:58:31.064214+00:00",
+          "title": "SMB CI : SMB CI _ Notation Financiere",
+          "url": "https://www.sikafinance.com/docs/smb-ci-smb-ci--notation-financiere.pdf",
+          "provider": "Sika Finance"
+        }
+      ],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 37.046640991219434,
+          "stable": 31.58340235645887,
+          "up": 31.369956652321708
+        },
+        "brier": 0.6775012298932019,
+        "incumbentBrier": 0.6744876144691844,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 37.046640991219434,
+          "stable": 31.58340235645887,
+          "up": 31.369956652321708
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "TTLC|2026-12-16|j1-2.3.0",
+      "symbol": "TTLC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2800,
+      "low": 2708.1967213114754,
+      "high": 2891.8032786885246,
+      "originPrice": 2800,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2800
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2795
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2795.677295393713
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 2790.3277905472846
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2797.4910394265235
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 2808.000601152729
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 2804.048396316306
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 2794.881754274421
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 2799.6644577842208
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 2810.4176489530455
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 2834.343398001664
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2800
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 2802.89323765121
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2800.0830471365207
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -0.40945667312626277,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "ENE",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 33.00970873786408,
+          "stable": 31.06796116504854,
+          "up": 35.92233009708738
+        },
+        "brier": 0.6736393667780561,
+        "incumbentBrier": 0.6720658323046781,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 29.009657150663116,
+          "stable": 36.937244951465836,
+          "up": 34.05309789787106
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "TTLS|2026-12-16|j1-2.3.0",
+      "symbol": "TTLS",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 3480,
+      "low": 3383.3333333333335,
+      "high": 3576.6666666666665,
+      "originPrice": 3480,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 3480
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 3480
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 3475.0205738925897
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 3478.0092949110976
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 3480
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 3475.125744366191
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 3472.6100137821795
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 3463.7201921574306
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 3473.6560274144867
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 3458.1459059022213
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 3457.2906757707133
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 3480
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 3461.6261268533453
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 3477.8935123683355
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "ENE",
+      "pilotMember": true,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 28.892159910463917,
+          "stable": 50.79267261511937,
+          "up": 20.31516747441669
+        },
+        "brier": 0.6893306146896739,
+        "incumbentBrier": 0.6886731487307991,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 28.892159910463917,
+          "stable": 50.79267261511937,
+          "up": 20.31516747441669
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "ECOC|2026-12-16|j1-2.3.0",
+      "symbol": "ECOC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 14000,
+      "low": 13740.74074074074,
+      "high": 14259.259259259261,
+      "originPrice": 14000,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 14000
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 14000
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 13976.502245969696
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 14030.51513770605
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 14000
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 14049.158177703297
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 14007.092305067838
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 13999.228858350329
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 14006.269658923413
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 13992.217535529402
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": null
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 14000
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 13997.486402864995
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 14003.704032145495
+        }
+      ],
+      "selectionGuard": {
+        "allow": true,
+        "n": 60,
+        "gain": 3.5860841429905865,
+        "wins": 2,
+        "reason": "La procédure complète réduit l’erreur récente de plus de 1 % et gagne sur au moins deux sous-périodes.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "trend_down",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 26.114702713474504,
+          "stable": 48.28982881792802,
+          "up": 25.59546846859748
+        },
+        "brier": 0.6588788726429644,
+        "incumbentBrier": 0.6575011463623863,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 26.114702713474504,
+          "stable": 48.28982881792802,
+          "up": 25.59546846859748
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SGBC|2026-12-16|j1-2.3.0",
+      "symbol": "SGBC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 37000,
+      "low": 36518.22916666667,
+      "high": 37481.77083333333,
+      "originPrice": 37000,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 37000
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 36954.80843404474
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 36953.74706947689
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 36963.27838705808
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 37037.34858681023
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 37075.381598699474
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 37056.00663928828
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 37027.568808123004
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 36997.94568691048
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 36923.028850973395
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 37025.39464644927
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 37000
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 36803.24704349658
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 37012.18594607364
+        }
+      ],
+      "selectionGuard": {
+        "allow": true,
+        "n": 60,
+        "gain": 2.2677980131461495,
+        "wins": 2,
+        "reason": "La procédure complète réduit l’erreur récente de plus de 1 % et gagne sur au moins deux sous-périodes.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": true,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 29.27286462451792,
+          "stable": 46.595522064473535,
+          "up": 24.131613311008575
+        },
+        "brier": 0.6348296783334711,
+        "incumbentBrier": 0.6413047353494117,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 27.184466019417474,
+          "stable": 47.57281553398058,
+          "up": 25.24271844660194
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SIBC|2026-12-16|j1-2.3.0",
+      "symbol": "SIBC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 7105,
+      "low": 6947.559659090909,
+      "high": 7262.440340909091,
+      "originPrice": 7105,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 7105
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 7097.983870967742
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 7076.480643029054
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 7072.229279534726
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 7175.809966216216
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 7094.776980040206
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 7089.872181539846
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 7100.106124206507
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 7101.6432413846405
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 7102.996981254871
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 7095.762300125042
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 7105
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 7107.802624147112
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 7105.465743360093
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": true,
+      "regime": "active",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 33.980582524271846,
+          "stable": 33.00970873786408,
+          "up": 33.00970873786408
+        },
+        "brier": 0.6641779805924896,
+        "incumbentBrier": 0.6632270914286253,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 33.980582524271846,
+          "stable": 33.00970873786408,
+          "up": 33.00970873786408
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "ONTBF|2026-12-16|j1-2.3.0",
+      "symbol": "ONTBF",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2785,
+      "low": 2693.7672413793107,
+      "high": 2876.2327586206893,
+      "originPrice": 2785,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2785
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2785
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2782.5447953012344
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 2776.7740248004498
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2757.7215485074626
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 2795.1498620704856
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 2788.5182204530215
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 2787.0428975103982
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 2782.413063470992
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 2787.415251477258
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 2764.9191466788725
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2785
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 2768.515393285224
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2784.9647682055997
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "TEL",
+      "pilotMember": false,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 25.24271844660194,
+          "stable": 51.45631067961165,
+          "up": 23.300970873786408
+        },
+        "brier": 0.6534835428882048,
+        "incumbentBrier": 0.6520491134675802,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 25.24271844660194,
+          "stable": 51.45631067961165,
+          "up": 23.300970873786408
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "ORAC|2026-12-16|j1-2.3.0",
+      "symbol": "ORAC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 21000,
+      "low": 20281.48507643776,
+      "high": 21718.514923562245,
+      "originPrice": 21000,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 21000
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 21022.222222222226
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 21056.240369539588
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 21106.329734628693
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 20871.951219512193
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 20985.120267096532
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 20950.197617575624
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 20957.159544678154
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 20991.524585198953
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 20960.90071767934
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": null
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 21000
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 20944.726113309935
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 20988.86935452663
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "TEL",
+      "pilotMember": true,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 29.126213592233007,
+          "stable": 30.097087378640776,
+          "up": 40.77669902912621
+        },
+        "brier": 0.6710797765337239,
+        "incumbentBrier": 0.6737338379337084,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 29.126213592233007,
+          "stable": 30.097087378640776,
+          "up": 40.77669902912621
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SNTS|2026-12-16|j1-2.3.0",
+      "symbol": "SNTS",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 3800,
+      "low": 3662.6506024096384,
+      "high": 3937.3493975903616,
+      "originPrice": 3800,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 3800
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 3795.128205128205
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 3793.3691020777874
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 3781.6578922109557
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 3812.3376623376626
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 3803.0961723817168
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 3798.745833124594
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 3793.956513618218
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 3796.8433812250487
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 3793.682310639908
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": null
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 3800
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 3810.466542284702
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 3796.5947147937177
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "TEL",
+      "pilotMember": true,
+      "regime": "trend_down",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 39.181864179697044,
+          "stable": 31.55864733649833,
+          "up": 29.25948848380463
+        },
+        "brier": 0.6075970750457546,
+        "incumbentBrier": 0.6069714834361526,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 39.181864179697044,
+          "stable": 31.55864733649833,
+          "up": 29.25948848380463
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SCRC|2026-12-16|j1-2.3.0",
+      "symbol": "SCRC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1330,
+      "low": 1256.403162055336,
+      "high": 1403.596837944664,
+      "originPrice": 1330,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1330
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1330
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1328.9137673784776
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1327.0736391571554
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1332.4813432835822
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1331.120953276177
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1329.5631716749804
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1326.2944680291614
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1328.6415550496151
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1322.7535874055318
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1331.4544985249804
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1330
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1325.381313622896
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1326.65444207734
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -0.19853652032408853,
+        "wins": 1,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": true,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 55.33980582524271,
+          "stable": 17.475728155339805,
+          "up": 27.184466019417474
+        },
+        "brier": 0.6493081152622796,
+        "incumbentBrier": 0.6488232417201599,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "down",
+        "probabilities": {
+          "down": 55.33980582524271,
+          "stable": 17.475728155339805,
+          "up": 27.184466019417474
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SLBC|2026-12-16|j1-2.3.0",
+      "symbol": "SLBC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 37500,
+      "low": 36247.016706443916,
+      "high": 38752.983293556084,
+      "originPrice": 37500,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 37500
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 37288.471289136774
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 37408.30507639412
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 37456.653127606674
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 37860.57692307692
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 37945.96267129687
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 37843.851714435405
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 37765.982887416394
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 37648.651520411964
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 37773.742373720735
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 37431.32347849845
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 37500
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 37736.126242620965
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 37568.31783053416
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -0.22077025022106955,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [
+        {
+          "key": "SLBC|resultats|2026-12-15",
+          "category": "resultats",
+          "symbol": "SLBC",
+          "publishedDate": "2026-12-15",
+          "firstSeenAt": "2026-12-16T17:58:31.064214+00:00",
+          "title": "SOLIBRA CI : SOLIBRA CI _ Rapport dactivites - 3e trimestre 2026",
+          "url": "https://www.sikafinance.com/docs/solibra-ci-solibra-ci--rapport-dactivites--3e-trimestre-2026.pdf",
+          "provider": "Sika Finance"
+        }
+      ],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 27.28948016907662,
+          "stable": 39.38906610284666,
+          "up": 33.32145372807672
+        },
+        "brier": 0.6615332909998111,
+        "incumbentBrier": 0.6583981585120615,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 27.28948016907662,
+          "stable": 39.38906610284666,
+          "up": 33.32145372807672
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SOGC|2026-12-16|j1-2.3.0",
+      "symbol": "SOGC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 7700,
+      "low": 7422.112860892388,
+      "high": 7977.887139107612,
+      "originPrice": 7700,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 7700
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 7700
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 7705.856118062599
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 7690.102179860793
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 7718.569131832798
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 7670.39306177506
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 7674.625294214124
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 7702.600123182148
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 7697.110677267676
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 7710.970387218211
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 7700.885541165429
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 7700
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 7688.775618262572
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 7697.7655991292495
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -2.625652542438406,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": false,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 33.980582524271846,
+          "stable": 30.097087378640776,
+          "up": 35.92233009708738
+        },
+        "brier": 0.6776164619315808,
+        "incumbentBrier": 0.6777410430823986,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 33.980582524271846,
+          "stable": 30.097087378640776,
+          "up": 35.92233009708738
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "STBC|2026-12-16|j1-2.3.0",
+      "symbol": "STBC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 20490,
+      "low": 20178.784909358157,
+      "high": 20801.215090641843,
+      "originPrice": 20490,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 20490
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 20464.944974321348
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 20468.845888567106
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 20529.69075925071
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 20394.50223713647
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 20377.107375929274
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 20396.099477066375
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 20389.644891250708
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 20433.24320037641
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 20387.38435563188
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 20482.708924383427
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 20490
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 20398.970222290573
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 20469.752109773373
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": true,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 26.21359223300971,
+          "stable": 49.51456310679612,
+          "up": 24.271844660194176
+        },
+        "brier": 0.6402158312563226,
+        "incumbentBrier": 0.6370444680328842,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 26.21359223300971,
+          "stable": 49.51456310679612,
+          "up": 24.271844660194176
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "UNLC|2026-12-16|j1-2.3.0",
+      "symbol": "UNLC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 45000,
+      "low": 42065.217391304344,
+      "high": 47934.782608695656,
+      "originPrice": 45000,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 45000
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 45000
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 45167.7095311631
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 45209.3023255814
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 45000
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 44479.65684308928
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 44517.09543240147
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 44669.14375712863
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 44864.53668960297
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 44748.07497008066
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 44486.74841699181
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 45000
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 44760.64661283939
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 44918.97076886427
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CB",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 43.689320388349515,
+          "up": 25.24271844660194
+        },
+        "brier": 0.6832795120210415,
+        "incumbentBrier": 0.6766876943287847,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 43.689320388349515,
+          "up": 25.24271844660194
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "ABJC|2026-12-16|j1-2.3.0",
+      "symbol": "ABJC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2980,
+      "low": 2865.0445103857564,
+      "high": 3094.9554896142436,
+      "originPrice": 2980,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2980
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2980
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2978.0854215660834
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 3024.5283621173185
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2932.107142857143
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 3060.9771284459516
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 3037.8957795651854
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 3026.3036341653346
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 3004.8499450311792
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 3017.4919628269704
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 3061.962889902668
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2980
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 3018.432025443663
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2999.522752016832
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CD",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 34.95145631067961,
+          "stable": 31.06796116504854,
+          "up": 33.980582524271846
+        },
+        "brier": 0.6757134103315706,
+        "incumbentBrier": 0.6748401659989294,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 34.95145631067961,
+          "stable": 31.06796116504854,
+          "up": 33.980582524271846
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BNBC|2026-12-16|j1-2.3.0",
+      "symbol": "BNBC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1790,
+      "low": 1694.787234042553,
+      "high": 1885.2127659574471,
+      "originPrice": 1790,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1790
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1787.6385224274406
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1790.93890006076
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1783.4202460976628
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1792.486111111111
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1795.4484998439407
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1800.5522170828237
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1800.1114063378593
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1793.108523795982
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1796.4693400074648
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1810.1268736249176
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1790
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1797.4788101628303
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1792.4569088325388
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CD",
+      "pilotMember": false,
+      "regime": "active",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 39.80582524271845,
+          "stable": 29.126213592233007,
+          "up": 31.06796116504854
+        },
+        "brier": 0.6683302458339501,
+        "incumbentBrier": 0.6687506423084644,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 39.80582524271845,
+          "stable": 29.126213592233007,
+          "up": 31.06796116504854
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "CFAC|2026-12-16|j1-2.3.0",
+      "symbol": "CFAC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1190,
+      "low": 1135.1973684210527,
+      "high": 1244.8026315789473,
+      "originPrice": 1190,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1190
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1187.6104417670683
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1189.0286890454302
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1189.7246887043382
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1201.9959677419354
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1191.530064061362
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1190.8226157591414
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1191.624986349077
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1191.8855559098886
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1194.2868016565199
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1199.8053732553904
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1190
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1194.9358844127003
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1189.0554214325873
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -5.102134756261445,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CD",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 35.23173928202541,
+          "stable": 29.77658875736896,
+          "up": 34.99167196060562
+        },
+        "brier": 0.6677145642388077,
+        "incumbentBrier": 0.6681812139126269,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 42.71844660194174,
+          "stable": 28.155339805825243,
+          "up": 29.126213592233007
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "LNBB|2026-12-16|j1-2.3.0",
+      "symbol": "LNBB",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 3700,
+      "low": 3612.0150187734666,
+      "high": 3787.9849812265334,
+      "originPrice": 3700,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 3700
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 3697.625160462131
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 3697.8908839523756
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 3692.6076663627323
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 3700
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 3695.4950617872178
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 3699.697049118799
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 3690.001130248039
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 3695.4050788199474
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 3684.9051907111266
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 3694.72406973488
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 3700
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 3688.554823990721
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 3699.1381492525807
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -2.6712697706563704,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Prix moyen, ouverture et volumes"
+      },
+      "sector": "CD",
+      "pilotMember": false,
+      "regime": "active",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 41.74757281553398,
+          "up": 27.184466019417474
+        },
+        "brier": 0.6594309761040031,
+        "incumbentBrier": 0.6610663282045122,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 41.74757281553398,
+          "up": 27.184466019417474
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "NEIC|2026-12-16|j1-2.3.0",
+      "symbol": "NEIC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1585,
+      "low": 1524.8101265822786,
+      "high": 1645.1898734177214,
+      "originPrice": 1585,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1585
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1585
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1578.2062488509218
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1583.5140625
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1585
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1579.7611789418822
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1577.8424425743829
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1564.145791667531
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1578.289641028642
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1564.8325968277252
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1569.1434344269699
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1585
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1567.0497594085255
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1582.6524442673856
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -5.25930825741201,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CD",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 33.980582524271846,
+          "stable": 44.66019417475729,
+          "up": 21.35922330097087
+        },
+        "brier": 0.6527529399288389,
+        "incumbentBrier": 0.6506484145134256,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 33.980582524271846,
+          "stable": 44.66019417475729,
+          "up": 21.35922330097087
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "PRSC|2026-12-16|j1-2.3.0",
+      "symbol": "PRSC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 3885,
+      "low": 3686.182572614108,
+      "high": 4083.817427385892,
+      "originPrice": 3885,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 3885
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 3885
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 3896.3359005546076
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 3894.6892161273217
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 3822.4674657534247
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 3854.7504793207586
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 3838.5429271021662
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 3842.366996680787
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 3862.813409999333
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 3838.2081304846834
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 3873.3180127644814
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 3885
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 3833.012055715931
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 3866.9632337688145
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CD",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [
+        {
+          "key": "PRSC|autre|2026-12-16",
+          "category": "autre",
+          "symbol": "PRSC",
+          "publishedDate": "2026-12-16",
+          "firstSeenAt": "2026-12-16T17:58:31.064214+00:00",
+          "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché",
+          "url": "https://www.sikafinance.com/marches/brvm-tractafric-motors-ci-resiste-a-la-baisse-generalisee-du-marche_66409",
+          "provider": "Sika Finance"
+        }
+      ],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 38.83495145631068,
+          "stable": 31.06796116504854,
+          "up": 30.097087378640776
+        },
+        "brier": 0.6731800728158144,
+        "incumbentBrier": 0.6726247577377137,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 38.83495145631068,
+          "stable": 31.06796116504854,
+          "up": 30.097087378640776
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "UNXC|2026-12-16|j1-2.3.0",
+      "symbol": "UNXC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1755,
+      "low": 1707.958762886598,
+      "high": 1802.0412371134018,
+      "originPrice": 1755,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1755
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1755
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1755.6929373473722
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1750.1263504155124
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1765.9687500000002
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1739.4972604845404
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1745.1024770437468
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1748.1674964513288
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1751.3782928859032
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1748.0609607817303
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1739.545275049831
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1755
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1746.783647560585
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1749.8624756971913
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "CD",
+      "pilotMember": false,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 45.73327988622351,
+          "stable": 36.0564881748118,
+          "up": 18.210231938964707
+        },
+        "brier": 0.6580015503688275,
+        "incumbentBrier": 0.6566858981909803,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 45.73327988622351,
+          "stable": 36.0564881748118,
+          "up": 18.210231938964707
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SHEC|2026-12-16|j1-2.3.0",
+      "symbol": "SHEC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1985,
+      "low": 1910.0943396226414,
+      "high": 2059.9056603773583,
+      "originPrice": 1985,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1985
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1985
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1987.82829440258
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1986.4889166690675
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1985
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1974.923856210703
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1967.9052472321284
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1969.2881078722326
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1979.1439163179125
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1970.6519433498527
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1968.9466645015132
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1985
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1975.0438710588999
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1980.4126382771412
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "ENE",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 34.95145631067961,
+          "stable": 34.95145631067961,
+          "up": 30.097087378640776
+        },
+        "brier": 0.6695398876016557,
+        "incumbentBrier": 0.6693325948432356,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 34.95145631067961,
+          "stable": 34.95145631067961,
+          "up": 30.097087378640776
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BICB|2026-12-16|j1-2.3.0",
+      "symbol": "BICB",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 7220,
+      "low": 7076.420454545454,
+      "high": 7363.579545454546,
+      "originPrice": 7220,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 7220
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 7220
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 7203.151921693583
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 7222.308268844319
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 7209.944289693593
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 7250.70484630541
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 7191.3879465806185
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 7202.475388046128
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 7213.568900611452
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 7201.133399475731
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 7210.833388635863
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 7220
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 7207.799025625427
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 7215.563036057158
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "active",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 32.038834951456316,
+          "stable": 35.92233009708738,
+          "up": 32.038834951456316
+        },
+        "brier": 0.6609282733878769,
+        "incumbentBrier": 0.6594543031940565,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 32.038834951456316,
+          "stable": 35.92233009708738,
+          "up": 32.038834951456316
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BICC|2026-12-16|j1-2.3.0",
+      "symbol": "BICC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 28150,
+      "low": 26872.59068143876,
+      "high": 29427.40931856124,
+      "originPrice": 28150,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 28150
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 28050.17730496454
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 28089.064177476077
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 28094.796042303966
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 28581.777259086364
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 28559.369940114335
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 28472.091119361143
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 28347.594536255503
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 28299.96684260829
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 28325.900795272166
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 28408.24951666674
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 28150
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 28483.74171822337
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 28262.6243191258
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 28.772059658543082,
+          "stable": 30.020748052237998,
+          "up": 41.207192289218916
+        },
+        "brier": 0.6611571009188314,
+        "incumbentBrier": 0.6638220216855232,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 28.772059658543082,
+          "stable": 30.020748052237998,
+          "up": 41.207192289218916
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BOAB|2026-12-16|j1-2.3.0",
+      "symbol": "BOAB",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 8465,
+      "low": 8250.341786108049,
+      "high": 8679.658213891951,
+      "originPrice": 8465,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 8465
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 8465
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 8452.069786220887
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 8483.311827105466
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 8465
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 8447.550447799526
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 8420.281822696907
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 8454.131192245966
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 8454.293902963675
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 8439.658914621328
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 8464.131214164674
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 8465
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 8432.972531755266
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 8447.728665910348
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -3.6629350547201067,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "trend_down",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 32.89002994739326,
+          "stable": 31.015980526902354,
+          "up": 36.09398952570439
+        },
+        "brier": 0.6687909074345133,
+        "incumbentBrier": 0.6675079055099813,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 33.980582524271846,
+          "stable": 32.038834951456316,
+          "up": 33.980582524271846
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BOABF|2026-12-16|j1-2.3.0",
+      "symbol": "BOABF",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 7655,
+      "low": 7461.202531645569,
+      "high": 7848.797468354432,
+      "originPrice": 7655,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 7655
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 7615.64267352185
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 7653.039237924653
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 7632.137075987721
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 7653.7491830065355
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 7615.600928708751
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 7617.069689371074
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 7628.069480506173
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 7633.78208742326
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 7625.156072987947
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 7631.452151571585
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 7655
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 7624.554481550863
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 7634.772828707482
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 36.89320388349515,
+          "stable": 33.00970873786408,
+          "up": 30.097087378640776
+        },
+        "brier": 0.6626265132268307,
+        "incumbentBrier": 0.6596283776427122,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 36.89320388349515,
+          "stable": 33.00970873786408,
+          "up": 30.097087378640776
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BOAC|2026-12-16|j1-2.3.0",
+      "symbol": "BOAC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 11275,
+      "low": 11078.91304347826,
+      "high": 11471.086956521738,
+      "originPrice": 11275,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 11275
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 11270.165094339623
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 11273.73526478824
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 11238.5341091087
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 11330.149456521738
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 11291.407128155706
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 11285.790904746049
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 11328.689013379724
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 11291.648715909114
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 11331.50512774339
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 11196.260431733532
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 11275
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 11314.861253466815
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 11269.853617316925
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": true,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 38.54620299844166,
+          "stable": 37.24499005520607,
+          "up": 24.20880694635228
+        },
+        "brier": 0.6536987523176622,
+        "incumbentBrier": 0.6522961659110654,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 41.74757281553398,
+          "up": 27.184466019417474
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BOAM|2026-12-16|j1-2.3.0",
+      "symbol": "BOAM",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 5480,
+      "low": 5292.361720807726,
+      "high": 5667.638279192274,
+      "originPrice": 5480,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 5480
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 5480
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 5483.480064970466
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 5459.16481296572
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 5484.981818181818
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 5463.239690715669
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 5456.563051458428
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 5438.957418449448
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 5465.72102600798
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 5442.0529580122475
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 5478.078018872754
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 5480
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 5444.630923482279
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 5471.468620625889
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 33.09978878032888,
+          "stable": 44.55957177060443,
+          "up": 22.34063944906671
+        },
+        "brier": 0.6556791216792284,
+        "incumbentBrier": 0.6551246494113987,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 37.86407766990291,
+          "up": 31.06796116504854
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BOAN|2026-12-16|j1-2.3.0",
+      "symbol": "BOAN",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 4400,
+      "low": 4177.582417582417,
+      "high": 4622.417582417583,
+      "originPrice": 4400,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 4400
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 4392.65850945495
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 4405.943338076278
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 4390.656201624955
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 4412.359550561798
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 4366.930075081235
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 4358.382268151212
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 4384.765905991917
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 4388.472901328416
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 4384.816046388723
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 4432.293110077705
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 4400
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 4380.032926037679
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 4386.361448272928
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 33.772926271050814,
+          "stable": 28.875895039070247,
+          "up": 37.351178689878964
+        },
+        "brier": 0.6944250032710247,
+        "incumbentBrier": 0.6984514566052079,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 38.83495145631068,
+          "stable": 33.00970873786408,
+          "up": 28.155339805825243
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "BOAS|2026-12-16|j1-2.3.0",
+      "symbol": "BOAS",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 7895,
+      "low": 7781.477124183007,
+      "high": 8008.522875816993,
+      "originPrice": 7895,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 7895
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 7895
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 7889.4246666859335
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 7893.575949780399
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 7901.230271464647
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 7907.469740177803
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 7879.840901278024
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 7873.286065401458
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 7889.840242487634
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 7873.7992557365405
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 7879.994106839064
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 7895
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 7875.299146809964
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 7890.932791340488
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "calm",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 38.83495145631068,
+          "up": 30.097087378640776
+        },
+        "brier": 0.6725117998575417,
+        "incumbentBrier": 0.671130984021616,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 38.83495145631068,
+          "up": 30.097087378640776
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "CBIBF|2026-12-16|j1-2.3.0",
+      "symbol": "CBIBF",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 28700,
+      "low": 27563.366336633662,
+      "high": 29836.633663366338,
+      "originPrice": 28700,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 28700
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 28700
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 28662.352190963185
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 28671.49996160002
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 28822.85958904109
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 28550.6915270863
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 28537.28540306595
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 28458.754299429947
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 28615.545544966408
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 28498.93573767136
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 28511.86017603292
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 28700
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 28515.002665535838
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 28654.325450912078
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 20.44135530568972,
+          "stable": 44.80594659739548,
+          "up": 34.75269809691478
+        },
+        "brier": 0.660211937125,
+        "incumbentBrier": 0.6617542965101149,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 31.06796116504854,
+          "stable": 32.038834951456316,
+          "up": 36.89320388349515
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "ETIT|2026-12-16|j1-2.3.0",
+      "symbol": "ETIT",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 50,
+      "low": 49,
+      "high": 51,
+      "originPrice": 50,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 50
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 50
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 49.84165813487568
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 50.00400160064026
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 50
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 49.71779809385862
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 49.67366322671643
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 49.59630878236702
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 49.824895429344885
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 49.56084783915191
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 49.78392995014958
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 50
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 49.5038765295914
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 49.87285052671091
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "trend_down",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 42.03424030968505,
+          "stable": 34.974159794754875,
+          "up": 22.991599895560082
+        },
+        "brier": 0.6631380499005954,
+        "incumbentBrier": 0.6599461225014164,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 42.03424030968505,
+          "stable": 34.974159794754875,
+          "up": 22.991599895560082
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "NSBC|2026-12-16|j1-2.3.0",
+      "symbol": "NSBC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 16920,
+      "low": 16343.365109628217,
+      "high": 17496.63489037178,
+      "originPrice": 16920,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 16920
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 16920
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 16952.609855859282
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 16943.00519625245
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 16927.48672566372
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 16879.482014038647
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 16843.131407513454
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 16865.888698008766
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 16901.52964115909
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 16860.788567468542
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 16883.39751112271
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 16920
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 16864.767976655294
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 16908.267082472754
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [
+        {
+          "key": "NSBC|notation|2026-12-15",
+          "category": "notation",
+          "symbol": "NSBC",
+          "publishedDate": "2026-12-15",
+          "firstSeenAt": "2026-12-16T17:58:31.064214+00:00",
+          "title": "NSIA BANQUE : NSIA BANQUE CI _ Notation Financiere",
+          "url": "https://www.sikafinance.com/docs/nsia-banque-nsia-banque-ci--notation-financiere.pdf",
+          "provider": "Sika Finance"
+        }
+      ],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 35.92233009708738,
+          "stable": 41.74757281553398,
+          "up": 22.330097087378643
+        },
+        "brier": 0.6524824690401166,
+        "incumbentBrier": 0.6531311590515949,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 35.92233009708738,
+          "stable": 41.74757281553398,
+          "up": 22.330097087378643
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "ORGT|2026-12-16|j1-2.3.0",
+      "symbol": "ORGT",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2650,
+      "low": 2561.6666666666665,
+      "high": 2738.333333333333,
+      "originPrice": 2650,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2650
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2644.4791666666665
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2652.2395493464965
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 2637.4662419380734
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2671.760948905109
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 2648.156236813514
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 2645.8810856614614
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 2639.46253946425
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 2647.654321056788
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 2641.089401107658
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 2630.0689329009406
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2650
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 2643.017557992586
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2647.799088123755
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 35.461376852757745,
+          "stable": 35.72747672662011,
+          "up": 28.81114642062215
+        },
+        "brier": 0.670606596988271,
+        "incumbentBrier": 0.6696691432031525,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 33.00970873786408,
+          "stable": 35.92233009708738,
+          "up": 31.06796116504854
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SAFC|2026-12-16|j1-2.3.0",
+      "symbol": "SAFC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2760,
+      "low": 2632.4752475247524,
+      "high": 2887.524752475247,
+      "originPrice": 2760,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2760
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2727.685950413223
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2745.007038784012
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 2720.181800817342
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2769.8571428571427
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 2740.1404568155185
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 2724.647807850101
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 2718.217774707632
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 2735.4504582729132
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 2719.6330888035222
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 2759.3064477336466
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2760
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 2720.4919162068513
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2740.9068050607016
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "FIN",
+      "pilotMember": false,
+      "regime": "active",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 51.45631067961165,
+          "stable": 14.563106796116504,
+          "up": 33.980582524271846
+        },
+        "brier": 0.6437009924077104,
+        "incumbentBrier": 0.6427727111113827,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "down",
+        "probabilities": {
+          "down": 51.45631067961165,
+          "stable": 14.563106796116504,
+          "up": 33.980582524271846
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "CABC|2026-12-16|j1-2.3.0",
+      "symbol": "CABC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2400,
+      "low": 2304,
+      "high": 2496,
+      "originPrice": 2400,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2400
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2395.2
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2392.4313056448195
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 2390.389063581057
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2421.686746987952
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 2387.632067662574
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 2389.2345059197287
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 2388.432925002198
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 2394.5769327328776
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 2388.9555958987435
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 2408.7144882323114
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2400
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 2393.245427230605
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2395.0848258183855
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "IND",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 32.038834951456316,
+          "stable": 49.51456310679612,
+          "up": 18.446601941747574
+        },
+        "brier": 0.659322208564856,
+        "incumbentBrier": 0.6611588204615315,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 32.038834951456316,
+          "stable": 49.51456310679612,
+          "up": 18.446601941747574
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "FTSC|2026-12-16|j1-2.3.0",
+      "symbol": "FTSC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1500,
+      "low": 1434.7826086956522,
+      "high": 1565.2173913043478,
+      "originPrice": 1500,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1500
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1497.3867595818815
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1496.4728067878348
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1493.5972131308067
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1515.5750798722042
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1485.3250765713062
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1484.2935450635723
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1480.8205740185663
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1494.0295190761317
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1491.4610453636044
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1500.2357830417457
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1500
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1493.514229045923
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1496.817504830753
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "IND",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 35.92233009708738,
+          "stable": 34.95145631067961,
+          "up": 29.126213592233007
+        },
+        "brier": 0.6745591438321358,
+        "incumbentBrier": 0.6748249929086563,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 35.92233009708738,
+          "stable": 34.95145631067961,
+          "up": 29.126213592233007
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SDSC|2026-12-16|j1-2.3.0",
+      "symbol": "SDSC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2300,
+      "low": 2191.6230366492146,
+      "high": 2408.3769633507854,
+      "originPrice": 2300,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2300
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2288.144329896907
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2291.4526001395807
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 2286.6106520554267
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2322.8079331941544
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 2337.285986019027
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 2328.7509609165986
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 2321.375701843854
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 2311.1752830215664
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 2324.3791315033195
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 2311.8404557997187
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2322.8079331941544
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 2326.550516972423
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2310.7822233633433
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": -1.7156807623627701,
+        "wins": 1,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Retour partiel"
+      },
+      "sector": "IND",
+      "pilotMember": true,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 48.81532590294808,
+          "stable": 12.105427099480824,
+          "up": 39.07924699757108
+        },
+        "brier": 0.625838309876803,
+        "incumbentBrier": 0.6253038737975559,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 43.689320388349515,
+          "stable": 14.563106796116504,
+          "up": 41.74757281553398
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SIVC|2026-12-16|j1-2.3.0",
+      "symbol": "SIVC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 1400,
+      "low": 1325.8823529411764,
+      "high": 1474.1176470588236,
+      "originPrice": 1400,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 1400
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 1397.878787878788
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 1394.9356229147056
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 1390.8172043010752
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 1423.3333333333333
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 1392.7594834297724
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 1385.0278557244321
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 1380.872854014863
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 1393.6807951551637
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 1380.5432061861854
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 1375.8984028102932
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 1400
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 1382.291160555884
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 1393.3853022472144
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "IND",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 45.63106796116505,
+          "stable": 27.184466019417474,
+          "up": 27.184466019417474
+        },
+        "brier": 0.6542729979451455,
+        "incumbentBrier": 0.6534219921208735,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "down",
+        "probabilities": {
+          "down": 45.63106796116505,
+          "stable": 27.184466019417474,
+          "up": 27.184466019417474
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "STAC|2026-12-16|j1-2.3.0",
+      "symbol": "STAC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 2230,
+      "low": 2089.6125907990313,
+      "high": 2370.3874092009687,
+      "originPrice": 2230,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 2230
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 2230
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 2238.6357034607763
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 2238.359439448275
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 2209.2558139534885
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 2196.580632238753
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 2188.1924560893453
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 2200.488143618151
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 2217.3329653027135
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 2218.3234969315586
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 2219.869678254698
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 2230
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 2214.440078396057
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 2213.308365362139
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0.09910337533088898,
+        "wins": 1,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "IND",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 46.601941747572816,
+          "stable": 21.35922330097087,
+          "up": 32.038834951456316
+        },
+        "brier": 0.6519288555843828,
+        "incumbentBrier": 0.6494321370159336,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "down",
+        "probabilities": {
+          "down": 46.601941747572816,
+          "stable": 21.35922330097087,
+          "up": 32.038834951456316
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "CIEC|2026-12-16|j1-2.3.0",
+      "symbol": "CIEC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 4300,
+      "low": 4108.888888888889,
+      "high": 4491.111111111111,
+      "originPrice": 4300,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 4300
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 4300
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 4297.288094365077
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 4271.45461393772
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 4343.191964285714
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 4268.006413786955
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 4264.833342754592
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 4268.720238545144
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 4288.438583832211
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 4284.920334791999
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 4288.1186852018145
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 4271.45461393772
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 4292.433663392588
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 4281.3533509270055
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "SPU",
+      "pilotMember": true,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 43.60021122859462,
+          "stable": 28.50602803361643,
+          "up": 27.89376073778894
+        },
+        "brier": 0.6873215885497777,
+        "incumbentBrier": 0.6904569824246938,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 44.66019417475729,
+          "stable": 22.330097087378643,
+          "up": 33.00970873786408
+        },
+        "support": "fragile"
+      }
+    },
+    {
+      "id": "SDCC|2026-12-16|j1-2.3.0",
+      "symbol": "SDCC",
+      "origin": "2026-12-16",
+      "targetIndicative": "2026-12-17",
+      "recordedAt": "2026-12-16T18:04:36.059Z",
+      "version": "j1-2.3.0",
+      "inputSha256": "3fa25ac337d3df903eb6be3eb98d7bd35f3a5cd15afbb71aa3ebaafe3b3d4b2a",
+      "model": "Cours inchangé",
+      "expected": 11495,
+      "low": 10963.718487394957,
+      "high": 12026.281512605043,
+      "originPrice": 11495,
+      "challengers": [
+        {
+          "name": "Cours inchangé",
+          "expected": 11495
+        },
+        {
+          "name": "Médiane récente",
+          "expected": 11461.22428991185
+        },
+        {
+          "name": "Moyenne atténuée",
+          "expected": 11480.373835138957
+        },
+        {
+          "name": "Tendance atténuée",
+          "expected": 11613.965059518026
+        },
+        {
+          "name": "Retour partiel",
+          "expected": 11436.326009764758
+        },
+        {
+          "name": "Cours et volumes (régression)",
+          "expected": 11550.295814167543
+        },
+        {
+          "name": "Marché et secteur (régression)",
+          "expected": 11508.453933849205
+        },
+        {
+          "name": "Cours, volumes et limites résiduelles",
+          "expected": 11536.857771954128
+        },
+        {
+          "name": "Combinaison pondérée",
+          "expected": 11510.815582409974
+        },
+        {
+          "name": "Cours et amplitude quotidienne vérifiée",
+          "expected": 11519.152023225277
+        },
+        {
+          "name": "Situations de marché similaires (candidat)",
+          "expected": 11578.75837962867
+        },
+        {
+          "name": "Choix selon la situation (candidat)",
+          "expected": 11495
+        },
+        {
+          "name": "Prix moyen, ouverture et volumes",
+          "expected": 11533.599213538697
+        },
+        {
+          "name": "Prix, marché et volumes robustes (candidat)",
+          "expected": 11497.475252744987
+        }
+      ],
+      "selectionGuard": {
+        "allow": false,
+        "n": 60,
+        "gain": 0,
+        "wins": 0,
+        "reason": "La procédure complète n’a pas confirmé un avantage récent assez régulier face au cours inchangé.",
+        "shadowModel": "Cours inchangé"
+      },
+      "sector": "SPU",
+      "pilotMember": false,
+      "regime": "volatile",
+      "eventsTracked": true,
+      "events": [
+        {
+          "key": "SDCC|autre|2026-12-15",
+          "category": "autre",
+          "symbol": "SDCC",
+          "publishedDate": "2026-12-15",
+          "firstSeenAt": "2026-12-16T06:33:42.649976+00:00",
+          "title": "BRVM : Vivo Energy et SODECI signent les meilleures performances d'une séance contrastée",
+          "url": "https://www.sikafinance.com/marches/brvm-vivo-energy-et-sodeci-signent-les-meilleures-performances-d-une-seance-contrastee_66376",
+          "provider": "Sika Finance"
+        }
+      ],
+      "signalExperiment": {
+        "name": "Direction selon la situation (candidat)",
+        "probabilities": {
+          "down": 34.95145631067961,
+          "stable": 30.097087378640776,
+          "up": 34.95145631067961
+        },
+        "brier": 0.6755244351408076,
+        "incumbentBrier": 0.6748619504287336,
+        "status": "candidate"
+      },
+      "signal": {
+        "version": "direction-2.1.0",
+        "direction": "uncertain",
+        "probabilities": {
+          "down": 34.95145631067961,
+          "stable": 30.097087378640776,
+          "up": 34.95145631067961
+        },
+        "support": "fragile"
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T17:58:48.870760+00:00",
+  "checkedAt": "2026-12-17T18:26:28.619247+00:00",
   "scope": "Publications publiques BRVM ; collecte progressive avec couverture explicite. Chiffres PDF candidats non intégrés aux comptes ni au modèle sans vérification.",
   "documents": [
     {
@@ -14484,6 +14484,35 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250902_-_avis_ndeg216_brvmdg_-_jour_ferie_-_fete_de_mawlid.pdf",
+      "title": "Avis N°216/BRVM/2025 – Fête de Mawlid - Jeudi 04 septembre 2025 - Jour férié",
+      "kind": "avis",
+      "publishedAt": "2025-09-04",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "Avis N°216/BRVM/2025 – Fête de Mawlid - Jeudi 04 septembre 2025 - Jour férié",
+          "date": "2025-09-04"
+        },
+        {
+          "label": "Date",
+          "value": "02/09/2025",
+          "date": "2025-09-02"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250903_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_0.pdf",
       "title": "BRVM : Calendrier de paiement de dividendes",
       "kind": "avis",
@@ -14495,6 +14524,35 @@
         {
           "label": "",
           "value": "BRVM : Calendrier de paiement de dividendes",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "03/09/2025",
+          "date": "2025-09-03"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250903_-_avis_ndeg217_brvmdg_-_resultats_de_premiere_cotation_-_social_bond_crrh-uemoa_600_2025-2040.pdf",
+      "title": "SOCIAL BOND CRRH-UEMOA 6,00 % 2025-2040 : Résultat de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-09-03",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "SOCIAL BOND CRRH-UEMOA 6,00 % 2025-2040 : Résultat de première cotation",
           "date": null
         },
         {
@@ -14550,6 +14608,35 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250902_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_0.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes",
+      "kind": "avis",
+      "publishedAt": "2025-09-02",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "02/09/2025",
+          "date": "2025-09-02"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250901_-_notation_financiere_-_port_autonome_de_dakar.pdf",
       "title": "Port Autonome de Dakar - SENEGAL : Notation financière",
       "kind": "notations",
@@ -14567,6 +14654,95 @@
           "label": "Titre de l'annonce",
           "value": "Port Autonome de Dakar - SENEGAL : Notation financière",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250901_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes",
+      "kind": "avis",
+      "publishedAt": "2025-09-01",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "01/09/2025",
+          "date": "2025-09-01"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250901_-_avis_ndeg213_brvmdg_-_levee_de_la_suspension_unilever_ci.pdf",
+      "title": "UNILEVER CÔTE D'IVOIRE : Levée de la suspension",
+      "kind": "avis",
+      "publishedAt": "2025-09-01",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "UNLC"
+      ],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "UNILEVER CÔTE D'IVOIRE : Levée de la suspension",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "01/09/2025",
+          "date": "2025-09-01"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250828_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_1.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes",
+      "kind": "avis",
+      "publishedAt": "2025-08-29",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "29/08/2025",
+          "date": "2025-08-29"
         },
         {
           "label": "",
@@ -14613,6 +14789,64 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250828_-_notation_financiere_-_baobab_sn_0.pdf",
+      "title": "BAOBAB SENEGAL : Notation financière",
+      "kind": "avis",
+      "publishedAt": "2025-08-28",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "BAOBAB SENEGAL : Notation financière",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "28/08/2025",
+          "date": "2025-08-28"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250828_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-08-28",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "28/08/2025",
+          "date": "2025-08-28"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250828_-_avis_de_convocation_-assemblee_generale_ordinaire_-_uniwax_ci_0.pdf",
       "title": "UNIWAX CI · UNIWAX CÔTE D'IVOIRE : Avis de convocation - Assemblée Générale Ordinaire",
       "kind": "assemblees",
@@ -14637,6 +14871,64 @@
           "label": "Titre de l'annonce",
           "value": "UNIWAX CÔTE D'IVOIRE : Avis de convocation - Assemblée Générale Ordinaire",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250827_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-08-27",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "27/08/2025",
+          "date": "2025-08-27"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250826_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes",
+      "kind": "avis",
+      "publishedAt": "2025-08-26",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "26/08/2025",
+          "date": "2025-08-26"
         },
         {
           "label": "",
@@ -35349,6 +35641,78 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20210723_-_procuration_ago_-_nsia_banque_ci.pdf",
+      "title": "NSBC · NSIA BANQUE CI: Procuration - Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-07-23",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "NSBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "23/07/2021",
+          "date": "2021-07-23"
+        },
+        {
+          "label": "Société",
+          "value": "NSBC",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "NSIA BANQUE CI: Procuration - Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210723_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_nsia_banque_ci.pdf",
+      "title": "NSBC · NSIA BANQUE CI : Avis de convocation - Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-07-23",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "NSBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "23/07/2021",
+          "date": "2021-07-23"
+        },
+        {
+          "label": "Société",
+          "value": "NSBC",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "NSIA BANQUE CI : Avis de convocation - Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20210712_-_projets_de_resolutions_-_assemblee_generale_ordinaire_-_servair_abidjan_ci.pdf",
       "title": "SERVAIR ABIDJAN CI · SERVAIR ABIDJAN CI : Projets de résolutions à l'Assemblée Générale Ordinaire",
       "kind": "resolutions",
@@ -35372,6 +35736,78 @@
         {
           "label": "Titre de l'annonce",
           "value": "SERVAIR ABIDJAN CI : Projets de résolutions à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210712_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_vivo_energy_ci.pdf",
+      "title": "VIVO ENERGY CI · VIVO ENERGY CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-07-12",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "SHEC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "12/07/2021",
+          "date": "2021-07-12"
+        },
+        {
+          "label": "Société",
+          "value": "VIVO ENERGY CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "VIVO ENERGY CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210712_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_servair_abidjan_ci.pdf",
+      "title": "SERVAIR ABIDJAN CI · SERVAIR ABIDJAN CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-07-12",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "ABJC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "12/07/2021",
+          "date": "2021-07-12"
+        },
+        {
+          "label": "Société",
+          "value": "SERVAIR ABIDJAN CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SERVAIR ABIDJAN CI : Avis de convocation à l'Assemblée Générale Ordinaire",
           "date": null
         },
         {
@@ -35457,6 +35893,76 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20210621_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_bollore_transport_logistics_ci_0.pdf",
+      "title": "BOLLORE TRANSPORT & LOGISTICS · BOLLORE TRANSPORT & LOGISTICS CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-21",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "SDSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "21/06/2021",
+          "date": "2021-06-21"
+        },
+        {
+          "label": "Société",
+          "value": "BOLLORE TRANSPORT & LOGISTICS",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BOLLORE TRANSPORT & LOGISTICS CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210611_-_avis_de_convocation_-_assemblee_generale_mixte_-_total_sn.pdf",
+      "title": "TOTAL SENEGAL S.A. · TOTAL SENEGAL : Avis de convocation à l'Assemblée Générale Mixte",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-11",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "11/06/2021",
+          "date": "2021-06-11"
+        },
+        {
+          "label": "Société",
+          "value": "TOTAL SENEGAL S.A.",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "TOTAL SENEGAL : Avis de convocation à l'Assemblée Générale Mixte",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20210608_-_projets_de_resolutions_-_ago_-_filtisac_ci.pdf",
       "title": "FILTISAC CI · FILTISAC CI : Projets de résolutions à l'Assemblée Générale Ordinaire",
       "kind": "resolutions",
@@ -35516,6 +36022,114 @@
         {
           "label": "Titre de l'annonce",
           "value": "UNIWAX CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210608_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_filtisac_ci.pdf",
+      "title": "FILTISAC CI · FILTISAC CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-08",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "FTSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "08/06/2021",
+          "date": "2021-06-08"
+        },
+        {
+          "label": "Société",
+          "value": "FILTISAC CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "FILTISAC CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210607_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_tractafric_motors_ci.pdf",
+      "title": "TRACTAFRIC CI · TRACTAFRIC MOTORS CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-07",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "PRSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "07/06/2021",
+          "date": "2021-06-07"
+        },
+        {
+          "label": "Société",
+          "value": "TRACTAFRIC CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "TRACTAFRIC MOTORS CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210607_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_bernabe_ci.pdf",
+      "title": "BERNABE CI · BERNABE CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-07",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BNBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "07/06/2021",
+          "date": "2021-06-07"
+        },
+        {
+          "label": "Société",
+          "value": "BERNABE CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BERNABE CI : Avis de convocation à l'Assemblée Générale Ordinaire",
           "date": null
         },
         {
@@ -35601,6 +36215,114 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20210604_-_avis_de_convocation_et_projet_de_resolutions_-_assemblee_generale_ordinaire_-_cie_ci.pdf",
+      "title": "CIE CI · CIE CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-04",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "CIEC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "04/06/2021",
+          "date": "2021-06-04"
+        },
+        {
+          "label": "Société",
+          "value": "CIE CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "CIE CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210604_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_safca_ci.pdf",
+      "title": "SAFCA CI · SAFCA CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-04",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "SAFC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "04/06/2021",
+          "date": "2021-06-04"
+        },
+        {
+          "label": "Société",
+          "value": "SAFCA CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SAFCA CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210604_-_avis_de_convocation_-_assemblee_generale_mixte_-_total_ci.pdf",
+      "title": "TOTAL · TOTAL CI : Avis de convocation à l'Assemblée Générale Mixte",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-04",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "TTLC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "04/06/2021",
+          "date": "2021-06-04"
+        },
+        {
+          "label": "Société",
+          "value": "TOTAL",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "TOTAL CI : Avis de convocation à l'Assemblée Générale Mixte",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20210603_-_communique_-_changement_important_dans_la_direction_-_onatel_bf.pdf",
       "title": "ONATEL BF · ONATEL BURKINA FASO : Communiqué - Changement important dans la direction",
       "kind": "dirigeants",
@@ -35637,6 +36359,42 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20210603_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_sodeci.pdf",
+      "title": "SODECI · SODECI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-03",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "SDCC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "03/06/2021",
+          "date": "2021-06-03"
+        },
+        {
+          "label": "Société",
+          "value": "SODECI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SODECI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20210602_-_avis_de_convocation_et_projet_de_resolutions_-_assemblee_generale_ordinaire_-_bicici_1.pdf",
       "title": "BICI CI · BICICI : Projet de résolutions à l'Assemblée Générale Ordinaire",
       "kind": "resolutions",
@@ -35660,6 +36418,78 @@
         {
           "label": "Titre de l'annonce",
           "value": "BICICI : Projet de résolutions à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210602_-_avis_de_convocation_et_projet_de_resolutions_-_assemblee_generale_ordinaire_-_bicici.pdf",
+      "title": "BICI CI · BICICI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-02",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BICC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "02/06/2021",
+          "date": "2021-06-02"
+        },
+        {
+          "label": "Société",
+          "value": "BICI CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BICICI : Avis de convocation à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20210602_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_palm_ci.pdf",
+      "title": "PALM CI · PALM CI : Avis de convocation à l'Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2021-06-02",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "PALC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales?page=21",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "02/06/2021",
+          "date": "2021-06-02"
+        },
+        {
+          "label": "Société",
+          "value": "PALM CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "PALM CI : Avis de convocation à l'Assemblée Générale Ordinaire",
           "date": null
         },
         {
@@ -39255,6 +40085,42 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/fiche_de_notation-_nsia_banque_ci_-_2019_0.pdf",
+      "title": "NSBC · NSIA BANQUE CI : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-10-03",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "NSBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "03/10/2019",
+          "date": "2019-10-03"
+        },
+        {
+          "label": "Société",
+          "value": "NSBC",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "NSIA BANQUE CI : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/bank_of_africa_senegal.pdf",
       "title": "BANK OF AFRICA SN · BOA SENEGAL : Notation financière",
       "kind": "notations",
@@ -39278,6 +40144,78 @@
         {
           "label": "Titre de l'annonce",
           "value": "BOA SENEGAL : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20191001-notation_financiere_-_filtisac_ci.pdf",
+      "title": "FILTISAC CI · FILTISAC CI : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-10-01",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "FTSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "01/10/2019",
+          "date": "2019-10-01"
+        },
+        {
+          "label": "Société",
+          "value": "FILTISAC CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "FILTISAC CI : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20190930_-_fiche_de_notation_-_sib_ci.pdf",
+      "title": "SIB · SIB CÔTE D'IVOIRE : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-09-30",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "SIBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "30/09/2019",
+          "date": "2019-09-30"
+        },
+        {
+          "label": "Société",
+          "value": "SIB",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SIB CÔTE D'IVOIRE : Notation financière",
           "date": null
         },
         {
@@ -39363,6 +40301,323 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20190917_-_fiche_de_notation_-_boa_mali_2019.pdf",
+      "title": "BANK OF AFRICA ML · BOA MALI : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-09-25",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOAM"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "25/09/2019",
+          "date": "2019-09-25"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA ML",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BOA MALI : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/c3-onatel_communique_de_presse_-_septembre_2019.pdf",
+      "title": "ONATEL BF · ONATEL BF : Notation Financière",
+      "kind": "notations",
+      "publishedAt": "2019-09-20",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "ONTBF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "20/09/2019",
+          "date": "2019-09-20"
+        },
+        {
+          "label": "Société",
+          "value": "ONATEL BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "ONATEL BF : Notation Financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/cfao_-_communique_de_presse_sept_19.pdf",
+      "title": "CFAO MOTORS CI · CFAO MOTORS CI : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-09-16",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "CFAC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "16/09/2019",
+          "date": "2019-09-16"
+        },
+        {
+          "label": "Société",
+          "value": "CFAO MOTORS CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "CFAO MOTORS CI : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/cfao_-_communique_de_presse_emprunt_sept_19.pdf",
+      "title": "CFAO MOTORS CI · CFAO MOTORS CI : Notation financière de l'Emprunt Obligataire de CFAO Motors CI",
+      "kind": "notations",
+      "publishedAt": "2019-09-16",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "16/09/2019",
+          "date": "2019-09-16"
+        },
+        {
+          "label": "Société",
+          "value": "CFAO MOTORS CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "CFAO MOTORS CI : Notation financière de l'Emprunt Obligataire de CFAO Motors CI",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20190909_-_fiche_de_notation_boa_bf-_2019.pdf",
+      "title": "BANK OF AFRICA BF · BOA BURKINA FASO : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-09-09",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOABF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "09/09/2019",
+          "date": "2019-09-09"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BOA BURKINA FASO : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20190909_-_fiche_de_notation-boa_ci-2019_0.pdf",
+      "title": "BANK OF AFRICA CI · BOA CÔTE D'IVOIRE : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-09-09",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOAC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "09/09/2019",
+          "date": "2019-09-09"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BOA CÔTE D'IVOIRE : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/coris_holding_-_communique_de_presse_-_septembre_2019.pdf",
+      "title": "CORIS HOLDING – CORIS BANK INTERNATIONAL : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-09-04",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "CBIBF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "04/09/2019",
+          "date": "2019-09-04"
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "CORIS HOLDING – CORIS BANK INTERNATIONAL : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/fiche_de_notation_-_palmci_sa_2019.pdf",
+      "title": "PALM CI · PALM CI : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-08-28",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "PALC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "28/08/2019",
+          "date": "2019-08-28"
+        },
+        {
+          "label": "Société",
+          "value": "PALM CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "PALM CI : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/fiche_de_notation_-_boa_benin_2019.pdf",
+      "title": "BANK OF AFRICA BN · BOA BENIN : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-08-28",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOAB"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "28/08/2019",
+          "date": "2019-08-28"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BN",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BOA BENIN : Notation financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20190813-_avis_conjoint_relatif_un_projet_dapport_partiel_dactif_-_nsia_banque_ci.pdf",
       "title": "NSBC · NSIA BANQUE CI: Communiqué - Avis conjoint relatif à un projet d’apport partiel d’actif",
       "kind": "communiques",
@@ -39386,6 +40641,42 @@
         {
           "label": "Titre de l'annonce",
           "value": "NSIA BANQUE CI: Communiqué - Avis conjoint relatif à un projet d’apport partiel d’actif",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20190806_-_notation_financiere-boa_cote_divoire-2019.pdf",
+      "title": "BANK OF AFRICA CI · BOA CI : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-08-06",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOAC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "06/08/2019",
+          "date": "2019-08-06"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "BOA CI : Notation financière",
           "date": null
         },
         {
@@ -39454,6 +40745,64 @@
         {
           "label": "Titre de l'annonce",
           "value": "ETI TOGO : Communiqué - Changement important dans la direction",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/sifca-_communique_de_presse_emprunt-_juillet_2019.pdf",
+      "title": "SIFCA : Notation financière – Emission obligataire",
+      "kind": "notations",
+      "publishedAt": "2019-07-30",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "30/07/2019",
+          "date": "2019-07-30"
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SIFCA : Notation financière – Emission obligataire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/sifca-_communique_de_presse_-_juillet_2019.pdf",
+      "title": "SIFCA : Notation financière",
+      "kind": "notations",
+      "publishedAt": "2019-07-30",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres?page=19",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "30/07/2019",
+          "date": "2019-07-30"
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SIFCA : Notation financière",
           "date": null
         },
         {
@@ -50011,6 +51360,110 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20130719_-_cm_-_ecobank_tg_-_exercice_2013_reponse_aux_articles_de_media.pdf",
+      "title": "ECOBANK TG · COMMUNIQUE - ECOBANK TG - Exercice 2013 (Réponse aux articles de média)",
+      "kind": "communiques",
+      "publishedAt": "2013-07-19",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "19/07/2013",
+          "date": "2013-07-19"
+        },
+        {
+          "label": "Société",
+          "value": "ECOBANK TG",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - ECOBANK TG - Exercice 2013 (Réponse aux articles de média)",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130704_-_cm_-_movis_ci_-_exercice_2013_prorogation_dag.pdf",
+      "title": "MOVIS CI · COMMUNIQUE - MOVIS CI - Exercice 2013 (Prorogation d'AG)",
+      "kind": "communiques",
+      "publishedAt": "2013-07-04",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "04/07/2013",
+          "date": "2013-07-04"
+        },
+        {
+          "label": "Société",
+          "value": "MOVIS CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - MOVIS CI - Exercice 2013 (Prorogation d'AG)",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130703_-_cm_-_tractafric_motors_ci_-_exercice_2013.pdf",
+      "title": "TRACTAFRIC CI · COMMUNIQUE - TRACTAFRIC MOTORS CI - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-07-03",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "PRSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "03/07/2013",
+          "date": "2013-07-03"
+        },
+        {
+          "label": "Société",
+          "value": "TRACTAFRIC CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - TRACTAFRIC MOTORS CI - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20130703_-_cd_-_tractafric_motors_ci_-_exercice_2013.pdf",
       "title": "TRACTAFRIC CI · Changement de dirigeant - TRACTAFRIC MOTORS CI - Exercice 2013",
       "kind": "dirigeants",
@@ -50034,6 +51487,114 @@
         {
           "label": "Titre de l'annonce",
           "value": "Changement de dirigeant - TRACTAFRIC MOTORS CI - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130702_-_cm_-_alios_finance_ci_-_exercice_2013.pdf",
+      "title": "SAFCA CI · COMMUNIQUE - ALIOS FINANCE CI - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-07-02",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "SAFC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "02/07/2013",
+          "date": "2013-07-02"
+        },
+        {
+          "label": "Société",
+          "value": "SAFCA CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - ALIOS FINANCE CI - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130628_-_cm_-_smb_ci_-_exercice_2013.pdf",
+      "title": "SMB · COMMUNIQUE - SMB CI - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-06-28",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "SMBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "28/06/2013",
+          "date": "2013-06-28"
+        },
+        {
+          "label": "Société",
+          "value": "SMB",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - SMB CI - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130618_-_cm_-_onatel_bf_-_exercice_2013_paiement_de_dividende.pdf",
+      "title": "ONATEL BF · COMMUNIQUE - ONATEL BF - Exercice 2013 (Paiement de dividende)",
+      "kind": "communiques",
+      "publishedAt": "2013-06-18",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "ONTBF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/06/2013",
+          "date": "2013-06-18"
+        },
+        {
+          "label": "Société",
+          "value": "ONATEL BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - ONATEL BF - Exercice 2013 (Paiement de dividende)",
           "date": null
         },
         {
@@ -50155,6 +51716,78 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20130603_-_cm_-_bank_of_africa_bf_-_exercice_2013.pdf",
+      "title": "BANK OF AFRICA BF · COMMUNIQUE - BANK OF AFRICA BF - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-06-03",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOABF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "03/06/2013",
+          "date": "2013-06-03"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - BANK OF AFRICA BF - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130524_-_cm_-_cfao_motors_ci_-_exercice_2013.pdf",
+      "title": "CFAO MOTORS CI · COMMUNIQUE - CFAO MOTORS CI - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-05-24",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "CFAC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "24/05/2013",
+          "date": "2013-05-24"
+        },
+        {
+          "label": "Société",
+          "value": "CFAO MOTORS CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - CFAO MOTORS CI - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20130523_-_pr_-_filtisac_ci_-_exercice_2013.pdf",
       "title": "FILTISAC CI · Projet de résolution - FILTISAC CI - Exercice 2013",
       "kind": "resolutions",
@@ -50178,6 +51811,42 @@
         {
           "label": "Titre de l'annonce",
           "value": "Projet de résolution - FILTISAC CI - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130523_-_cm_-_filtisac_ci_-_exercice_2013.pdf",
+      "title": "FILTISAC CI · COMMUNIQUE - FILTISAC CI - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-05-23",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "FTSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "23/05/2013",
+          "date": "2013-05-23"
+        },
+        {
+          "label": "Société",
+          "value": "FILTISAC CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - FILTISAC CI - Exercice 2013",
           "date": null
         },
         {
@@ -50477,6 +52146,42 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20130328_-_cm_-_onatel_bf_-_exercice_2013_resultats_annuels.pdf",
+      "title": "ONATEL BF · COMMUNIQUE - ONATEL BF - Exercice 2013 (Résultats annuels)",
+      "kind": "communiques",
+      "publishedAt": "2013-03-28",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "ONTBF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "28/03/2013",
+          "date": "2013-03-28"
+        },
+        {
+          "label": "Société",
+          "value": "ONATEL BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - ONATEL BF - Exercice 2013 (Résultats annuels)",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20130320_-_pr_-_bank_of_africa_bf_-_exercice_2013.pdf",
       "title": "BANK OF AFRICA BF · Projet de résolution - BANK OF AFRICA BF - Exercice 2013",
       "kind": "resolutions",
@@ -50500,6 +52205,114 @@
         {
           "label": "Titre de l'annonce",
           "value": "Projet de résolution - BANK OF AFRICA BF - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130318_-_cm_-_bank_of_africa_sn_-_exercice_2013.pdf",
+      "title": "BANK OF AFRICA SN · COMMUNIQUE - BANK OF AFRICA SN - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-03-18",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOAS"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/03/2013",
+          "date": "2013-03-18"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA SN",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - BANK OF AFRICA SN - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130318_-_cm_-_bank_of_africa_ml_-_exercice_2013.pdf",
+      "title": "BANK OF AFRICA ML · COMMUNIQUE - BANK OF AFRICA ML - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-03-18",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOAM"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/03/2013",
+          "date": "2013-03-18"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA ML",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - BANK OF AFRICA ML - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130318_-_cm_-_bank_of_africa_bn_-_exercice_2013.pdf",
+      "title": "BANK OF AFRICA BN · COMMUNIQUE - BANK OF AFRICA BN - Exercice 2013",
+      "kind": "communiques",
+      "publishedAt": "2013-03-18",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "BOAB"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/03/2013",
+          "date": "2013-03-18"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BN",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - BANK OF AFRICA BN - Exercice 2013",
           "date": null
         },
         {
@@ -50608,6 +52421,78 @@
         {
           "label": "Titre de l'annonce",
           "value": "Changement de dirigeant - BANK OF AFRICA BN - Exercice 2013",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130305_-_cm_-_onatel_bf_-_exercice_2013_reprise_de_service.pdf",
+      "title": "ONATEL BF · COMMUNIQUE - ONATEL BF - Exercice 2013 (Reprise de service)",
+      "kind": "communiques",
+      "publishedAt": "2013-03-05",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "ONTBF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "05/03/2013",
+          "date": "2013-03-05"
+        },
+        {
+          "label": "Société",
+          "value": "ONATEL BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - ONATEL BF - Exercice 2013 (Reprise de service)",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20130305_-_cm_-_onatel_bf_-_exercice_2013_changement_dans_la_direction.pdf",
+      "title": "ONATEL BF · COMMUNIQUE - ONATEL BF - Exercice 2013 (Changement dans la direction)",
+      "kind": "communiques",
+      "publishedAt": "2013-03-05",
+      "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
+      "symbols": [
+        "ONTBF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "05/03/2013",
+          "date": "2013-03-05"
+        },
+        {
+          "label": "Société",
+          "value": "ONATEL BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "COMMUNIQUE - ONATEL BF - Exercice 2013 (Changement dans la direction)",
           "date": null
         },
         {
@@ -52658,7 +54543,14 @@
       ],
       "provider": "BRVM",
       "type": "publication",
-      "extraction": null
+      "extraction": {
+        "pages": 1,
+        "candidateFacts": [],
+        "textAvailable": false,
+        "sha256": "5ea7088b2b954de2fdf088f1a591fd5b011d01e595e64f9d66e072fe59a67949",
+        "extractedAt": "2026-12-17T18:31:51.046845+00:00",
+        "bytes": 72845
+      }
     },
     {
       "url": "https://www.brvm.org/sites/default/files/communique_fractionnement_actions_boa_mali0001_0.pdf",
@@ -52694,7 +54586,14 @@
       ],
       "provider": "BRVM",
       "type": "publication",
-      "extraction": null
+      "extraction": {
+        "pages": 1,
+        "candidateFacts": [],
+        "textAvailable": true,
+        "sha256": "3fd7be1756b9b245582dcf00962cff1dea911f7e39a432ac03e207d2406ddb0d",
+        "extractedAt": "2026-12-17T18:32:01.632542+00:00",
+        "bytes": 623582
+      }
     },
     {
       "url": "https://www.brvm.org/sites/default/files/communique_de_presse_relatif_a_loperation_de_restructuration_de_capital_de_movis_06_05_2019_vfd.pdf",
@@ -52826,7 +54725,14 @@
       ],
       "provider": "BRVM",
       "type": "publication",
-      "extraction": null
+      "extraction": {
+        "pages": 1,
+        "candidateFacts": [],
+        "textAvailable": false,
+        "sha256": "bd255e95f14fe1ea93c297750f80b00d792a7fec190624d76e3b870b7ae08b0a",
+        "extractedAt": "2026-12-17T18:32:11.776311+00:00",
+        "bytes": 255375
+      }
     },
     {
       "url": "https://www.brvm.org/sites/default/files/communique_-_augmentation_de_k_par_incorporation_de_primes_demission_-_cbi_bf.pdf",
@@ -70755,61 +72661,61 @@
     {
       "kind": "communiques",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 26,
-      "nextPage": 17,
-      "complete": false
+      "nextPage": 18,
+      "complete": true
     },
     {
       "kind": "notations",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 31,
-      "nextPage": 19,
-      "complete": false
+      "nextPage": 20,
+      "complete": true
     },
     {
       "kind": "assemblees",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 59,
-      "nextPage": 21,
-      "complete": false
+      "nextPage": 22,
+      "complete": true
     },
     {
       "kind": "resolutions",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 18,
       "nextPage": 17,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "dirigeants",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/changements-de-dirigeants",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
-      "lastPage": 15,
+      "lastPage": 7,
       "nextPage": 16,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "seuils",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/franchissements-de-seuil",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
-      "lastPage": 15,
+      "lastPage": 2,
       "nextPage": 16,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "informations",
       "url": "https://www.brvm.org/fr/informations-permanentes",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -70818,25 +72724,25 @@
     {
       "kind": "fractionnements",
       "url": "https://www.brvm.org/fr/esv/fractionnement",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
-      "lastPage": 16,
+      "lastPage": 4,
       "nextPage": 17,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "augmentations",
       "url": "https://www.brvm.org/fr/esv/augmentation-de-capital",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
-      "lastPage": 15,
+      "lastPage": 2,
       "nextPage": 16,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "reductions",
       "url": "https://www.brvm.org/fr/esv/reduction-de-capital",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -70845,7 +72751,7 @@
     {
       "kind": "fusions",
       "url": "https://www.brvm.org/fr/taxonomy/term/124",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -70854,7 +72760,7 @@
     {
       "kind": "consolidations",
       "url": "https://www.brvm.org/fr/esv/consolidation",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -70863,34 +72769,34 @@
     {
       "kind": "radiations",
       "url": "https://www.brvm.org/fr/esv/radiation",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
-      "lastPage": 15,
+      "lastPage": 1,
       "nextPage": 16,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "avis",
       "url": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 192,
-      "nextPage": 29,
+      "nextPage": 30,
       "complete": false
     },
     {
       "kind": "mensuels",
       "url": "https://www.brvm.org/fr/bulletins-mensuels",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
-      "lastPage": 18,
+      "lastPage": 8,
       "nextPage": 19,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "trimestriels",
       "url": "https://www.brvm.org/fr/statistiques-trimestrielles",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -70899,7 +72805,7 @@
     {
       "kind": "annuels",
       "url": "https://www.brvm.org/fr/annees-boursieres",
-      "checkedAt": "2026-12-16T17:58:48.962814+00:00",
+      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -70907,18 +72813,18 @@
     }
   ],
   "summary": {
-    "documents": 2532,
-    "downloaded": 149,
+    "documents": 2587,
+    "downloaded": 152,
     "candidateFacts": 122,
     "matchedSymbols": 48,
-    "collectionsComplete": 13,
+    "collectionsComplete": 9,
     "collectionsTotal": 17,
     "requestsThisRun": 35
   },
-  "finishedAt": "2026-12-16T18:04:31.369036+00:00",
+  "finishedAt": "2026-12-17T18:32:12.694108+00:00",
   "calendar": {
     "source": "https://www.brvm.org/fr/jours-feries",
-    "observedAt": "2026-12-16T17:58:48.962814+00:00",
+    "observedAt": "2026-12-17T18:26:28.774499+00:00",
     "rows": [
       {
         "date": "2026-01-01",
@@ -70989,8 +72895,8 @@
     ]
   },
   "issuerChecked": {
-    "https://www.brvm.org/fr/rapports-societe-cotes/bernabe-ci": "2026-12-10T19:38:42.670304+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/bici-ci": "2026-12-10T19:38:42.670304+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/bernabe-ci": "2026-12-17T18:26:28.774499+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/bici-ci": "2026-12-17T18:26:28.774499+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/biic": "2026-12-12T19:36:34.916886+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/bollore-transport-logistics": "2026-12-14T15:38:55.070097+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cfao-motors-ci": "2026-12-14T15:38:55.070097+00:00",
@@ -71000,8 +72906,8 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-12T19:36:34.916886+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2026-12-16T17:58:48.962814+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2026-12-16T17:58:48.962814+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-12-10T19:38:42.670304+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-12-10T19:38:42.670304+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-12-17T18:26:28.774499+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-12-17T18:26:28.774499+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-10T19:38:42.670304+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/oragroup": "2026-12-10T19:38:42.670304+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2026-12-12T19:36:34.916886+00:00",
@@ -71017,10 +72923,10 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/sodeci": "2026-12-16T17:58:48.962814+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/sogb": "2026-12-16T17:58:48.962814+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/solibra": "2026-12-16T17:58:48.962814+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sonatel": "2026-12-06T20:28:24.355260+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2026-12-06T20:28:24.355260+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2026-12-06T20:28:24.355260+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2026-12-06T20:28:24.355260+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sonatel": "2026-12-17T18:26:28.774499+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2026-12-17T18:26:28.774499+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2026-12-17T18:26:28.774499+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2026-12-17T18:26:28.774499+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/uniwax-ci": "2026-12-10T19:38:42.670304+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/vivo-energy-ci": "2026-12-10T19:38:42.670304+00:00"
   }

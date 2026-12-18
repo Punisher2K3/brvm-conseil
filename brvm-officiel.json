@@ -1,8 +1,239 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T18:26:28.619247+00:00",
+  "checkedAt": "2026-12-18T19:48:28.839302+00:00",
   "scope": "Publications publiques BRVM ; collecte progressive avec couverture explicite. Chiffres PDF candidats non intégrés aux comptes ni au modèle sans vérification.",
   "documents": [
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261216_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_sonoco_metal_packaging_siem_ci.pdf",
+      "title": "CROWN SIEM CI · SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "SEMC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/12/2026",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "Société",
+          "value": "CROWN SIEM CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261216_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_sicor_ci.pdf",
+      "title": "SICOR · SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
+      "kind": "assemblees",
+      "publishedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "SICC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/12/2026",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "Société",
+          "value": "SICOR",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261215_-_notation_financiere_-_smb_ci.pdf",
+      "title": "SMB · SMB CI : Notation Financière",
+      "kind": "notations",
+      "publishedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "SMBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/12/2026",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "Société",
+          "value": "SMB",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "SMB CI : Notation Financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261215_-_notation_financiere_-_nsia_banque_ci.pdf",
+      "title": "NSBC · NSIA BANQUE CI : Notation Financière",
+      "kind": "notations",
+      "publishedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "NSBC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "18/12/2026",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "Société",
+          "value": "NSBC",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "NSIA BANQUE CI : Notation Financière",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261215_-_avis_ndeg359_brvmdg_-_resultats_de_premiere_cotation_-_tpbf_660_2026-2031_tpbf.o28_tpbf_675_2026-2033_tpbf.o29_et_tpbf_700_2026-2036_tpbf.o30.pdf",
+      "title": "Résultat de première cotation : TPBF 6,60 % 2026-2031, TPBF 6,75 % 2026-2033 et TPBF 7,00 % 2026-2036",
+      "kind": "avis",
+      "publishedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
+      "fields": [
+        {
+          "label": "",
+          "value": "Résultat de première cotation : TPBF 6,60 % 2026-2031, TPBF 6,75 % 2026-2033 et TPBF 7,00 % 2026-2036",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "18/12/2026",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261215_-_avis_ndeg358_brvmdg_-_transaction_sur_dossier.pdf",
+      "title": "Transaction Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
+      "fields": [
+        {
+          "label": "",
+          "value": "Transaction Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "18/12/2026",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20261215_-_avis_ndeg357_brvmdg_-_premiere_cotation_-_tptg_650_2026-2031_tptg.o7_et_tptg_670_2026-2033_tptg.o8.pdf",
+      "title": "Première cotation : TPTG 6,50 % 2026-2031 et TPTG 6,70 % 2026-2033",
+      "kind": "avis",
+      "publishedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
+      "fields": [
+        {
+          "label": "",
+          "value": "Première cotation : TPTG 6,50 % 2026-2031 et TPTG 6,70 % 2026-2033",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "18/12/2026",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
     {
       "url": "https://www.brvm.org/sites/default/files/20261209_-_communique_-_oragroup_tg.pdf",
       "title": "ORAGROUP · ORAGROUP TG : Communiqué",
@@ -14795,7 +15026,7 @@
       "publishedAt": "2025-08-28",
       "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
       "symbols": [],
-      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
       "fields": [
         {
           "label": "",
@@ -14889,7 +15120,7 @@
       "publishedAt": "2025-08-27",
       "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
       "symbols": [],
-      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
       "fields": [
         {
           "label": "",
@@ -14918,7 +15149,7 @@
       "publishedAt": "2025-08-26",
       "firstSeenAt": "2026-12-17T18:26:28.774499+00:00",
       "symbols": [],
-      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=29",
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
       "fields": [
         {
           "label": "",
@@ -14929,6 +15160,64 @@
           "label": "Date",
           "value": "26/08/2025",
           "date": "2025-08-26"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250826_-_avis_ndeg210_brvmdg_-_resultats_de_premiere_cotation_-_tpci_590_2025-2030_-_tpci_600_2025-2032.pdf",
+      "title": "TPCI 5,90 % 2025-2030 et TPCI 6,00 % 2025-2032 : Résultats de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-08-26",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
+      "fields": [
+        {
+          "label": "",
+          "value": "TPCI 5,90 % 2025-2030 et TPCI 6,00 % 2025-2032 : Résultats de première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "26/08/2025",
+          "date": "2025-08-26"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250825_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes",
+      "kind": "avis",
+      "publishedAt": "2025-08-25",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "25/08/2025",
+          "date": "2025-08-25"
         },
         {
           "label": "",
@@ -15001,6 +15290,151 @@
           "label": "Titre de l'annonce",
           "value": "BERNABE CÔTE D'IVOIRE : Notation Financière",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250822_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-08-22",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "22/08/2025",
+          "date": "2025-08-22"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250822_-_avis_ndeg208_brvmdg_-_transactions_sur_dossier.pdf",
+      "title": "BRVM : Transactions Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2025-08-22",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Transactions Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "22/08/2025",
+          "date": "2025-08-22"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250822_-_avis_ndeg207_brvmdg_-_premiere_cotation_-_fidelis_finance_-_pme_elan_croissance_umoa_7_2025-2030.pdf",
+      "title": "FIDELIS FINANCE - PME ELAN CROISSANCE UMOA 7 % 2025-2030 : Première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-08-22",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
+      "fields": [
+        {
+          "label": "",
+          "value": "FIDELIS FINANCE - PME ELAN CROISSANCE UMOA 7 % 2025-2030 : Première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "22/08/2025",
+          "date": "2025-08-22"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250821_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-08-21",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "21/08/2025",
+          "date": "2025-08-21"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250820_-_calendrier_de_paiement_des_dividendes_-_exercice_2024.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-08-20",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=30",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "20/08/2025",
+          "date": "2025-08-20"
         },
         {
           "label": "",
@@ -53006,6 +53440,78 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20120326_-_pr_-_bank_of_africa_ng_-_exercice_2012.pdf",
+      "title": "BANK OF AFRICA NG · Projet de résolution - BANK OF AFRICA NG - Exercice 2012",
+      "kind": "resolutions",
+      "publishedAt": "2012-03-26",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOAN"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "26/03/2012",
+          "date": "2012-03-26"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA NG",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA NG - Exercice 2012",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20120326_-_pr_-_bank_of_africa_bf_-_exercice_2012.pdf",
+      "title": "BANK OF AFRICA BF · Projet de résolution - BANK OF AFRICA BF - Exercice 2012",
+      "kind": "resolutions",
+      "publishedAt": "2012-03-26",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOABF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "26/03/2012",
+          "date": "2012-03-26"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA BF - Exercice 2012",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20120302_-_fs_-_vivo_energy_ci_-_exercice_2012_shell_ci.pdf",
       "title": "VIVO ENERGY CI · Franchissement de seuil - VIVO ENERGY CI - Exercice 2012 (SHELL CI)",
       "kind": "seuils",
@@ -53450,6 +53956,42 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20110621_-_pr_-_bank_of_africa_ng_-_exercice_2011.pdf",
+      "title": "BANK OF AFRICA NG · Projet de résolution - BANK OF AFRICA NG - Exercice 2011",
+      "kind": "resolutions",
+      "publishedAt": "2011-06-21",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOAN"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "21/06/2011",
+          "date": "2011-06-21"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA NG",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA NG - Exercice 2011",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20110621_-_fs_-_sode_ci_-_exercice_2011_2.pdf",
       "title": "SODECI · Franchissement de seuil - SODE CI - Exercice 2011 (2)",
       "kind": "seuils",
@@ -53578,6 +54120,256 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20110616_-_pr_-_filtisac_ci_-_exercice_2011.pdf",
+      "title": "FILTISAC CI · Projet de résolution - FILTISAC CI - Exercice 2011",
+      "kind": "resolutions",
+      "publishedAt": "2011-06-16",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "FTSC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "16/06/2011",
+          "date": "2011-06-16"
+        },
+        {
+          "label": "Société",
+          "value": "FILTISAC CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - FILTISAC CI - Exercice 2011",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20110609_-_pr_-_servair_abidjan_ci_-_exercice_2011.pdf",
+      "title": "SERVAIR ABIDJAN CI · Projet de résolution - SERVAIR ABIDJAN CI - Exercice 2011",
+      "kind": "resolutions",
+      "publishedAt": "2011-06-09",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "ABJC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "09/06/2011",
+          "date": "2011-06-09"
+        },
+        {
+          "label": "Société",
+          "value": "SERVAIR ABIDJAN CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - SERVAIR ABIDJAN CI - Exercice 2011",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20110530_-_pr_-_ecobank_tg_-_exercice_2011.pdf",
+      "title": "ECOBANK TG · Projet de résolution - ECOBANK TG - Exercice 2011",
+      "kind": "resolutions",
+      "publishedAt": "2011-05-30",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "30/05/2011",
+          "date": "2011-05-30"
+        },
+        {
+          "label": "Société",
+          "value": "ECOBANK TG",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - ECOBANK TG - Exercice 2011",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20110407_-_pr_-_onatel_bf_-_exercice_2011.pdf",
+      "title": "ONATEL BF · Projet de résolution - ONATEL BF - Exercice 2011",
+      "kind": "resolutions",
+      "publishedAt": "2011-04-07",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "ONTBF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "07/04/2011",
+          "date": "2011-04-07"
+        },
+        {
+          "label": "Société",
+          "value": "ONATEL BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - ONATEL BF - Exercice 2011",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20110315_-_pr_-_bank_of_africa_bn_-_exercice_2011.pdf",
+      "title": "BANK OF AFRICA BN · Projet de résolution - BANK OF AFRICA BN - Exercice 2011",
+      "kind": "resolutions",
+      "publishedAt": "2011-03-15",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOAB"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "15/03/2011",
+          "date": "2011-03-15"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BN",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA BN - Exercice 2011",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20110311_-_pr_-_bank_of_africa_bf_-_exercice_2011_2.pdf",
+      "title": "BANK OF AFRICA BF · Projet de résolution - BANK OF AFRICA BF - Exercice 2011 (2)",
+      "kind": "resolutions",
+      "publishedAt": "2011-03-11",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOABF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "11/03/2011",
+          "date": "2011-03-11"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA BF - Exercice 2011 (2)",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20110311_-_pr_-_bank_of_africa_bf_-_exercice_2011_1.pdf",
+      "title": "BANK OF AFRICA BF · Projet de résolution - BANK OF AFRICA BF - Exercice 2011 (1)",
+      "kind": "resolutions",
+      "publishedAt": "2011-03-11",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOABF"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "11/03/2011",
+          "date": "2011-03-11"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BF",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA BF - Exercice 2011 (1)",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20100924_-_fs_-_movis_ci_-_exercice_2009_sivom_ci.pdf",
       "title": "MOVIS CI · Franchissement de seuil - MOVIS CI - Exercice 2009 (SIVOM CI)",
       "kind": "seuils",
@@ -53608,6 +54400,109 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20100609_-_pr_-_servair_abidjan_ci_-_exercice_2010.pdf",
+      "title": "SERVAIR ABIDJAN CI · Projet de résolution - SERVAIR ABIDJAN CI - Exercice 2010",
+      "kind": "resolutions",
+      "publishedAt": "2010-06-09",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "ABJC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "09/06/2010",
+          "date": "2010-06-09"
+        },
+        {
+          "label": "Société",
+          "value": "SERVAIR ABIDJAN CI",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - SERVAIR ABIDJAN CI - Exercice 2010",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20100420_-_pr_-_vivo_energy_ci_-_exercice_2010.pdf",
+      "title": "Projet de résolution - VIVO ENERGY CI - Exercice 2010",
+      "kind": "resolutions",
+      "publishedAt": "2010-04-20",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "SHEC"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "20/04/2010",
+          "date": "2010-04-20"
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - VIVO ENERGY CI - Exercice 2010",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20100326_-_pr_-_bank_of_africa_bn_-_exercice_2010.pdf",
+      "title": "BANK OF AFRICA BN · Projet de résolution - BANK OF AFRICA BN - Exercice 2010",
+      "kind": "resolutions",
+      "publishedAt": "2010-03-26",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOAB"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "26/03/2010",
+          "date": "2010-03-26"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BN",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA BN - Exercice 2010",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20090730_-_cd_-_unilever_ci_-_exercice_2009.pdf",
       "title": "Changement de dirigeant - UNILEVER CI - Exercice 2009",
       "kind": "dirigeants",
@@ -53626,6 +54521,40 @@
         {
           "label": "Titre de l'annonce",
           "value": "Changement de dirigeant - UNILEVER CI - Exercice 2009",
+          "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20090513_-_pr_-_ecobank_tg_-_exercice_2009.pdf",
+      "title": "ECOBANK TG · Projet de résolution - ECOBANK TG - Exercice 2009",
+      "kind": "resolutions",
+      "publishedAt": "2009-05-13",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "13/05/2009",
+          "date": "2009-05-13"
+        },
+        {
+          "label": "Société",
+          "value": "ECOBANK TG",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - ECOBANK TG - Exercice 2009",
           "date": null
         },
         {
@@ -53694,6 +54623,42 @@
           "date": null
         },
         {
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20090319_-_pr_-_bank_of_africa_bn_-_exercice_2009.pdf",
+      "title": "BANK OF AFRICA BN · Projet de résolution - BANK OF AFRICA BN - Exercice 2009",
+      "kind": "resolutions",
+      "publishedAt": "2009-03-19",
+      "firstSeenAt": "2026-12-18T19:48:28.996233+00:00",
+      "symbols": [
+        "BOAB"
+      ],
+      "listing": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution?page=17",
+      "fields": [
+        {
+          "label": "Date",
+          "value": "19/03/2009",
+          "date": "2009-03-19"
+        },
+        {
+          "label": "Société",
+          "value": "BANK OF AFRICA BN",
+          "date": null
+        },
+        {
+          "label": "Titre de l'annonce",
+          "value": "Projet de résolution - BANK OF AFRICA BN - Exercice 2009",
+          "date": null
+        },
+        {
+          "label": "",
           "value": "Télécharger",
           "date": null
         }
@@ -72661,61 +73626,61 @@
     {
       "kind": "communiques",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 26,
       "nextPage": 18,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "notations",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 31,
       "nextPage": 20,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "assemblees",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 59,
       "nextPage": 22,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "resolutions",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 18,
-      "nextPage": 17,
-      "complete": false
+      "nextPage": 18,
+      "complete": true
     },
     {
       "kind": "dirigeants",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/changements-de-dirigeants",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
-      "lastPage": 7,
-      "nextPage": 16,
-      "complete": false
+      "lastPage": 16,
+      "nextPage": 17,
+      "complete": true
     },
     {
       "kind": "seuils",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/franchissements-de-seuil",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 16,
-      "complete": false
+      "lastPage": 16,
+      "nextPage": 17,
+      "complete": true
     },
     {
       "kind": "informations",
       "url": "https://www.brvm.org/fr/informations-permanentes",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -72724,25 +73689,25 @@
     {
       "kind": "fractionnements",
       "url": "https://www.brvm.org/fr/esv/fractionnement",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
-      "lastPage": 4,
-      "nextPage": 17,
-      "complete": false
+      "lastPage": 17,
+      "nextPage": 18,
+      "complete": true
     },
     {
       "kind": "augmentations",
       "url": "https://www.brvm.org/fr/esv/augmentation-de-capital",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 16,
-      "complete": false
+      "lastPage": 16,
+      "nextPage": 17,
+      "complete": true
     },
     {
       "kind": "reductions",
       "url": "https://www.brvm.org/fr/esv/reduction-de-capital",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -72751,7 +73716,7 @@
     {
       "kind": "fusions",
       "url": "https://www.brvm.org/fr/taxonomy/term/124",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -72760,7 +73725,7 @@
     {
       "kind": "consolidations",
       "url": "https://www.brvm.org/fr/esv/consolidation",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -72769,34 +73734,34 @@
     {
       "kind": "radiations",
       "url": "https://www.brvm.org/fr/esv/radiation",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
-      "lastPage": 1,
-      "nextPage": 16,
-      "complete": false
+      "lastPage": 16,
+      "nextPage": 17,
+      "complete": true
     },
     {
       "kind": "avis",
       "url": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 192,
-      "nextPage": 30,
+      "nextPage": 31,
       "complete": false
     },
     {
       "kind": "mensuels",
       "url": "https://www.brvm.org/fr/bulletins-mensuels",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
-      "lastPage": 8,
-      "nextPage": 19,
-      "complete": false
+      "lastPage": 19,
+      "nextPage": 20,
+      "complete": true
     },
     {
       "kind": "trimestriels",
       "url": "https://www.brvm.org/fr/statistiques-trimestrielles",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -72805,7 +73770,7 @@
     {
       "kind": "annuels",
       "url": "https://www.brvm.org/fr/annees-boursieres",
-      "checkedAt": "2026-12-17T18:26:28.774499+00:00",
+      "checkedAt": "2026-12-18T19:48:28.996233+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -72813,18 +73778,18 @@
     }
   ],
   "summary": {
-    "documents": 2587,
+    "documents": 2616,
     "downloaded": 152,
     "candidateFacts": 122,
     "matchedSymbols": 48,
-    "collectionsComplete": 9,
+    "collectionsComplete": 13,
     "collectionsTotal": 17,
     "requestsThisRun": 35
   },
-  "finishedAt": "2026-12-17T18:32:12.694108+00:00",
+  "finishedAt": "2026-12-18T19:54:11.991609+00:00",
   "calendar": {
     "source": "https://www.brvm.org/fr/jours-feries",
-    "observedAt": "2026-12-17T18:26:28.774499+00:00",
+    "observedAt": "2026-12-18T19:48:28.996233+00:00",
     "rows": [
       {
         "date": "2026-01-01",
@@ -72897,20 +73862,20 @@
   "issuerChecked": {
     "https://www.brvm.org/fr/rapports-societe-cotes/bernabe-ci": "2026-12-17T18:26:28.774499+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/bici-ci": "2026-12-17T18:26:28.774499+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/biic": "2026-12-12T19:36:34.916886+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/biic": "2026-12-18T19:48:28.996233+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/bollore-transport-logistics": "2026-12-14T15:38:55.070097+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cfao-motors-ci": "2026-12-14T15:38:55.070097+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cie-ci": "2026-12-14T15:38:55.070097+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/coris-bank-international": "2026-12-14T15:38:55.070097+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/filtisac-ci": "2026-12-16T17:58:48.962814+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-12T19:36:34.916886+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-18T19:48:28.996233+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2026-12-16T17:58:48.962814+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2026-12-16T17:58:48.962814+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-12-17T18:26:28.774499+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-12-17T18:26:28.774499+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-10T19:38:42.670304+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/oragroup": "2026-12-10T19:38:42.670304+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2026-12-12T19:36:34.916886+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-18T19:48:28.996233+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/oragroup": "2026-12-18T19:48:28.996233+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2026-12-18T19:48:28.996233+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/safca-ci": "2026-12-12T19:36:34.916886+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/saph-ci": "2026-12-12T19:36:34.916886+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/servair-abidjan-ci": "2026-12-12T19:36:34.916886+00:00",
@@ -72927,7 +73892,7 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2026-12-17T18:26:28.774499+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2026-12-17T18:26:28.774499+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2026-12-17T18:26:28.774499+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/uniwax-ci": "2026-12-10T19:38:42.670304+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/vivo-energy-ci": "2026-12-10T19:38:42.670304+00:00"
+    "https://www.brvm.org/fr/rapports-societe-cotes/uniwax-ci": "2026-12-18T19:48:28.996233+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/vivo-energy-ci": "2026-12-18T19:48:28.996233+00:00"
   }
 }

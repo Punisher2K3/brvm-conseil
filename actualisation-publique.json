@@ -1,50 +1,44 @@
 {
   "version": 1,
-  "lastAttemptAt": "2026-12-22T16:42:15.358175+00:00",
-  "finishedAt": "2026-12-22T16:50:50.255001+00:00",
+  "lastAttemptAt": "2026-12-22T21:55:53.483970+00:00",
+  "finishedAt": "2026-12-22T21:57:43.775571+00:00",
   "state": "ok",
-  "session": "2026-12-21",
+  "session": "2026-12-22",
   "stages": [
     {
       "name": "Bulletins et comptes normalisés",
-      "startedAt": "2026-12-22T16:42:15.702571+00:00",
+      "startedAt": "2026-12-22T21:55:53.746606+00:00",
       "status": "ok",
-      "finishedAt": "2026-12-22T16:44:44.792646+00:00"
+      "finishedAt": "2026-12-22T21:57:18.504577+00:00"
     },
     {
       "name": "Cours web, capitalisations et dividendes",
-      "startedAt": "2026-12-22T16:44:44.952695+00:00",
+      "startedAt": "2026-12-22T21:57:18.634152+00:00",
       "status": "ok",
-      "finishedAt": "2026-12-22T16:44:47.522882+00:00"
+      "finishedAt": "2026-12-22T21:57:22.758684+00:00"
     },
     {
       "name": "Annonces obligataires",
-      "startedAt": "2026-12-22T16:44:47.676182+00:00",
+      "startedAt": "2026-12-22T21:57:22.878864+00:00",
       "status": "ok",
-      "finishedAt": "2026-12-22T16:44:54.356924+00:00"
+      "finishedAt": "2026-12-22T21:57:27.705168+00:00"
     },
     {
       "name": "Sources complémentaires",
-      "startedAt": "2026-12-22T16:44:54.506575+00:00",
+      "startedAt": "2026-12-22T21:57:27.822253+00:00",
       "status": "ok",
-      "finishedAt": "2026-12-22T16:45:05.397135+00:00"
-    },
-    {
-      "name": "Archives publiques BRVM",
-      "startedAt": "2026-12-22T16:45:05.546553+00:00",
-      "status": "ok",
-      "finishedAt": "2026-12-22T16:50:48.059818+00:00"
+      "finishedAt": "2026-12-22T21:57:42.974847+00:00"
     },
     {
       "name": "Indices officiels",
-      "startedAt": "2026-12-22T16:50:48.226981+00:00",
+      "startedAt": "2026-12-22T21:57:43.091521+00:00",
       "status": "ok",
-      "finishedAt": "2026-12-22T16:50:50.095362+00:00"
+      "finishedAt": "2026-12-22T21:57:43.656897+00:00"
     }
   ],
   "intervalMinutes": 60,
   "archiveAfterUtcHour": 15,
-  "runUrl": "https://github.com/Punisher2K3/brvm-conseil/actions/runs/51112723049",
-  "lastSuccessfulCollection": "2026-12-22T16:44:44.792646+00:00",
+  "runUrl": "https://github.com/Punisher2K3/brvm-conseil/actions/runs/51179918386",
+  "lastSuccessfulCollection": "2026-12-22T21:57:18.504577+00:00",
   "lastArchiveDate": "2026-12-22"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T18:56:15.616224+00:00",
+  "checkedAt": "2026-12-22T16:45:05.692649+00:00",
   "scope": "Publications publiques BRVM ; collecte progressive avec couverture explicite. Chiffres PDF candidats non intégrés aux comptes ni au modèle sans vérification.",
   "documents": [
     {
@@ -16542,6 +16542,35 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250725_-_avis_ndeg178_brvmdg_-_transactions_sur_dossier.pdf",
+      "title": "BRVM : Transactions Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2025-07-28",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Transactions Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "28/07/2025",
+          "date": "2025-07-28"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_16.pdf",
       "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
       "kind": "avis",
@@ -16595,6 +16624,35 @@
           "label": "Titre de l'annonce",
           "value": "SONATEL SENEGAL : Communiqué de presse - Résultats consolidés du groupe du 1er semestre 2025",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_14.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-07-25",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "25/07/2025",
+          "date": "2025-07-25"
         },
         {
           "label": "",
@@ -16667,6 +16725,35 @@
           "label": "Titre de l'annonce",
           "value": "SONATEL SENEGAL : Changement important au sein de la direction",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_12.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-07-24",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "24/07/2025",
+          "date": "2025-07-24"
         },
         {
           "label": "",
@@ -16773,6 +16860,93 @@
           "label": "Titre de l'annonce",
           "value": "BOA BENIN : Notation Financière",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_10.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-07-23",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "23/07/2025",
+          "date": "2025-07-23"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250722_-_avis_ndeg174_brvmdg_-_resultats_de_premiere_cotation_-_tresor_public_du_niger_660_2025-2030.pdf",
+      "title": "TRESOR PUBLIC DU NIGER 6,60 % 2025-2030 : Résultats de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-07-22",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "TRESOR PUBLIC DU NIGER 6,60 % 2025-2030 : Résultats de première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "22/07/2025",
+          "date": "2025-07-22"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_9.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-07-22",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "22/07/2025",
+          "date": "2025-07-22"
         },
         {
           "label": "",
@@ -16917,6 +17091,122 @@
           "label": "Titre de l'annonce",
           "value": "SITAB CÔTE D'IVOIRE : Avis de convocation modificatif - Assemblée Générale Ordinaire (Annule et remplace le précédent)",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_7.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-07-21",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "21/07/2025",
+          "date": "2025-07-21"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_5.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-07-18",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "18/07/2025",
+          "date": "2025-07-18"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250717_-_avis_ndeg171_brvmdg_-_resultats_de_premiere_cotation_-etat_du_senegal_640_2025-2028_etat_du_senegal_660_2025-2030_etat_.pdf",
+      "title": "ETAT DU SENEGAL 6,40 % 2025-2028, ETAT DU SENEGAL 6,60 % 2025-2030, ETAT DU SENEGAL6,75 % 2025-2032 et ETAT DU SENEGAL 6,95 % 2025-2035 : Résultats de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-07-17",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "ETAT DU SENEGAL 6,40 % 2025-2028, ETAT DU SENEGAL 6,60 % 2025-2030, ETAT DU SENEGAL6,75 % 2025-2032 et ETAT DU SENEGAL 6,95 % 2025-2035 : Résultats de première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "17/07/2025",
+          "date": "2025-07-17"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250715_-_calendrier_de_paiement_des_dividendes_-_exercice_2024_3.pdf",
+      "title": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+      "kind": "avis",
+      "publishedAt": "2025-07-17",
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=34",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Calendrier de paiement de dividendes - Exercice 2024",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "17/07/2025",
+          "date": "2025-07-17"
         },
         {
           "label": "",
@@ -59395,6 +59685,19 @@
       "type": "publication"
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/publication_semestrielle_2017.pdf",
+      "title": "publication semestrielle 2017.pdf",
+      "kind": "rapport",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-22T16:45:05.855196+00:00",
+      "symbols": [
+        "UNLC"
+      ],
+      "listing": "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci",
+      "provider": "BRVM",
+      "type": "publication"
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/publication_3e_trimestre_2017.pdf",
       "title": "publication 3e trimestre 2017.pdf",
       "kind": "rapport",
@@ -77809,61 +78112,61 @@
     {
       "kind": "communiques",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 26,
       "nextPage": 20,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "notations",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 31,
       "nextPage": 22,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "assemblees",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 59,
       "nextPage": 24,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "resolutions",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
-      "lastPage": 18,
-      "nextPage": 19,
-      "complete": false
+      "lastPage": 19,
+      "nextPage": 20,
+      "complete": true
     },
     {
       "kind": "dirigeants",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/changements-de-dirigeants",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
-      "lastPage": 7,
-      "nextPage": 18,
-      "complete": false
+      "lastPage": 18,
+      "nextPage": 19,
+      "complete": true
     },
     {
       "kind": "seuils",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/franchissements-de-seuil",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 18,
-      "complete": false
+      "lastPage": 18,
+      "nextPage": 19,
+      "complete": true
     },
     {
       "kind": "informations",
       "url": "https://www.brvm.org/fr/informations-permanentes",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -77872,25 +78175,25 @@
     {
       "kind": "fractionnements",
       "url": "https://www.brvm.org/fr/esv/fractionnement",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
-      "lastPage": 4,
-      "nextPage": 19,
-      "complete": false
+      "lastPage": 19,
+      "nextPage": 20,
+      "complete": true
     },
     {
       "kind": "augmentations",
       "url": "https://www.brvm.org/fr/esv/augmentation-de-capital",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 18,
-      "complete": false
+      "lastPage": 18,
+      "nextPage": 19,
+      "complete": true
     },
     {
       "kind": "reductions",
       "url": "https://www.brvm.org/fr/esv/reduction-de-capital",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -77899,7 +78202,7 @@
     {
       "kind": "fusions",
       "url": "https://www.brvm.org/fr/taxonomy/term/124",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -77908,7 +78211,7 @@
     {
       "kind": "consolidations",
       "url": "https://www.brvm.org/fr/esv/consolidation",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -77917,34 +78220,34 @@
     {
       "kind": "radiations",
       "url": "https://www.brvm.org/fr/esv/radiation",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
-      "lastPage": 1,
-      "nextPage": 18,
-      "complete": false
+      "lastPage": 18,
+      "nextPage": 19,
+      "complete": true
     },
     {
       "kind": "avis",
       "url": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 192,
-      "nextPage": 34,
+      "nextPage": 35,
       "complete": false
     },
     {
       "kind": "mensuels",
       "url": "https://www.brvm.org/fr/bulletins-mensuels",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
-      "lastPage": 8,
-      "nextPage": 21,
-      "complete": false
+      "lastPage": 21,
+      "nextPage": 22,
+      "complete": true
     },
     {
       "kind": "trimestriels",
       "url": "https://www.brvm.org/fr/statistiques-trimestrielles",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -77953,7 +78256,7 @@
     {
       "kind": "annuels",
       "url": "https://www.brvm.org/fr/annees-boursieres",
-      "checkedAt": "2026-12-21T18:56:15.718245+00:00",
+      "checkedAt": "2026-12-22T16:45:05.855196+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -77961,18 +78264,18 @@
     }
   ],
   "summary": {
-    "documents": 2737,
+    "documents": 2748,
     "downloaded": 168,
     "candidateFacts": 129,
     "matchedSymbols": 48,
-    "collectionsComplete": 9,
+    "collectionsComplete": 13,
     "collectionsTotal": 17,
-    "requestsThisRun": 22
+    "requestsThisRun": 35
   },
-  "finishedAt": "2026-12-21T18:59:48.186132+00:00",
+  "finishedAt": "2026-12-22T16:50:47.943334+00:00",
   "calendar": {
     "source": "https://www.brvm.org/fr/jours-feries",
-    "observedAt": "2026-12-21T18:56:15.718245+00:00",
+    "observedAt": "2026-12-22T16:45:05.855196+00:00",
     "rows": [
       {
         "date": "2026-01-01",
@@ -78045,18 +78348,18 @@
   "issuerChecked": {
     "https://www.brvm.org/fr/rapports-societe-cotes/bernabe-ci": "2026-12-21T18:56:15.718245+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/bici-ci": "2026-12-21T18:56:15.718245+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/biic": "2026-12-18T19:48:28.996233+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/biic": "2026-12-22T16:45:05.855196+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/bollore-transport-logistics": "2026-12-19T15:56:50.271703+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cfao-motors-ci": "2026-12-19T15:56:50.271703+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cie-ci": "2026-12-19T15:56:50.271703+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/coris-bank-international": "2026-12-19T15:56:50.271703+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/filtisac-ci": "2026-12-20T19:21:03.415595+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-18T19:48:28.996233+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-22T16:45:05.855196+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2026-12-20T19:21:03.415595+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2026-12-20T19:21:03.415595+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-12-21T18:56:15.718245+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-12-21T18:56:15.718245+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-18T19:48:28.996233+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-22T16:45:05.855196+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/oragroup": "2026-12-18T19:48:28.996233+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2026-12-18T19:48:28.996233+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/safca-ci": "2026-12-19T15:56:50.271703+00:00",
@@ -78071,10 +78374,10 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/sodeci": "2026-12-21T18:56:15.718245+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/sogb": "2026-12-21T18:56:15.718245+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/solibra": "2026-12-21T18:56:15.718245+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sonatel": "2026-12-17T18:26:28.774499+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2026-12-17T18:26:28.774499+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2026-12-17T18:26:28.774499+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2026-12-17T18:26:28.774499+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sonatel": "2026-12-22T16:45:05.855196+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2026-12-22T16:45:05.855196+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2026-12-22T16:45:05.855196+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2026-12-22T16:45:05.855196+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/uniwax-ci": "2026-12-18T19:48:28.996233+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/vivo-energy-ci": "2026-12-18T19:48:28.996233+00:00"
   }

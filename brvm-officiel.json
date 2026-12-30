@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T16:37:44.937355+00:00",
+  "checkedAt": "2026-12-30T19:45:32.300984+00:00",
   "scope": "Publications publiques BRVM ; collecte progressive avec couverture explicite. Chiffres PDF candidats non intégrés aux comptes ni au modèle sans vérification.",
   "documents": [
     {
@@ -21625,6 +21625,35 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250407-_avis_ndeg068_brvmdg_-_levee_de_la_suspension_movis_ci.pdf",
+      "title": "MOVIS CI : Levée de la suspension",
+      "kind": "avis",
+      "publishedAt": "2025-04-07",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "MOVIS CI : Levée de la suspension",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "07/04/2025",
+          "date": "2025-04-07"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250403_-_projet_de_resolutions_-_assemblee_generale_ordinaire_-_boa_ci.pdf",
       "title": "BANK OF AFRICA CI · BOA CÔTE D'IVOIRE : Projet de résolutions - Assemblée Générale Ordinaire",
       "kind": "resolutions",
@@ -21681,6 +21710,64 @@
           "label": "Titre de l'annonce",
           "value": "BOA CÔTE D'IVOIRE : Avis de convocation - Assemblée Générale Ordinaire",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250328_-_avis_ndeg064_brvmdg_-_composition_de_lindice_brvm_30.pdf",
+      "title": "BRVM : Nouvelle Composition de l'indice BRVM 30",
+      "kind": "avis",
+      "publishedAt": "2025-04-01",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Nouvelle Composition de l'indice BRVM 30",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "01/04/2025",
+          "date": "2025-04-01"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250326_-_avis_ndeg063_brvmdg_-_rappel_31_mars_2025_jour_ferie_aid_el_fitr.pdf",
+      "title": "BRVM : Rappel, 31 mars 2025, jour férié",
+      "kind": "avis",
+      "publishedAt": "2025-03-31",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Rappel, 31 mars 2025, jour férié",
+          "date": "2025-03-31"
+        },
+        {
+          "label": "Date",
+          "value": "26/03/2025",
+          "date": "2025-03-26"
         },
         {
           "label": "",
@@ -21765,6 +21852,64 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250325_-_avis_ndeg062_brvmdg_-_resultats_de_premiere_cotation_-_tpci_590_2024-2029_-_tpci_600_2024-2031.pdf",
+      "title": "TPCI 5,90% 2024-2029 - TPCI 6,00% 2024-2031 : Résultats de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-03-25",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "TPCI 5,90% 2024-2029 - TPCI 6,00% 2024-2031 : Résultats de première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "25/03/2025",
+          "date": "2025-03-25"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250325_-_avis_ndeg061_brvmdg_-_jour_ferie_-_lendemain_nuit_du_destin.pdf",
+      "title": "BRVM : Jour férié - lendemain de la nuit du destin",
+      "kind": "avis",
+      "publishedAt": "2025-03-25",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Jour férié - lendemain de la nuit du destin",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "25/03/2025",
+          "date": "2025-03-25"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250324_-_projet_de_resolutions_-_assemblee_generale_mixte_-_sonatel_sn.pdf",
       "title": "SONATEL · SONATEL SENEGAL : Projet de résolutions - Assemblée Générale Mixte",
       "kind": "resolutions",
@@ -21788,6 +21933,37 @@
           "date": null
         },
         {
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250324_-_pouvoir_-_assemblee_generale_mixte_-_sonatel_sn.pdf",
+      "title": "SONATEL SENEGAL : Pouvoir - Assemblée Générale Mixte",
+      "kind": "avis",
+      "publishedAt": "2025-03-24",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [
+        "SNTS"
+      ],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "SONATEL SENEGAL : Pouvoir - Assemblée Générale Mixte",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "24/03/2025",
+          "date": "2025-03-24"
+        },
+        {
+          "label": "",
           "value": "Télécharger",
           "date": null
         }
@@ -21833,6 +22009,37 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250324_-_bulletin_de_vote_par_correspondance_-_sonatel_sn.pdf",
+      "title": "SONATEL SENEGAL : Bulletin de vote par correspondance",
+      "kind": "avis",
+      "publishedAt": "2025-03-24",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [
+        "SNTS"
+      ],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "SONATEL SENEGAL : Bulletin de vote par correspondance",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "24/03/2025",
+          "date": "2025-03-24"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250324_-_avis_de_convocation_-_assemblee_generale_mixte_-_sonatel_sn_0.pdf",
       "title": "SONATEL · SONATEL SENEGAL : Avis de convocation à l'Assemblée Générale Mixte",
       "kind": "assemblees",
@@ -21857,6 +22064,35 @@
           "label": "Titre de l'annonce",
           "value": "SONATEL SENEGAL : Avis de convocation à l'Assemblée Générale Mixte",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250321_-_avis_ndeg058_brvmdg_-_transactions_sur_dossier.pdf",
+      "title": "BRVM : Transactions Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2025-03-21",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Transactions Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "21/03/2025",
+          "date": "2025-03-21"
         },
         {
           "label": "",
@@ -22033,6 +22269,35 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250319_-_pouvoir_-_assemblee_generale_ordinaire_-_boa_niger.pdf",
+      "title": "BOA NIGER : Pouvoir à l'Assemblée Générale Ordinaire",
+      "kind": "avis",
+      "publishedAt": "2025-03-19",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "BOA NIGER : Pouvoir à l'Assemblée Générale Ordinaire",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "19/03/2025",
+          "date": "2025-03-19"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250319_-_notation_financiere_-_nestle_ci.pdf",
       "title": "NESTLE CI · NESTLE CÔTE D'IVOIRE : Notation financière",
       "kind": "notations",
@@ -22129,6 +22394,35 @@
           "label": "Titre de l'annonce",
           "value": "AFRICA GLOBAL LOGISTICS CÔTE D'IVOIRE : Notation financière",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250319_-_avis_ndeg057_brvmdg_-_resultats_de_premiere_cotation_-_fctc_boad_doli-p_950_2024-2029_fboad.o2.pdf",
+      "title": "FCTC BOAD DOLI-P 9,50 % 2024-2029 : Résultats de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-03-19",
+      "firstSeenAt": "2026-12-30T19:45:32.422724+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=42",
+      "fields": [
+        {
+          "label": "",
+          "value": "FCTC BOAD DOLI-P 9,50 % 2024-2029 : Résultats de première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "19/03/2025",
+          "date": "2025-03-19"
         },
         {
           "label": "",
@@ -86983,61 +87277,61 @@
     {
       "kind": "communiques",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 26,
       "nextPage": 24,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "notations",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 31,
       "nextPage": 26,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "assemblees",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 59,
       "nextPage": 28,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "resolutions",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
-      "lastPage": 18,
-      "nextPage": 23,
-      "complete": false
+      "lastPage": 23,
+      "nextPage": 24,
+      "complete": true
     },
     {
       "kind": "dirigeants",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/changements-de-dirigeants",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
-      "lastPage": 7,
-      "nextPage": 22,
-      "complete": false
+      "lastPage": 22,
+      "nextPage": 23,
+      "complete": true
     },
     {
       "kind": "seuils",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/franchissements-de-seuil",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 22,
-      "complete": false
+      "lastPage": 22,
+      "nextPage": 23,
+      "complete": true
     },
     {
       "kind": "informations",
       "url": "https://www.brvm.org/fr/informations-permanentes",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -87046,25 +87340,25 @@
     {
       "kind": "fractionnements",
       "url": "https://www.brvm.org/fr/esv/fractionnement",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
-      "lastPage": 4,
-      "nextPage": 23,
-      "complete": false
+      "lastPage": 23,
+      "nextPage": 24,
+      "complete": true
     },
     {
       "kind": "augmentations",
       "url": "https://www.brvm.org/fr/esv/augmentation-de-capital",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 22,
-      "complete": false
+      "lastPage": 22,
+      "nextPage": 23,
+      "complete": true
     },
     {
       "kind": "reductions",
       "url": "https://www.brvm.org/fr/esv/reduction-de-capital",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -87073,7 +87367,7 @@
     {
       "kind": "fusions",
       "url": "https://www.brvm.org/fr/taxonomy/term/124",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -87082,7 +87376,7 @@
     {
       "kind": "consolidations",
       "url": "https://www.brvm.org/fr/esv/consolidation",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -87091,34 +87385,34 @@
     {
       "kind": "radiations",
       "url": "https://www.brvm.org/fr/esv/radiation",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
-      "lastPage": 1,
-      "nextPage": 22,
-      "complete": false
+      "lastPage": 22,
+      "nextPage": 23,
+      "complete": true
     },
     {
       "kind": "avis",
       "url": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 193,
-      "nextPage": 42,
+      "nextPage": 43,
       "complete": false
     },
     {
       "kind": "mensuels",
       "url": "https://www.brvm.org/fr/bulletins-mensuels",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
-      "lastPage": 8,
-      "nextPage": 25,
-      "complete": false
+      "lastPage": 25,
+      "nextPage": 26,
+      "complete": true
     },
     {
       "kind": "trimestriels",
       "url": "https://www.brvm.org/fr/statistiques-trimestrielles",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -87127,7 +87421,7 @@
     {
       "kind": "annuels",
       "url": "https://www.brvm.org/fr/annees-boursieres",
-      "checkedAt": "2026-12-29T16:37:45.096666+00:00",
+      "checkedAt": "2026-12-30T19:45:32.422724+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -87135,18 +87429,18 @@
     }
   ],
   "summary": {
-    "documents": 2997,
+    "documents": 3007,
     "downloaded": 201,
     "candidateFacts": 189,
     "matchedSymbols": 48,
-    "collectionsComplete": 9,
+    "collectionsComplete": 13,
     "collectionsTotal": 17,
     "requestsThisRun": 35
   },
-  "finishedAt": "2026-12-29T16:43:28.468793+00:00",
+  "finishedAt": "2026-12-30T19:51:14.259693+00:00",
   "calendar": {
     "source": "https://www.brvm.org/fr/jours-feries",
-    "observedAt": "2026-12-29T16:37:45.096666+00:00",
+    "observedAt": "2026-12-30T19:45:32.422724+00:00",
     "rows": [
       {
         "date": "2026-01-01",
@@ -87219,18 +87513,18 @@
   "issuerChecked": {
     "https://www.brvm.org/fr/rapports-societe-cotes/bernabe-ci": "2026-12-29T16:37:45.096666+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/bici-ci": "2026-12-29T16:37:45.096666+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/biic": "2026-12-26T16:21:58.396787+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/biic": "2026-12-30T19:45:32.422724+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/bollore-transport-logistics": "2026-12-27T19:45:35.819775+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cfao-motors-ci": "2026-12-27T19:45:35.819775+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cie-ci": "2026-12-27T19:45:35.819775+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/coris-bank-international": "2026-12-27T19:45:35.819775+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/filtisac-ci": "2026-12-28T16:34:28.928874+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-26T16:21:58.396787+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-30T19:45:32.422724+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2026-12-28T16:34:28.928874+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2026-12-28T16:34:28.928874+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-12-29T16:37:45.096666+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-12-29T16:37:45.096666+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-26T16:21:58.396787+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-30T19:45:32.422724+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/oragroup": "2026-12-27T19:45:35.819775+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2026-12-28T16:34:28.928874+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/safca-ci": "2026-12-28T16:34:28.928874+00:00",
@@ -87239,10 +87533,10 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/setao-ci": "2026-12-29T16:37:45.096666+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/sgci": "2026-12-29T16:37:45.096666+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/sib": "2026-12-29T16:37:45.096666+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sicable": "2026-12-25T17:44:23.272231+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sitab": "2026-12-25T17:44:23.272231+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/societe-ivoirienne-de-raffinage": "2026-12-26T16:21:58.396787+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sodeci": "2026-12-26T16:21:58.396787+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sicable": "2026-12-30T19:45:32.422724+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sitab": "2026-12-30T19:45:32.422724+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/societe-ivoirienne-de-raffinage": "2026-12-30T19:45:32.422724+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sodeci": "2026-12-30T19:45:32.422724+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/sogb": "2026-12-26T16:21:58.396787+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/solibra": "2026-12-26T16:21:58.396787+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/sonatel": "2026-12-26T16:21:58.396787+00:00",

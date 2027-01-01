@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T16:24:52.846522+00:00",
+  "checkedAt": "2027-01-01T20:58:04.567883+00:00",
   "scope": "Publications publiques BRVM ; collecte progressive avec couverture explicite. Chiffres PDF candidats non intégrés aux comptes ni au modèle sans vérification.",
   "documents": [
     {
@@ -23337,6 +23337,211 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250207_-_avis_ndeg029_brvmdg_-_offre_publique_dechange_-_etat_de_cote_divoire.pdf",
+      "title": "ETAT DE CÔTE D'IVOIRE : Offre Publique d'Echange",
+      "kind": "avis",
+      "publishedAt": "2025-02-07",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "ETAT DE CÔTE D'IVOIRE : Offre Publique d'Echange",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "07/02/2025",
+          "date": "2025-02-07"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250207_-_avis_ndeg028_brvmdg_-_fixation_du_taux_dinteret_trimestriel_tpci.o77.pdf",
+      "title": "TPCI (TAUX DE BASE + SPREAD) % 2022-2029 : Fixation du taux d'intérêt trimestriel",
+      "kind": "avis",
+      "publishedAt": "2025-02-07",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "TPCI (TAUX DE BASE + SPREAD) % 2022-2029 : Fixation du taux d'intérêt trimestriel",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "07/02/2025",
+          "date": "2025-02-07"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250204_-_avis_ndeg023_brvmdg_-_admission_a_la_cote_actions_nouvelles_sib_ci.pdf",
+      "title": "SIB CÔTE D'IVOIRE : Admission à la cote des actions nouvelles",
+      "kind": "avis",
+      "publishedAt": "2025-02-04",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [
+        "SIBC"
+      ],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "SIB CÔTE D'IVOIRE : Admission à la cote des actions nouvelles",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "04/02/2025",
+          "date": "2025-02-04"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250204_-_avis_ndeg022_brvmdg_-_premiere_cotation_-_fctc_croissance_atlantique_620_2024-2029.pdf",
+      "title": "FCTC CROISSANCE ATLANTIQUE 6,20 % 2024-2029 : Première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-02-04",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "FCTC CROISSANCE ATLANTIQUE 6,20 % 2024-2029 : Première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "04/02/2025",
+          "date": "2025-02-04"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250124_-_avis_ndeg020_brvmdg_-_transaction_sur_dossier.pdf",
+      "title": "Transactions Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2025-01-24",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "Transactions Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "24/01/2025",
+          "date": "2025-01-24"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250123_-_avis_ndeg019_brvmdg_-_admission_a_la_cote_actions_nouvelles_boa_ci.pdf",
+      "title": "BOA CÔTE D'IVOIRE : Admission à la cote des actions nouvelles",
+      "kind": "avis",
+      "publishedAt": "2025-01-23",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "BOA CÔTE D'IVOIRE : Admission à la cote des actions nouvelles",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "23/01/2025",
+          "date": "2025-01-23"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250122_-_avis_ndeg018_brvmdg_-_premiere_cotation_-_gss_baobab_680_2024-2029.pdf",
+      "title": "GSS BAOBAB 6,80 % 2024-2029 : Première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-01-22",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "GSS BAOBAB 6,80 % 2024-2029 : Première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "22/01/2025",
+          "date": "2025-01-22"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250121_-_notation_financiere_-_safca_ci.pdf",
       "title": "SAFCA CI · SAFCA CI : Notation financière",
       "kind": "notations",
@@ -23409,6 +23614,35 @@
       "extraction": null
     },
     {
+      "url": "https://www.brvm.org/sites/default/files/20250117_-_avis_ndeg014_brvmdg_-_transactions_sur_dossier.pdf",
+      "title": "BRVM : Transactions Sur Dossier",
+      "kind": "avis",
+      "publishedAt": "2025-01-17",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "BRVM : Transactions Sur Dossier",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "17/01/2025",
+          "date": "2025-01-17"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
       "url": "https://www.brvm.org/sites/default/files/20250114_-_notation_financiere_-_sib_ci.pdf",
       "title": "SIB · SIB CI : Notation financière",
       "kind": "notations",
@@ -23469,6 +23703,66 @@
           "label": "Titre de l'annonce",
           "value": "MOOV BURKINA FASO (ex ONATEL) : Communiqué - Changement important dans la Direction",
           "date": null
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250109_-_avis_ndeg012_brvmdg_-_resultats_de_premiere_cotation_-_tpci_590_2024-2029_-_tpci_600_2024-2031.pdf",
+      "title": "TPCI 5,90 % 2024-2029 - TPCI 6,00 % 2024-2031 : Résultats de première cotation",
+      "kind": "avis",
+      "publishedAt": "2025-01-09",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "TPCI 5,90 % 2024-2029 - TPCI 6,00 % 2024-2031 : Résultats de première cotation",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "09/01/2025",
+          "date": "2025-01-09"
+        },
+        {
+          "label": "",
+          "value": "Télécharger",
+          "date": null
+        }
+      ],
+      "provider": "BRVM",
+      "type": "publication",
+      "extraction": null
+    },
+    {
+      "url": "https://www.brvm.org/sites/default/files/20250109_-_avis_ndeg011_brvmdg_-_admission_a_la_cote_actions_nouvelles_sib_ci.pdf",
+      "title": "SIB CÔTE D'IVOIRE : Admission à la cote des actions nouvelles",
+      "kind": "avis",
+      "publishedAt": "2025-01-09",
+      "firstSeenAt": "2027-01-01T20:58:04.658779+00:00",
+      "symbols": [
+        "SIBC"
+      ],
+      "listing": "https://www.brvm.org/fr/marche/avis-et-publications/avis?page=44",
+      "fields": [
+        {
+          "label": "",
+          "value": "SIB CÔTE D'IVOIRE : Admission à la cote des actions nouvelles",
+          "date": null
+        },
+        {
+          "label": "Date",
+          "value": "09/01/2025",
+          "date": "2025-01-09"
         },
         {
           "label": "",
@@ -89266,61 +89560,61 @@
     {
       "kind": "communiques",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/communiques",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 26,
       "nextPage": 25,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "notations",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/notations-financieres",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 31,
       "nextPage": 27,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "assemblees",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/convocations-assemblees-generales",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 59,
       "nextPage": 29,
-      "complete": true
+      "complete": false
     },
     {
       "kind": "resolutions",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/projets-de-resolution",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
-      "lastPage": 18,
-      "nextPage": 24,
-      "complete": false
+      "lastPage": 24,
+      "nextPage": 25,
+      "complete": true
     },
     {
       "kind": "dirigeants",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/changements-de-dirigeants",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
-      "lastPage": 7,
-      "nextPage": 23,
-      "complete": false
+      "lastPage": 23,
+      "nextPage": 24,
+      "complete": true
     },
     {
       "kind": "seuils",
       "url": "https://www.brvm.org/fr/emetteurs/type-annonces/franchissements-de-seuil",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 23,
-      "complete": false
+      "lastPage": 23,
+      "nextPage": 24,
+      "complete": true
     },
     {
       "kind": "informations",
       "url": "https://www.brvm.org/fr/informations-permanentes",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -89329,25 +89623,25 @@
     {
       "kind": "fractionnements",
       "url": "https://www.brvm.org/fr/esv/fractionnement",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
-      "lastPage": 4,
-      "nextPage": 24,
-      "complete": false
+      "lastPage": 24,
+      "nextPage": 25,
+      "complete": true
     },
     {
       "kind": "augmentations",
       "url": "https://www.brvm.org/fr/esv/augmentation-de-capital",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
-      "lastPage": 2,
-      "nextPage": 23,
-      "complete": false
+      "lastPage": 23,
+      "nextPage": 24,
+      "complete": true
     },
     {
       "kind": "reductions",
       "url": "https://www.brvm.org/fr/esv/reduction-de-capital",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -89356,7 +89650,7 @@
     {
       "kind": "fusions",
       "url": "https://www.brvm.org/fr/taxonomy/term/124",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -89365,7 +89659,7 @@
     {
       "kind": "consolidations",
       "url": "https://www.brvm.org/fr/esv/consolidation",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -89374,34 +89668,34 @@
     {
       "kind": "radiations",
       "url": "https://www.brvm.org/fr/esv/radiation",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
-      "lastPage": 1,
-      "nextPage": 23,
-      "complete": false
+      "lastPage": 23,
+      "nextPage": 24,
+      "complete": true
     },
     {
       "kind": "avis",
       "url": "https://www.brvm.org/fr/marche/avis-et-publications/avis",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 193,
-      "nextPage": 44,
+      "nextPage": 45,
       "complete": false
     },
     {
       "kind": "mensuels",
       "url": "https://www.brvm.org/fr/bulletins-mensuels",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
-      "lastPage": 8,
-      "nextPage": 26,
-      "complete": false
+      "lastPage": 26,
+      "nextPage": 27,
+      "complete": true
     },
     {
       "kind": "trimestriels",
       "url": "https://www.brvm.org/fr/statistiques-trimestrielles",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -89410,7 +89704,7 @@
     {
       "kind": "annuels",
       "url": "https://www.brvm.org/fr/annees-boursieres",
-      "checkedAt": "2026-12-31T16:24:52.997712+00:00",
+      "checkedAt": "2027-01-01T20:58:04.658779+00:00",
       "state": "ok",
       "lastPage": 0,
       "nextPage": 1,
@@ -89418,18 +89712,18 @@
     }
   ],
   "summary": {
-    "documents": 3062,
+    "documents": 3072,
     "downloaded": 209,
     "candidateFacts": 199,
     "matchedSymbols": 48,
-    "collectionsComplete": 9,
+    "collectionsComplete": 13,
     "collectionsTotal": 17,
-    "requestsThisRun": 22
+    "requestsThisRun": 35
   },
-  "finishedAt": "2026-12-31T16:28:28.949195+00:00",
+  "finishedAt": "2027-01-01T21:03:46.831034+00:00",
   "calendar": {
     "source": "https://www.brvm.org/fr/jours-feries",
-    "observedAt": "2026-12-31T16:24:52.997712+00:00",
+    "observedAt": "2027-01-01T20:58:04.658779+00:00",
     "rows": [
       {
         "date": "2026-01-01",
@@ -89507,15 +89801,15 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/cfao-motors-ci": "2026-12-31T16:24:52.997712+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/cie-ci": "2026-12-31T16:24:52.997712+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/coris-bank-international": "2026-12-31T16:24:52.997712+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/filtisac-ci": "2026-12-28T16:34:28.928874+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/filtisac-ci": "2027-01-01T20:58:04.658779+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/air-liquide-ci": "2026-12-30T19:45:32.422724+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2026-12-28T16:34:28.928874+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2026-12-28T16:34:28.928874+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/crown-siem-ci": "2027-01-01T20:58:04.658779+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/nei-ceda-ci": "2027-01-01T20:58:04.658779+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nestle-ci": "2026-12-29T16:37:45.096666+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/nsbc": "2026-12-29T16:37:45.096666+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/onatel-bf": "2026-12-30T19:45:32.422724+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/oragroup": "2026-12-31T16:24:52.997712+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2026-12-28T16:34:28.928874+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/palm-ci": "2027-01-01T20:58:04.658779+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/safca-ci": "2026-12-28T16:34:28.928874+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/saph-ci": "2026-12-28T16:34:28.928874+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/servair-abidjan-ci": "2026-12-29T16:37:45.096666+00:00",
@@ -89529,9 +89823,9 @@
     "https://www.brvm.org/fr/rapports-societe-cotes/sogb": "2026-12-31T16:24:52.997712+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/solibra": "2026-12-31T16:24:52.997712+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/sonatel": "2026-12-31T16:24:52.997712+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2026-12-27T19:45:35.819775+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2026-12-27T19:45:35.819775+00:00",
-    "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2026-12-27T19:45:35.819775+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/sucrivoire": "2027-01-01T20:58:04.658779+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/totalenergies-marketing-sn": "2027-01-01T20:58:04.658779+00:00",
+    "https://www.brvm.org/fr/rapports-societe-cotes/unilever-ci": "2027-01-01T20:58:04.658779+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/uniwax-ci": "2026-12-28T16:34:28.928874+00:00",
     "https://www.brvm.org/fr/rapports-societe-cotes/vivo-energy-ci": "2026-12-28T16:34:28.928874+00:00"
   }

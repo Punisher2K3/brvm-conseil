@@ -1,7 +1,587 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T12:47:26.857630+00:00",
+  "checkedAt": "2027-01-01T21:03:47.722010+00:00",
   "sessions": [
+    {
+      "session": "2025-05-06",
+      "source": "https://www.brvm.org/sites/default/files/boc_20250506_2.pdf",
+      "sha256": "1294514858073920c0339d24394fb49ece86dbd8717b156453380f16fc59ab03",
+      "parserVersion": 2,
+      "kind": "official_bulletin",
+      "final": true,
+      "rows": [
+        {
+          "name": "BRVM COMPOSITE",
+          "series": "BRVM COMPOSITE",
+          "value": 290.62
+        },
+        {
+          "name": "BRVM 30",
+          "series": "BRVM 30",
+          "value": 146.21
+        },
+        {
+          "name": "BRVM PRESTIGE",
+          "series": "BRVM PRESTIGE",
+          "value": 121.6
+        },
+        {
+          "name": "BRVM-PRESTIGE",
+          "series": "compartiment|BRVM-PRESTIGE",
+          "companies": 10,
+          "value": 121.6,
+          "variationPct": 0.59
+        },
+        {
+          "name": "BRVM-PRINCIPAL",
+          "series": "compartiment|BRVM-PRINCIPAL",
+          "companies": 38,
+          "value": 157.18,
+          "variationPct": 0.65
+        },
+        {
+          "name": "BRVM - INDUSTRIE",
+          "series": "anciens|BRVM - INDUSTRIE",
+          "companies": 11,
+          "value": 143.59,
+          "variationPct": 0.59
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "anciens|BRVM - SERVICES PUBLICS",
+          "companies": 5,
+          "value": 747.73,
+          "variationPct": 1.74
+        },
+        {
+          "name": "BRVM - FINANCES",
+          "series": "anciens|BRVM - FINANCES",
+          "companies": 16,
+          "value": 113.47,
+          "variationPct": 0.72
+        },
+        {
+          "name": "BRVM - TRANSPORT",
+          "series": "anciens|BRVM - TRANSPORT",
+          "companies": 2,
+          "value": 354.83,
+          "variationPct": 6.07
+        },
+        {
+          "name": "BRVM - AGRICULTURE",
+          "series": "anciens|BRVM - AGRICULTURE",
+          "companies": 5,
+          "value": 257.88,
+          "variationPct": 1.29
+        },
+        {
+          "name": "BRVM - DISTRIBUTION",
+          "series": "anciens|BRVM - DISTRIBUTION",
+          "companies": 7,
+          "value": 347.08,
+          "variationPct": -4.68
+        },
+        {
+          "name": "BRVM - AUTRES SECTEURS",
+          "series": "anciens|BRVM - AUTRES SECTEURS",
+          "companies": 2,
+          "value": 671.5,
+          "variationPct": 0.26
+        },
+        {
+          "name": "BRVM - TELECOMMUNICATIONS",
+          "series": "base2025|BRVM - TELECOMMUNICATIONS",
+          "companies": 3,
+          "value": 97.59,
+          "variationPct": 1.79
+        },
+        {
+          "name": "BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "series": "base2025|BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "companies": 7,
+          "value": 96.32,
+          "variationPct": -2.35
+        },
+        {
+          "name": "BRVM - SERVICES FINANCIERS",
+          "series": "base2025|BRVM - SERVICES FINANCIERS",
+          "companies": 16,
+          "value": 111.51,
+          "variationPct": 0.71
+        },
+        {
+          "name": "BRVM - CONSOMMATION DE BASE",
+          "series": "base2025|BRVM - CONSOMMATION DE BASE",
+          "companies": 9,
+          "value": 127.32,
+          "variationPct": 0.99
+        },
+        {
+          "name": "BRVM - INDUSTRIELS",
+          "series": "base2025|BRVM - INDUSTRIELS",
+          "companies": 7,
+          "value": 119.21,
+          "variationPct": 2.32
+        },
+        {
+          "name": "BRVM - ENERGIE",
+          "series": "base2025|BRVM - ENERGIE",
+          "companies": 4,
+          "value": 106.21,
+          "variationPct": -4.1
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "base2025|BRVM - SERVICES PUBLICS",
+          "companies": 2,
+          "value": 106.33,
+          "variationPct": 0.04
+        }
+      ],
+      "activity": {
+        "capitalisation": 11206760502497.0,
+        "volume": 318891.0,
+        "value": 1785680125.0,
+        "advances": 20.0,
+        "declines": 17.0,
+        "unchanged": 9.0
+      }
+    },
+    {
+      "session": "2025-05-07",
+      "source": "https://www.brvm.org/sites/default/files/boc_20250507_2.pdf",
+      "sha256": "b6ca7e8b47a8f189e080afd5fa2fbc2cd1e6979d34f1a5518cc5428315d2bb98",
+      "parserVersion": 2,
+      "kind": "official_bulletin",
+      "final": true,
+      "rows": [
+        {
+          "name": "BRVM COMPOSITE",
+          "series": "BRVM COMPOSITE",
+          "value": 291.26
+        },
+        {
+          "name": "BRVM 30",
+          "series": "BRVM 30",
+          "value": 146.29
+        },
+        {
+          "name": "BRVM PRESTIGE",
+          "series": "BRVM PRESTIGE",
+          "value": 121.27
+        },
+        {
+          "name": "BRVM-PRESTIGE",
+          "series": "compartiment|BRVM-PRESTIGE",
+          "companies": 10,
+          "value": 121.27,
+          "variationPct": -0.27
+        },
+        {
+          "name": "BRVM-PRINCIPAL",
+          "series": "compartiment|BRVM-PRINCIPAL",
+          "companies": 38,
+          "value": 158.23,
+          "variationPct": 0.67
+        },
+        {
+          "name": "BRVM - INDUSTRIE",
+          "series": "anciens|BRVM - INDUSTRIE",
+          "companies": 11,
+          "value": 144.43,
+          "variationPct": 0.58
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "anciens|BRVM - SERVICES PUBLICS",
+          "companies": 5,
+          "value": 748.58,
+          "variationPct": 0.11
+        },
+        {
+          "name": "BRVM - FINANCES",
+          "series": "anciens|BRVM - FINANCES",
+          "companies": 16,
+          "value": 113.96,
+          "variationPct": 0.43
+        },
+        {
+          "name": "BRVM - TRANSPORT",
+          "series": "anciens|BRVM - TRANSPORT",
+          "companies": 2,
+          "value": 345.28,
+          "variationPct": -2.69
+        },
+        {
+          "name": "BRVM - AGRICULTURE",
+          "series": "anciens|BRVM - AGRICULTURE",
+          "companies": 5,
+          "value": 260.81,
+          "variationPct": 1.14
+        },
+        {
+          "name": "BRVM - DISTRIBUTION",
+          "series": "anciens|BRVM - DISTRIBUTION",
+          "companies": 7,
+          "value": 342.64,
+          "variationPct": -1.28
+        },
+        {
+          "name": "BRVM - AUTRES SECTEURS",
+          "series": "anciens|BRVM - AUTRES SECTEURS",
+          "companies": 2,
+          "value": 670.21,
+          "variationPct": -0.19
+        },
+        {
+          "name": "BRVM - TELECOMMUNICATIONS",
+          "series": "base2025|BRVM - TELECOMMUNICATIONS",
+          "companies": 3,
+          "value": 97.74,
+          "variationPct": 0.15
+        },
+        {
+          "name": "BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "series": "base2025|BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "companies": 7,
+          "value": 99.17,
+          "variationPct": 2.96
+        },
+        {
+          "name": "BRVM - SERVICES FINANCIERS",
+          "series": "base2025|BRVM - SERVICES FINANCIERS",
+          "companies": 16,
+          "value": 112.0,
+          "variationPct": 0.44
+        },
+        {
+          "name": "BRVM - CONSOMMATION DE BASE",
+          "series": "base2025|BRVM - CONSOMMATION DE BASE",
+          "companies": 9,
+          "value": 127.93,
+          "variationPct": 0.48
+        },
+        {
+          "name": "BRVM - INDUSTRIELS",
+          "series": "base2025|BRVM - INDUSTRIELS",
+          "companies": 7,
+          "value": 120.18,
+          "variationPct": 0.81
+        },
+        {
+          "name": "BRVM - ENERGIE",
+          "series": "base2025|BRVM - ENERGIE",
+          "companies": 4,
+          "value": 102.53,
+          "variationPct": -3.46
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "base2025|BRVM - SERVICES PUBLICS",
+          "companies": 2,
+          "value": 105.36,
+          "variationPct": -0.91
+        }
+      ],
+      "activity": {
+        "capitalisation": 11231810119007.0,
+        "volume": 215415.0,
+        "value": 745586346.0,
+        "advances": 22.0,
+        "declines": 14.0,
+        "unchanged": 9.0
+      }
+    },
+    {
+      "session": "2025-05-08",
+      "source": "https://www.brvm.org/sites/default/files/boc_20250508_2.pdf",
+      "sha256": "e1a062b24000708f06bc708a7a21dc2346d3c89490fd15e0527a27a516a7cfe4",
+      "parserVersion": 2,
+      "kind": "official_bulletin",
+      "final": true,
+      "rows": [
+        {
+          "name": "BRVM COMPOSITE",
+          "series": "BRVM COMPOSITE",
+          "value": 292.54
+        },
+        {
+          "name": "BRVM 30",
+          "series": "BRVM 30",
+          "value": 147.02
+        },
+        {
+          "name": "BRVM PRESTIGE",
+          "series": "BRVM PRESTIGE",
+          "value": 120.63
+        },
+        {
+          "name": "BRVM-PRESTIGE",
+          "series": "compartiment|BRVM-PRESTIGE",
+          "companies": 10,
+          "value": 120.63,
+          "variationPct": -0.53
+        },
+        {
+          "name": "BRVM-PRINCIPAL",
+          "series": "compartiment|BRVM-PRINCIPAL",
+          "companies": 38,
+          "value": 159.53,
+          "variationPct": 0.82
+        },
+        {
+          "name": "BRVM - INDUSTRIE",
+          "series": "anciens|BRVM - INDUSTRIE",
+          "companies": 11,
+          "value": 146.69,
+          "variationPct": 1.56
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "anciens|BRVM - SERVICES PUBLICS",
+          "companies": 5,
+          "value": 754.22,
+          "variationPct": 0.75
+        },
+        {
+          "name": "BRVM - FINANCES",
+          "series": "anciens|BRVM - FINANCES",
+          "companies": 16,
+          "value": 113.97,
+          "variationPct": 0.01
+        },
+        {
+          "name": "BRVM - TRANSPORT",
+          "series": "anciens|BRVM - TRANSPORT",
+          "companies": 2,
+          "value": 344.09,
+          "variationPct": -0.34
+        },
+        {
+          "name": "BRVM - AGRICULTURE",
+          "series": "anciens|BRVM - AGRICULTURE",
+          "companies": 5,
+          "value": 265.56,
+          "variationPct": 1.82
+        },
+        {
+          "name": "BRVM - DISTRIBUTION",
+          "series": "anciens|BRVM - DISTRIBUTION",
+          "companies": 7,
+          "value": 334.43,
+          "variationPct": -2.4
+        },
+        {
+          "name": "BRVM - AUTRES SECTEURS",
+          "series": "anciens|BRVM - AUTRES SECTEURS",
+          "companies": 2,
+          "value": 666.31,
+          "variationPct": -0.58
+        },
+        {
+          "name": "BRVM - TELECOMMUNICATIONS",
+          "series": "base2025|BRVM - TELECOMMUNICATIONS",
+          "companies": 3,
+          "value": 98.58,
+          "variationPct": 0.86
+        },
+        {
+          "name": "BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "series": "base2025|BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "companies": 7,
+          "value": 99.75,
+          "variationPct": 0.58
+        },
+        {
+          "name": "BRVM - SERVICES FINANCIERS",
+          "series": "base2025|BRVM - SERVICES FINANCIERS",
+          "companies": 16,
+          "value": 112.01,
+          "variationPct": 0.01
+        },
+        {
+          "name": "BRVM - CONSOMMATION DE BASE",
+          "series": "base2025|BRVM - CONSOMMATION DE BASE",
+          "companies": 9,
+          "value": 129.86,
+          "variationPct": 1.51
+        },
+        {
+          "name": "BRVM - INDUSTRIELS",
+          "series": "base2025|BRVM - INDUSTRIELS",
+          "companies": 7,
+          "value": 122.12,
+          "variationPct": 1.61
+        },
+        {
+          "name": "BRVM - ENERGIE",
+          "series": "base2025|BRVM - ENERGIE",
+          "companies": 4,
+          "value": 99.16,
+          "variationPct": -3.29
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "base2025|BRVM - SERVICES PUBLICS",
+          "companies": 2,
+          "value": 103.01,
+          "variationPct": -2.23
+        }
+      ],
+      "activity": {
+        "capitalisation": 11281008354452.0,
+        "volume": 1331306.0,
+        "value": 3389646606.0,
+        "advances": 18.0,
+        "declines": 18.0,
+        "unchanged": 10.0
+      }
+    },
+    {
+      "session": "2025-05-09",
+      "source": "https://www.brvm.org/sites/default/files/boc_20250509_2.pdf",
+      "sha256": "eefab3dd501205c8be3e0bfba687e95ecfeb990afb5158b8757b1096d2742ee8",
+      "parserVersion": 2,
+      "kind": "official_bulletin",
+      "final": true,
+      "rows": [
+        {
+          "name": "BRVM COMPOSITE",
+          "series": "BRVM COMPOSITE",
+          "value": 295.02
+        },
+        {
+          "name": "BRVM 30",
+          "series": "BRVM 30",
+          "value": 148.13
+        },
+        {
+          "name": "BRVM PRESTIGE",
+          "series": "BRVM PRESTIGE",
+          "value": 121.41
+        },
+        {
+          "name": "BRVM-PRESTIGE",
+          "series": "compartiment|BRVM-PRESTIGE",
+          "companies": 10,
+          "value": 121.41,
+          "variationPct": 0.65
+        },
+        {
+          "name": "BRVM-PRINCIPAL",
+          "series": "compartiment|BRVM-PRINCIPAL",
+          "companies": 38,
+          "value": 161.15,
+          "variationPct": 1.02
+        },
+        {
+          "name": "BRVM - INDUSTRIE",
+          "series": "anciens|BRVM - INDUSTRIE",
+          "companies": 11,
+          "value": 150.43,
+          "variationPct": 2.55
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "anciens|BRVM - SERVICES PUBLICS",
+          "companies": 5,
+          "value": 760.21,
+          "variationPct": 0.79
+        },
+        {
+          "name": "BRVM - FINANCES",
+          "series": "anciens|BRVM - FINANCES",
+          "companies": 16,
+          "value": 114.73,
+          "variationPct": 0.67
+        },
+        {
+          "name": "BRVM - TRANSPORT",
+          "series": "anciens|BRVM - TRANSPORT",
+          "companies": 2,
+          "value": 347.67,
+          "variationPct": 1.04
+        },
+        {
+          "name": "BRVM - AGRICULTURE",
+          "series": "anciens|BRVM - AGRICULTURE",
+          "companies": 5,
+          "value": 267.16,
+          "variationPct": 0.6
+        },
+        {
+          "name": "BRVM - DISTRIBUTION",
+          "series": "anciens|BRVM - DISTRIBUTION",
+          "companies": 7,
+          "value": 334.87,
+          "variationPct": 0.13
+        },
+        {
+          "name": "BRVM - AUTRES SECTEURS",
+          "series": "anciens|BRVM - AUTRES SECTEURS",
+          "companies": 2,
+          "value": 665.0,
+          "variationPct": -0.2
+        },
+        {
+          "name": "BRVM - TELECOMMUNICATIONS",
+          "series": "base2025|BRVM - TELECOMMUNICATIONS",
+          "companies": 3,
+          "value": 99.36,
+          "variationPct": 0.79
+        },
+        {
+          "name": "BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "series": "base2025|BRVM - CONSOMMATION DISCRETIONNAIRE",
+          "companies": 7,
+          "value": 100.25,
+          "variationPct": 0.5
+        },
+        {
+          "name": "BRVM - SERVICES FINANCIERS",
+          "series": "base2025|BRVM - SERVICES FINANCIERS",
+          "companies": 16,
+          "value": 112.75,
+          "variationPct": 0.66
+        },
+        {
+          "name": "BRVM - CONSOMMATION DE BASE",
+          "series": "base2025|BRVM - CONSOMMATION DE BASE",
+          "companies": 9,
+          "value": 132.21,
+          "variationPct": 1.81
+        },
+        {
+          "name": "BRVM - INDUSTRIELS",
+          "series": "base2025|BRVM - INDUSTRIELS",
+          "companies": 7,
+          "value": 125.22,
+          "variationPct": 2.54
+        },
+        {
+          "name": "BRVM - ENERGIE",
+          "series": "base2025|BRVM - ENERGIE",
+          "companies": 4,
+          "value": 99.27,
+          "variationPct": 0.11
+        },
+        {
+          "name": "BRVM - SERVICES PUBLICS",
+          "series": "base2025|BRVM - SERVICES PUBLICS",
+          "companies": 2,
+          "value": 104.02,
+          "variationPct": 0.98
+        }
+      ],
+      "activity": {
+        "capitalisation": 11376507648307.0,
+        "volume": 288693.0,
+        "value": 1517572400.0,
+        "advances": 26.0,
+        "declines": 13.0,
+        "unchanged": 7.0
+      }
+    },
     {
       "session": "2025-05-13",
       "source": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20250513.pdf",
